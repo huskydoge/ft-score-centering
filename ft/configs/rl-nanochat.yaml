@@ -1,0 +1,22 @@
+# GRPO for the nanochat d20 FBT on Reasoning Gym chain_sum; set checkpoint, weights, difficulty and method.
+seed: 0
+checkpoint: outputs/fbt_rl/nanochat/sft-k3
+weights: null
+precision: fp32
+tf32: false
+terms: [2, 3]
+digits: [1, 2]
+method: {likelihood: exact, passes: 1, tis: null, center: false}
+rl:
+  steps: 150
+  prompts: 16
+  group: 8
+  lr: 0.000002
+  grad_clip: 1.0
+  max_new_tokens: 128
+  topk: 64
+  micro_batch: 32
+  checkpoint_every: 25
+eval: {every: 25, count: 256}
+bias: {every: 10, micro_batch: 16}
+wandb: {mode: disabled, project: drl703-fbt-rl, group: nanochat-rl}  # mode: online logs to W&B

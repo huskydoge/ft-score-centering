@@ -1,0 +1,20 @@
+{
+  "high_lag": {
+    "queue_switch": 16,
+    "reacher": 16
+  },
+  "learner_device": "cpu",
+  "provenance": {
+    "lag_rule": "smallest L in [16, 32, 64] whose TIS pilot runs (pooled over pilot seeds, startup rounds dropped) have >= 20% of updates with state-averaged KL(q||p) >= 0.001 nats",
+    "lr_rule": "eligible = >=2/3 pilot seeds reach the gate threshold on the final 100-episode evaluation and no failed seeds; choose the eligible lr with the highest mean discounted AUC",
+    "throughput_rule": "cpu unless cuda is >10% faster for the matched MC trainer"
+  },
+  "task_overrides": {
+    "queue_switch": {
+      "actor_lr": 0.003
+    },
+    "reacher": {
+      "actor_lr": 0.003
+    }
+  }
+}

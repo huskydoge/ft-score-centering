@@ -1,0 +1,1430 @@
+{
+  "G1": {
+    "rows": {
+      "hopper|tis_gae|L16|c2|N": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": 197.01718714039598,
+            "state": "complete"
+          },
+          "1": {
+            "auc": 305.40155566586213,
+            "state": "complete"
+          },
+          "2": {
+            "auc": 483.7794327084044,
+            "state": "complete"
+          }
+        },
+        "cap": 2.0,
+        "fallback": false,
+        "gated": false,
+        "lag": 16,
+        "level": "N",
+        "median_auc": 305.40155566586213,
+        "nominal_c": 2,
+        "rule": null,
+        "run_ids": [
+          "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s0",
+          "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s1",
+          "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s2"
+        ],
+        "state": "ungated",
+        "task": "hopper",
+        "threshold": null,
+        "thresholds": {
+          "A_ref": 983.5,
+          "J_random": 15.530130371003093,
+          "normal": 499.51506518550156,
+          "weak": 257.5225977782523
+        }
+      },
+      "hopper|tis_gae|L4|c1|D1": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": 303.4348850386541,
+            "state": "complete"
+          },
+          "1": {
+            "auc": 982.7942327035823,
+            "state": "complete"
+          },
+          "2": {
+            "auc": 626.8295815069089,
+            "state": "complete"
+          }
+        },
+        "cap": 1.0,
+        "fallback": false,
+        "gated": true,
+        "lag": 4,
+        "level": "D1",
+        "median_auc": 626.8295815069089,
+        "nominal_c": 1,
+        "rule": "weak",
+        "run_ids": [
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s0",
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s1",
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s2"
+        ],
+        "state": "pass",
+        "task": "hopper",
+        "threshold": 257.5225977782523,
+        "thresholds": {
+          "A_ref": 983.5,
+          "J_random": 15.530130371003093,
+          "normal": 499.51506518550156,
+          "weak": 257.5225977782523
+        }
+      },
+      "hopper|tis_gae|L4|c1|D2": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": 51.095696758143234,
+            "state": "complete"
+          },
+          "1": {
+            "auc": 33.85964883836843,
+            "state": "complete"
+          },
+          "2": {
+            "auc": 47.09740604689374,
+            "state": "complete"
+          }
+        },
+        "cap": 1.0,
+        "fallback": false,
+        "gated": true,
+        "lag": 4,
+        "level": "D2",
+        "median_auc": 47.09740604689374,
+        "nominal_c": 1,
+        "rule": "weak",
+        "run_ids": [
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s0",
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s1",
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s2"
+        ],
+        "state": "fail",
+        "task": "hopper",
+        "threshold": 257.5225977782523,
+        "thresholds": {
+          "A_ref": 983.5,
+          "J_random": 15.530130371003093,
+          "normal": 499.51506518550156,
+          "weak": 257.5225977782523
+        }
+      },
+      "hopper|tis_gae|L4|c1|N": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": 1015.8607751205053,
+            "state": "complete"
+          },
+          "1": {
+            "auc": 786.0549378408025,
+            "state": "complete"
+          },
+          "2": {
+            "auc": 795.504683724799,
+            "state": "complete"
+          }
+        },
+        "cap": 1.0,
+        "fallback": false,
+        "gated": true,
+        "lag": 4,
+        "level": "N",
+        "median_auc": 795.504683724799,
+        "nominal_c": 1,
+        "rule": "normal",
+        "run_ids": [
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s0",
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s1",
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s2"
+        ],
+        "state": "pass",
+        "task": "hopper",
+        "threshold": 499.51506518550156,
+        "thresholds": {
+          "A_ref": 983.5,
+          "J_random": 15.530130371003093,
+          "normal": 499.51506518550156,
+          "weak": 257.5225977782523
+        }
+      },
+      "hopper|tis_gae|L4|c1|Z": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": 41.9261018664511,
+            "state": "complete"
+          },
+          "1": {
+            "auc": 38.884844296912185,
+            "state": "complete"
+          },
+          "2": {
+            "auc": 201.4023360915315,
+            "state": "complete"
+          }
+        },
+        "cap": 1.0,
+        "fallback": false,
+        "gated": true,
+        "lag": 4,
+        "level": "Z",
+        "median_auc": 41.9261018664511,
+        "nominal_c": 1,
+        "rule": "weak",
+        "run_ids": [
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s0",
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s1",
+          "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s2"
+        ],
+        "state": "fail",
+        "task": "hopper",
+        "threshold": 257.5225977782523,
+        "thresholds": {
+          "A_ref": 983.5,
+          "J_random": 15.530130371003093,
+          "normal": 499.51506518550156,
+          "weak": 257.5225977782523
+        }
+      },
+      "hopper|tis_gae|L4|c2|N": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": 788.2044596318782,
+            "state": "complete"
+          },
+          "1": {
+            "auc": 957.8320230203421,
+            "state": "complete"
+          },
+          "2": {
+            "auc": 872.8505193712757,
+            "state": "complete"
+          }
+        },
+        "cap": 2.0,
+        "fallback": false,
+        "gated": false,
+        "lag": 4,
+        "level": "N",
+        "median_auc": 872.8505193712757,
+        "nominal_c": 2,
+        "rule": null,
+        "run_ids": [
+          "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s0",
+          "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s1",
+          "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s2"
+        ],
+        "state": "ungated",
+        "task": "hopper",
+        "threshold": null,
+        "thresholds": {
+          "A_ref": 983.5,
+          "J_random": 15.530130371003093,
+          "normal": 499.51506518550156,
+          "weak": 257.5225977782523
+        }
+      },
+      "hopper|vtrace|L4|c1|N": {
+        "algo": "vtrace",
+        "by_seed": {
+          "0": {
+            "auc": 432.71519848317126,
+            "state": "complete"
+          },
+          "1": {
+            "auc": 572.9443191357756,
+            "state": "complete"
+          },
+          "2": {
+            "auc": 906.9001727172707,
+            "state": "complete"
+          }
+        },
+        "cap": 1.0,
+        "fallback": false,
+        "gated": false,
+        "lag": 4,
+        "level": "N",
+        "median_auc": 572.9443191357756,
+        "nominal_c": 1,
+        "rule": null,
+        "run_ids": [
+          "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s0",
+          "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s1",
+          "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s2"
+        ],
+        "state": "ungated",
+        "task": "hopper",
+        "threshold": null,
+        "thresholds": {
+          "A_ref": 983.5,
+          "J_random": 15.530130371003093,
+          "normal": 499.51506518550156,
+          "weak": 257.5225977782523
+        }
+      },
+      "lunar|tis_gae|L16|c1|D1": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": -44.39683805169365,
+            "state": "complete"
+          },
+          "1": {
+            "auc": -27.2254911747043,
+            "state": "complete"
+          },
+          "2": {
+            "auc": -55.08035604759778,
+            "state": "complete"
+          }
+        },
+        "cap": 1.0,
+        "fallback": false,
+        "gated": true,
+        "lag": 16,
+        "level": "D1",
+        "median_auc": -44.39683805169365,
+        "nominal_c": 1,
+        "rule": "weak",
+        "run_ids": [
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s0",
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s1",
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s2"
+        ],
+        "state": "pass",
+        "task": "lunar",
+        "threshold": -140.33862512263553,
+        "thresholds": {
+          "A_ref": 6.4,
+          "J_random": -189.25150016351404,
+          "normal": -91.42575008175702,
+          "weak": -140.33862512263553
+        }
+      },
+      "lunar|tis_gae|L16|c1|D2": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": -133.80702070312577,
+            "state": "complete"
+          },
+          "1": {
+            "auc": -203.21033666956424,
+            "state": "complete"
+          },
+          "2": {
+            "auc": -249.78643942499372,
+            "state": "complete"
+          }
+        },
+        "cap": 1.0,
+        "fallback": false,
+        "gated": true,
+        "lag": 16,
+        "level": "D2",
+        "median_auc": -203.21033666956424,
+        "nominal_c": 1,
+        "rule": "weak",
+        "run_ids": [
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s0",
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s1",
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s2"
+        ],
+        "state": "fail",
+        "task": "lunar",
+        "threshold": -140.33862512263553,
+        "thresholds": {
+          "A_ref": 6.4,
+          "J_random": -189.25150016351404,
+          "normal": -91.42575008175702,
+          "weak": -140.33862512263553
+        }
+      },
+      "lunar|tis_gae|L16|c1|N": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": 17.441639882084495,
+            "state": "complete"
+          },
+          "1": {
+            "auc": 3.3414372569873314,
+            "state": "complete"
+          },
+          "2": {
+            "auc": 24.62253190312273,
+            "state": "complete"
+          }
+        },
+        "cap": 1.0,
+        "fallback": false,
+        "gated": true,
+        "lag": 16,
+        "level": "N",
+        "median_auc": 17.441639882084495,
+        "nominal_c": 1,
+        "rule": "normal",
+        "run_ids": [
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s0",
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s1",
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s2"
+        ],
+        "state": "pass",
+        "task": "lunar",
+        "threshold": -91.42575008175702,
+        "thresholds": {
+          "A_ref": 6.4,
+          "J_random": -189.25150016351404,
+          "normal": -91.42575008175702,
+          "weak": -140.33862512263553
+        }
+      },
+      "lunar|tis_gae|L16|c1|Z": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": -242.18258581602765,
+            "state": "complete"
+          },
+          "1": {
+            "auc": -215.54910588093836,
+            "state": "complete"
+          },
+          "2": {
+            "auc": -227.0416322249129,
+            "state": "complete"
+          }
+        },
+        "cap": 1.0,
+        "fallback": false,
+        "gated": true,
+        "lag": 16,
+        "level": "Z",
+        "median_auc": -227.0416322249129,
+        "nominal_c": 1,
+        "rule": "weak",
+        "run_ids": [
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s0",
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s1",
+          "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s2"
+        ],
+        "state": "fail",
+        "task": "lunar",
+        "threshold": -140.33862512263553,
+        "thresholds": {
+          "A_ref": 6.4,
+          "J_random": -189.25150016351404,
+          "normal": -91.42575008175702,
+          "weak": -140.33862512263553
+        }
+      },
+      "lunar|tis_gae|L16|c2|D1": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": -20.316256849730372,
+            "state": "complete"
+          },
+          "1": {
+            "auc": -28.680322199267376,
+            "state": "complete"
+          },
+          "2": {
+            "auc": -15.239279000159268,
+            "state": "complete"
+          }
+        },
+        "cap": 2.0,
+        "fallback": false,
+        "gated": true,
+        "lag": 16,
+        "level": "D1",
+        "median_auc": -20.316256849730372,
+        "nominal_c": 2,
+        "rule": "weak",
+        "run_ids": [
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s0",
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s1",
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s2"
+        ],
+        "state": "pass",
+        "task": "lunar",
+        "threshold": -140.33862512263553,
+        "thresholds": {
+          "A_ref": 6.4,
+          "J_random": -189.25150016351404,
+          "normal": -91.42575008175702,
+          "weak": -140.33862512263553
+        }
+      },
+      "lunar|tis_gae|L16|c2|D2": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": -148.59564387809587,
+            "state": "complete"
+          },
+          "1": {
+            "auc": -53.45505821207747,
+            "state": "complete"
+          },
+          "2": {
+            "auc": -40.606815924459006,
+            "state": "complete"
+          }
+        },
+        "cap": 2.0,
+        "fallback": false,
+        "gated": true,
+        "lag": 16,
+        "level": "D2",
+        "median_auc": -53.45505821207747,
+        "nominal_c": 2,
+        "rule": "weak",
+        "run_ids": [
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s0",
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s1",
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s2"
+        ],
+        "state": "pass",
+        "task": "lunar",
+        "threshold": -140.33862512263553,
+        "thresholds": {
+          "A_ref": 6.4,
+          "J_random": -189.25150016351404,
+          "normal": -91.42575008175702,
+          "weak": -140.33862512263553
+        }
+      },
+      "lunar|tis_gae|L16|c2|N": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": 15.942885212649633,
+            "state": "complete"
+          },
+          "1": {
+            "auc": 8.35159480236918,
+            "state": "complete"
+          },
+          "2": {
+            "auc": 27.732466790581945,
+            "state": "complete"
+          }
+        },
+        "cap": 2.0,
+        "fallback": false,
+        "gated": false,
+        "lag": 16,
+        "level": "N",
+        "median_auc": 15.942885212649633,
+        "nominal_c": 2,
+        "rule": null,
+        "run_ids": [
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s0",
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s1",
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s2"
+        ],
+        "state": "ungated",
+        "task": "lunar",
+        "threshold": null,
+        "thresholds": {
+          "A_ref": 6.4,
+          "J_random": -189.25150016351404,
+          "normal": -91.42575008175702,
+          "weak": -140.33862512263553
+        }
+      },
+      "lunar|tis_gae|L16|c2|Z": {
+        "algo": "tis_gae",
+        "by_seed": {
+          "0": {
+            "auc": -47.834899994804815,
+            "state": "complete"
+          },
+          "1": {
+            "auc": -68.22988458818944,
+            "state": "complete"
+          },
+          "2": {
+            "auc": -3.987870470960835,
+            "state": "complete"
+          }
+        },
+        "cap": 2.0,
+        "fallback": false,
+        "gated": true,
+        "lag": 16,
+        "level": "Z",
+        "median_auc": -47.834899994804815,
+        "nominal_c": 2,
+        "rule": "weak",
+        "run_ids": [
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s0",
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s1",
+          "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s2"
+        ],
+        "state": "pass",
+        "task": "lunar",
+        "threshold": -140.33862512263553,
+        "thresholds": {
+          "A_ref": 6.4,
+          "J_random": -189.25150016351404,
+          "normal": -91.42575008175702,
+          "weak": -140.33862512263553
+        }
+      }
+    },
+    "tasks": {
+      "hopper": {
+        "c1_cap": 1.0,
+        "c1_exploratory": false,
+        "c1_status": "pass",
+        "fallback_cap": 1.5,
+        "fallback_required": false
+      },
+      "lunar": {
+        "c1_cap": 1.0,
+        "c1_exploratory": false,
+        "c1_status": "pass",
+        "fallback_cap": 1.5,
+        "fallback_required": false
+      }
+    },
+    "thresholds": {
+      "hopper": {
+        "A_ref": 983.5,
+        "J_random": 15.530130371003093,
+        "normal": 499.51506518550156,
+        "weak": 257.5225977782523
+      },
+      "lunar": {
+        "A_ref": 6.4,
+        "J_random": -189.25150016351404,
+        "normal": -91.42575008175702,
+        "weak": -140.33862512263553
+      }
+    }
+  },
+  "G2": {
+    "S": {
+      "hopper|tis_gae|L16|c2|N": {
+        "S": 0.257605123400713,
+        "S_by_seed": {
+          "0": 0.13664122675986826,
+          "1": 0.30818023058714195,
+          "2": 0.3552980273283298
+        },
+        "base_sys_sq_over_base_raw_sq": 0.8512901630483415,
+        "bootstrap": {
+          "lower_bound": 0.17876807991963703,
+          "lower_q": 0.1,
+          "median": 0.25760512340071307,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 32.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.550151717667292,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.2838834955181206,
+        "x_signed_sqrt_S": 0.5075481488496565
+      },
+      "hopper|tis_gae|L4|c1|D1": {
+        "S": 0.488246405066045,
+        "S_by_seed": {
+          "0": 0.7018635080411357,
+          "1": 0.043895503613612843,
+          "2": 0.10464196966275877
+        },
+        "base_sys_sq_over_base_raw_sq": 0.6527058074381444,
+        "bootstrap": {
+          "lower_bound": 0.06736391655828984,
+          "lower_q": 0.1,
+          "median": 0.488246405066045,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 24.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.7861163000011694,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.4295843501421086,
+        "x_signed_sqrt_S": 0.6987463095187301
+      },
+      "hopper|tis_gae|L4|c1|D2": {
+        "S": 0.9601883193773824,
+        "S_by_seed": {
+          "0": 0.9592208920650064,
+          "1": 1.0866733777204203,
+          "2": 0.8980500890350298
+        },
+        "base_sys_sq_over_base_raw_sq": 0.9782513568996446,
+        "bootstrap": {
+          "lower_bound": 0.9143041515670679,
+          "lower_q": 0.1,
+          "median": 0.9601883193773824,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 181.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.8628778622330402,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.9588362779499708,
+        "x_signed_sqrt_S": 0.9798919937306266
+      },
+      "hopper|tis_gae|L4|c1|N": {
+        "S": 0.0575157435316593,
+        "S_by_seed": {
+          "0": 0.057113855961749456,
+          "1": 0.03616960115378322,
+          "2": 0.08603906278910037
+        },
+        "base_sys_sq_over_base_raw_sq": 0.4063468903760614,
+        "bootstrap": {
+          "lower_bound": 0.04253064334368507,
+          "lower_q": 0.1,
+          "median": 0.0575157435316593,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 15.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.9464789349580764,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.0499617182361903,
+        "x_signed_sqrt_S": 0.23982440145168568
+      },
+      "hopper|tis_gae|L4|c1|Z": {
+        "S": 0.9736128917033544,
+        "S_by_seed": {
+          "0": 0.9599354281793997,
+          "1": 0.9859679502487806,
+          "2": 0.9803373771170197
+        },
+        "base_sys_sq_over_base_raw_sq": 0.9647438918638946,
+        "bootstrap": {
+          "lower_bound": 0.9629199031422927,
+          "lower_q": 0.1,
+          "median": 0.9736128917033544,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 173.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.8754519487519475,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.9563177070333496,
+        "x_signed_sqrt_S": 0.986718243321443
+      },
+      "hopper|tis_gae|L4|c2|N": {
+        "S": 0.0015651072544904474,
+        "S_by_seed": {
+          "0": 0.005491488826031955,
+          "1": 0.0007803313118356257,
+          "2": -0.0002819759456204389
+        },
+        "base_sys_sq_over_base_raw_sq": 0.48286586405020215,
+        "bootstrap": {
+          "lower_bound": 9.274471714663416e-05,
+          "lower_q": 0.1,
+          "median": 0.0015651072544904474,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 16.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.997800594455344,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": -0.002440626522139829,
+        "x_signed_sqrt_S": 0.03956143645635794
+      },
+      "hopper|vtrace|L4|c1|N": {
+        "S": 0.8672322444867565,
+        "S_by_seed": {
+          "0": 0.6884285292695553,
+          "1": 1.2026776571491478,
+          "2": 0.029866656531025722
+        },
+        "base_sys_sq_over_base_raw_sq": 0.9651218819579971,
+        "bootstrap": {
+          "lower_bound": 0.6237469652703613,
+          "lower_q": 0.1,
+          "median": 0.8672322444867565,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 16.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.9217509528036963,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.880991806419194,
+        "x_signed_sqrt_S": 0.9312530507261474
+      },
+      "lunar|tis_gae|L16|c1|D1": {
+        "S": 0.08165797240512102,
+        "S_by_seed": {
+          "0": 0.06489614386872657,
+          "1": 0.02367505094560152,
+          "2": 0.1804944917317628
+        },
+        "base_sys_sq_over_base_raw_sq": 0.8054133689960513,
+        "bootstrap": {
+          "lower_bound": 0.03167191315783481,
+          "lower_q": 0.1,
+          "median": 0.08165797240512103,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 16.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.5189018190346448,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.14407744218212776,
+        "x_signed_sqrt_S": 0.28575859113090724
+      },
+      "lunar|tis_gae|L16|c1|D2": {
+        "S": 0.6316434284853547,
+        "S_by_seed": {
+          "0": 0.4509323464171406,
+          "1": 0.8701214071057481,
+          "2": 0.6356384671042726
+        },
+        "base_sys_sq_over_base_raw_sq": 0.677373083873509,
+        "bootstrap": {
+          "lower_bound": 0.5401027131451792,
+          "lower_q": 0.1,
+          "median": 0.6316434284853546,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 40.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.6035515074600473,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.5345027039415206,
+        "x_signed_sqrt_S": 0.7947599816833726
+      },
+      "lunar|tis_gae|L16|c1|N": {
+        "S": 0.018872256245774148,
+        "S_by_seed": {
+          "0": 0.05214140572430943,
+          "1": -0.04062368329739502,
+          "2": 0.032760679008757544
+        },
+        "base_sys_sq_over_base_raw_sq": 0.7783482748966652,
+        "bootstrap": {
+          "lower_bound": -0.01753772633943247,
+          "lower_q": 0.1,
+          "median": 0.018872256245774148,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 8.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.6836842957710603,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.021483626863536293,
+        "x_signed_sqrt_S": 0.137376330733406
+      },
+      "lunar|tis_gae|L16|c1|Z": {
+        "S": 0.7972849768738288,
+        "S_by_seed": {
+          "0": 0.808505737575504,
+          "1": 0.851471089097274,
+          "2": 0.6569739992943241
+        },
+        "base_sys_sq_over_base_raw_sq": 0.8049848417447792,
+        "bootstrap": {
+          "lower_bound": 0.7500828789921923,
+          "lower_q": 0.1,
+          "median": 0.7972849768738288,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 47.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.4958997652385179,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.7819749095022624,
+        "x_signed_sqrt_S": 0.8929081570205465
+      },
+      "lunar|tis_gae|L16|c2|D1": {
+        "S": 0.011570476092304447,
+        "S_by_seed": {
+          "0": -0.005066854544633433,
+          "1": 0.0072440039467940795,
+          "2": 0.03296391955598145
+        },
+        "base_sys_sq_over_base_raw_sq": 0.8195720797699946,
+        "bootstrap": {
+          "lower_bound": -0.0026418610052748224,
+          "lower_q": 0.1,
+          "median": 0.011570476092304448,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 8.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.9399308247389011,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.04696880045862452,
+        "x_signed_sqrt_S": 0.10756614752004669
+      },
+      "lunar|tis_gae|L16|c2|D2": {
+        "S": 0.2990227952244398,
+        "S_by_seed": {
+          "0": 0.49562730254140386,
+          "1": 0.18553443451559062,
+          "2": 0.024435602391660927
+        },
+        "base_sys_sq_over_base_raw_sq": 0.6945788210272964,
+        "bootstrap": {
+          "lower_bound": 0.0898596184846216,
+          "lower_q": 0.1,
+          "median": 0.2990227952244398,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 15.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.94328174965522,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.31173575769188866,
+        "x_signed_sqrt_S": 0.5468297680489238
+      },
+      "lunar|tis_gae|L16|c2|N": {
+        "S": 0.0004169695572345837,
+        "S_by_seed": {
+          "0": 0.0013764840737123646,
+          "1": -0.0018319964248245059,
+          "2": 0.002291602325228444
+        },
+        "base_sys_sq_over_base_raw_sq": 0.8323414586342822,
+        "bootstrap": {
+          "lower_bound": -0.0007731114144731677,
+          "lower_q": 0.1,
+          "median": 0.0004169695572345837,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 8.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.9835787621764854,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.007609764268275923,
+        "x_signed_sqrt_S": 0.020419832448739232
+      },
+      "lunar|tis_gae|L16|c2|Z": {
+        "S": 0.2827978027837057,
+        "S_by_seed": {
+          "0": 0.27155572676776624,
+          "1": 0.4179202687267372,
+          "2": 0.0024751142385917454
+        },
+        "base_sys_sq_over_base_raw_sq": 0.6141645117467199,
+        "bootstrap": {
+          "lower_bound": 0.1487353275433688,
+          "lower_q": 0.1,
+          "median": 0.28279780278370564,
+          "resamples": 10000,
+          "seed": 0
+        },
+        "episodes_median": 11.0,
+        "n_checkpoints": 45,
+        "n_seeds": 3,
+        "noise_var_ratio_sc_over_base": 0.867112953725077,
+        "skipped": {},
+        "state": "ok",
+        "sys_dot_over_base_raw_sq": 0.31097493719636127,
+        "x_signed_sqrt_S": 0.5317873661377315
+      }
+    },
+    "checkpoint_names": [
+      "diag_010",
+      "diag_020",
+      "diag_030",
+      "diag_040",
+      "diag_050",
+      "diag_051",
+      "diag_052",
+      "diag_053",
+      "diag_060",
+      "diag_070",
+      "diag_080",
+      "diag_090",
+      "diag_091",
+      "diag_092",
+      "diag_093"
+    ],
+    "rule": {
+      "aux_seed": 5,
+      "bootstrap": {
+        "lower_quantile": 0.1,
+        "resamples": 10000,
+        "seed": 0
+      },
+      "gaussian_center_k": 1024,
+      "min_fraction": 0.1,
+      "on_fail": "W = D1, exploratory",
+      "ratio_vs_normal": 2.0,
+      "require_full_age": true,
+      "statistic": "S = sum corr_sys_sq / sum base_raw^2 pooled over seeds and checkpoints (episode U-statistic)"
+    },
+    "tasks": {
+      "hopper": {
+        "S_N": 0.0575157435316593,
+        "W": "D1",
+        "W_passed": true,
+        "W_status": "pass",
+        "candidates": {
+          "D1": {
+            "S": 0.488246405066045,
+            "conditions": {
+              "S_ge_ratio_x_max_SN_0": true,
+              "g1_pass": true,
+              "lower_bound_gt_0": true
+            },
+            "lower_bound": 0.06736391655828984,
+            "pass": true,
+            "required_S": 0.1150314870633186
+          },
+          "D2": {
+            "S": 0.9601883193773824,
+            "conditions": {
+              "S_ge_ratio_x_max_SN_0": true,
+              "g1_pass": false,
+              "lower_bound_gt_0": true
+            },
+            "lower_bound": 0.9143041515670679,
+            "pass": false,
+            "required_S": 0.1150314870633186
+          }
+        },
+        "cap": 1.0
+      },
+      "lunar": {
+        "S_N": 0.018872256245774148,
+        "W": "D1",
+        "W_passed": true,
+        "W_status": "pass",
+        "candidates": {
+          "D1": {
+            "S": 0.08165797240512102,
+            "conditions": {
+              "S_ge_ratio_x_max_SN_0": true,
+              "g1_pass": true,
+              "lower_bound_gt_0": true
+            },
+            "lower_bound": 0.03167191315783481,
+            "pass": true,
+            "required_S": 0.037744512491548296
+          },
+          "D2": {
+            "S": 0.6316434284853547,
+            "conditions": {
+              "S_ge_ratio_x_max_SN_0": true,
+              "g1_pass": false,
+              "lower_bound_gt_0": true
+            },
+            "lower_bound": 0.5401027131451792,
+            "pass": false,
+            "required_S": 0.037744512491548296
+          }
+        },
+        "cap": 1.0
+      }
+    }
+  },
+  "G3": {
+    "rows": {
+      "hopper|tis_gae|L16|c2": {
+        "K": 16,
+        "flagged": false,
+        "median_ratio_by_K": {
+          "1024": 0.034742547420248675,
+          "16": 0.26339796579455443,
+          "256": 0.07153677218423703,
+          "64": 0.12402840388584342
+        },
+        "n_checkpoints": 6,
+        "pilot_key": "hopper|tis_gae|L16|c2|N",
+        "rule": "smallest K with median ratio <= threshold, else 1024 flagged",
+        "skipped": {},
+        "status": "satisfied",
+        "threshold": 0.3333
+      },
+      "hopper|tis_gae|L4|c1": {
+        "K": 16,
+        "flagged": false,
+        "median_ratio_by_K": {
+          "1024": 0.029535263414540488,
+          "16": 0.20989963395038028,
+          "256": 0.054183635240787564,
+          "64": 0.11781521805927445
+        },
+        "n_checkpoints": 6,
+        "pilot_key": "hopper|tis_gae|L4|c1|N",
+        "rule": "smallest K with median ratio <= threshold, else 1024 flagged",
+        "skipped": {},
+        "status": "satisfied",
+        "threshold": 0.3333
+      },
+      "hopper|tis_gae|L4|c2": {
+        "K": 1024,
+        "flagged": true,
+        "median_ratio_by_K": {
+          "1024": 1.5359375191904805,
+          "16": 10.349709453357525,
+          "256": 3.2222589449351595,
+          "64": 6.324955851214504
+        },
+        "n_checkpoints": 6,
+        "pilot_key": "hopper|tis_gae|L4|c2|N",
+        "rule": "smallest K with median ratio <= threshold, else 1024 flagged",
+        "skipped": {},
+        "status": "threshold_not_met",
+        "threshold": 0.3333
+      },
+      "hopper|vtrace|L4|c1": {
+        "K": 16,
+        "flagged": false,
+        "median_ratio_by_K": {
+          "1024": 0.015165805004281519,
+          "16": 0.10742433143190097,
+          "256": 0.03253475522063723,
+          "64": 0.06082832423406447
+        },
+        "n_checkpoints": 6,
+        "pilot_key": "hopper|vtrace|L4|c1|N",
+        "rule": "smallest K with median ratio <= threshold, else 1024 flagged",
+        "skipped": {},
+        "status": "satisfied",
+        "threshold": 0.3333
+      }
+    },
+    "rule": {
+      "checkpoint_names": [
+        "diag_050",
+        "diag_090"
+      ],
+      "ladder": [
+        16,
+        64,
+        256,
+        1024
+      ],
+      "none_pass": 1024,
+      "ratio_threshold": 0.3333,
+      "reference_k": 4096,
+      "replicates": 4
+    }
+  },
+  "checkpoint_rows_file": "/ssd0/foke/score_centering/results/next_phase/pilot/gate_checkpoints.json",
+  "checkpoint_rows_sha256": "6f1cec17295779a52c92058b54fafd7a79a73ead5ea32ab082632f25f583ea3a",
+  "code_hash_now": "b3cf11b98b07e996",
+  "complete": true,
+  "computed_unix": 1794042175.7657285,
+  "computed_utc": "2026-11-07T09:02:55Z",
+  "design": "DESIGN.md section 4",
+  "design_sha256": "d617312c1b3027bad06647d427bf8fb9c0af417bd23234c6301c382bcede55bc",
+  "fallback_tasks_run": [],
+  "matrix_sha256": "45c28a6e5f1c91a0c2e5366104923c049603c77cb572eb99ca507378487a6284",
+  "pending": [],
+  "pilot_code_hashes": {
+    "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s2": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s0": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s1": "b3cf11b98b07e996",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s2": "b3cf11b98b07e996"
+  },
+  "pilot_config_hashes": {
+    "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s0": "a588e90b78a4e6b2a34b6b2f083a14683b80b9a2e2c7232dcf5b4225f4405410",
+    "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s1": "a7c35a05973e8e4c7cef18c2c2d733efd25afc0c48be30a159a281766f2b1d46",
+    "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s2": "66fab5acab3231d4b7aab56d7a98d26c583daa87ef019aef36334cd0000bde3a",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s0": "f65d45105c9a2a4a55be1f772d2a762e75bc7e9f85e1bbe5376ad466f303241f",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s1": "3c45f5abd8db03e8d601794d30de637eaa6f02866b0d17d49e893efde40a35b9",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s2": "ce8a49cf000f6973b3b307bc82689e3a781672dada6f998451718c817a84539a",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s0": "7aa0c02da7cca358614f8a2bf2778809fc48faea2ff17c4676bd80c4d0d0ea8b",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s1": "dcf2fd8274444f3aa87de188b54f63d3bb0e2a88675708f34203bd2d544713d2",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s2": "33730ea52295fd37fce00a57e043c5dcfcc2436d13d33b2c7f0b5caedc4e205a",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s0": "5f89dd01c2e36b5e658f347f741cdf2c2723d5720f3d614ab9d6f0dba91d645a",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s1": "94265a884bea701eedb2cc44e6b2c638640f9c0b824f01ae13ae34e62e1e74dd",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s2": "93824a1c08bfb2e6b3ab4d3f5a3476d2ac84ef3a488bc1a50bf281489f8c4f52",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s0": "e1412351033f3c459cd23347a48ea665350d26938abc6d9e19dadc8557805e13",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s1": "daf7f9d0f0923ff42c5ee7a7a7630e06447aa75c4e8f8205ec627af9505a23ef",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s2": "7169390396eedcbdeeea6a74700650b08a1a1822c7d21419bb26d9cb895ffd48",
+    "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s0": "828940b97931305fdbfc92e265d36675b6de9eaf02d650d8be41bc8e3316ccfc",
+    "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s1": "fc5d7497cc18d0f1d9d880f7d01607b19400fcf803558a706364848a74cb654c",
+    "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s2": "eefc03a6664257f65d752ce1f3296e6e8fc9c2f5fb5ea6d8615369658ec45eed",
+    "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s0": "7cd2308c26734b701ecb51238045441f1f7150531b28550f9ed74e604b703ebf",
+    "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s1": "f87cf79095f755dd2ed2d253257a0794883b7d3be6cbc7cdb90b46d77753c56a",
+    "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s2": "8cf3aef638e462b1c5555d33d72a43b98b90a00fe10fa8cbc61d75606e9cc97e",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s0": "b04fc5cab1023f7850e4b6f211539c4a3fd8f8d7a7895d3b01314a16931810cf",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s1": "5ae2fd1489b13780d9e12205a48710d56816cc7183508bf3b32ac34b1ab083fa",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s2": "cc96aae7b12c5b8640c8c20f1637edd19d15b9aecef2676e1bdffe45e0b05d1b",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s0": "f6521e6828569a130c2d73bef9b8595135d06084f5169e438d25149d8172de58",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s1": "7077bf13779f498359751ce7799a306dd9df25253d679322527aecdb05687860",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s2": "826633214d1bf004e00b994163091b9b57367f63019452fcf6daf9e972b6d23f",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s0": "90e504e75d6a7e96fd8c44ec3dc663f6c3862802b8fc579a03224b5e070051fb",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s1": "3c303091cbdb04c3824c61c8b60e251caae4a4d2eee8aed2dd01e1e6dc15d90e",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s2": "157d1a5e36733b77423aba32725d9e5cfe4bfdd083b63bef2fb380271302d920",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s0": "cde681852d9b35381387eb1a1011b69eac44cebac3cf30f9e4aab7f6f48d4399",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s1": "f98c64b48ff316a808bbced54fd098c9312c78ae5ded32c2ae1d3c4fa3038c9d",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s2": "471d9bdeb4eeec43e699ef5ac517e681886abc4eb64722acce708ada352238a4",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s0": "4cdf2b82aca100d8310e2d047d50eec62351ca8449147213fcc84f502bd6cc6e",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s1": "48dcb56087a5ac3d9582ad7047f81b5314ade34faba485f52eff9e3c01f06e70",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s2": "c2090e6090c02e4e2e4e235421a8b954238fd88aa379a8acef24719f1c7f8f09",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s0": "703ce907afaa14744e6ef1f9d55e8f3c0f1cde27b9181b492e1ef4ddb9cb095e",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s1": "7ff0677c093c74263e49536a8272b84c3d774c46a3725738bf40faa9ccd4979f",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s2": "46c26690529ea29f9ce75cd9e16668c6e81a0057cade639460886225749edfd1",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s0": "cb11776f385e264c5deb942f1bbd3c7d9cd269e14b14ed36fd70f78482b72e67",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s1": "4e5ccc40c50e0ea8bdd1f3314aedf4f7ca7af9e305bebfd462d3d7e6799289f1",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s2": "a3eb768515c5a912746aaad4597ba7a6f06dadd97724ef69951a56d0635fb4a5",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s0": "bb3ec01ddd41c5d8ad12b78558495efc51a41653d1605edccdeb6bacfc0057f2",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s1": "bb6e9cb41c9e21d6274c802748bf853de217ed111e125ac150a291845ac971e2",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s2": "5651650f54543bf8cad4363e7c5266934eb295282eeb5e542499381898a94f08"
+  },
+  "pilot_states": {
+    "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s0": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s1": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L16.c2.N.K16.s2": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s0": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s1": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D1.K16.s2": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s0": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s1": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.D2.K16.s2": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s0": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s1": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.s2": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s0": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s1": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.Z.K16.s2": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s0": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s1": "complete",
+    "fu.pilot_stress.hopper.tis_gae.L4.c2.N.K16.s2": "complete",
+    "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s0": "complete",
+    "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s1": "complete",
+    "fu.pilot_stress.hopper.vtrace.L4.c1.N.K16.s2": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s0": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s1": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D1.s2": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s0": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s1": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.D2.s2": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s0": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s1": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.N.s2": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s0": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s1": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c1.Z.s2": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s0": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s1": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D1.s2": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s0": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s1": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.D2.s2": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s0": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s1": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.N.s2": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s0": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s1": "complete",
+    "fu.pilot_stress.lunar.tis_gae.L16.c2.Z.s2": "complete"
+  },
+  "resolutions_sha256": "6943d08c0c8de51251e7b4700f5d5170931384b0b9909e1a3ea6631932fc0943",
+  "resolved": {
+    "K": {
+      "hopper|tis_gae|L16|c2": {
+        "K": 16,
+        "flagged": false,
+        "status": "satisfied"
+      },
+      "hopper|tis_gae|L4|c1": {
+        "K": 16,
+        "flagged": false,
+        "status": "satisfied"
+      },
+      "hopper|tis_gae|L4|c2": {
+        "K": 1024,
+        "flagged": true,
+        "status": "threshold_not_met"
+      },
+      "hopper|vtrace|L4|c1": {
+        "K": 16,
+        "flagged": false,
+        "status": "satisfied"
+      }
+    },
+    "g1": {
+      "hopper|tis_gae|L16|c2|N": {
+        "gated": false,
+        "state": "ungated"
+      },
+      "hopper|tis_gae|L4|c1|D1": {
+        "gated": true,
+        "state": "pass"
+      },
+      "hopper|tis_gae|L4|c1|D2": {
+        "gated": true,
+        "state": "fail"
+      },
+      "hopper|tis_gae|L4|c1|N": {
+        "gated": true,
+        "state": "pass"
+      },
+      "hopper|tis_gae|L4|c1|Z": {
+        "gated": true,
+        "state": "fail"
+      },
+      "hopper|tis_gae|L4|c2|N": {
+        "gated": false,
+        "state": "ungated"
+      },
+      "hopper|vtrace|L4|c1|N": {
+        "gated": false,
+        "state": "ungated"
+      },
+      "lunar|tis_gae|L16|c1|D1": {
+        "gated": true,
+        "state": "pass"
+      },
+      "lunar|tis_gae|L16|c1|D2": {
+        "gated": true,
+        "state": "fail"
+      },
+      "lunar|tis_gae|L16|c1|N": {
+        "gated": true,
+        "state": "pass"
+      },
+      "lunar|tis_gae|L16|c1|Z": {
+        "gated": true,
+        "state": "fail"
+      },
+      "lunar|tis_gae|L16|c2|D1": {
+        "gated": true,
+        "state": "pass"
+      },
+      "lunar|tis_gae|L16|c2|D2": {
+        "gated": true,
+        "state": "pass"
+      },
+      "lunar|tis_gae|L16|c2|N": {
+        "gated": false,
+        "state": "ungated"
+      },
+      "lunar|tis_gae|L16|c2|Z": {
+        "gated": true,
+        "state": "pass"
+      }
+    },
+    "tasks": {
+      "hopper": {
+        "W": "D1",
+        "W_passed": true,
+        "W_status": "pass",
+        "c1_cap": 1.0,
+        "c1_exploratory": false,
+        "c1_status": "pass",
+        "fallback_required": false
+      },
+      "lunar": {
+        "W": "D1",
+        "W_passed": true,
+        "W_status": "pass",
+        "c1_cap": 1.0,
+        "c1_exploratory": false,
+        "c1_status": "pass",
+        "fallback_required": false
+      }
+    }
+  },
+  "sc_on_runs_read": 0,
+  "schema": "np_gates_v1",
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

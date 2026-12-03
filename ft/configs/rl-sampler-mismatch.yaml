@@ -1,0 +1,15 @@
+# Sampler-side mismatch RL on the probe checkpoint (report, Appendix "Sampler-side mismatch details"): K = 2 GRPO on
+# ten one-digit terms, where the probes resolve the gradient. Each run sets output_dir, sampler or
+# rl.epochs, and method.tis / method.center.
+base: rl-nanochat.yaml
+checkpoint: outputs/fbt_rl/nanochat/sft-k3
+terms: [10, 10]
+digits: [1, 1]
+method: {likelihood: kpass, passes: 2, tis: null, center: false}
+rl:
+  steps: 300
+  max_new_tokens: 128
+  checkpoint_every: 25
+eval: {every: 25, count: 256}
+bias: {every: 25, micro_batch: 8}
+wandb: {mode: disabled}

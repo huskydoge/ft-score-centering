@@ -1,0 +1,93 @@
+{
+  "budget": {
+    "confirmatory": 12500000,
+    "pilot_shortest_path": 7500000,
+    "remaining": {
+      "eval_transitions": 11654901,
+      "gpu_hours": 143.97333333333333,
+      "phase_gpu_hours": 20.0,
+      "phase_train_transitions": 15000000,
+      "train_transitions": 29647468
+    },
+    "remaining_pilot_transfer": {
+      "eval_transitions": 11654901,
+      "gpu_hours": 143.97333333333333,
+      "phase_gpu_hours": 4.0,
+      "phase_train_transitions": 10000000,
+      "train_transitions": 29647468
+    }
+  },
+  "env_rows": {
+    "minigrid_doorkey": {
+      "failed": [],
+      "n_pass": 2,
+      "ppo_auc": [
+        0.04346274035619808,
+        0.0854027992604681,
+        0.05707071735707259
+      ],
+      "ppo_success": [
+        0.59,
+        0.78,
+        0.73
+      ]
+    }
+  },
+  "hypothesis": "SC helps more in sparse-reward tasks where the state-conditioned baseline is inaccurate.",
+  "lr_rows": {
+    "0.0003": {
+      "auc": [
+        0.011749681436419837,
+        0.005116478995835533,
+        0.006596220322868017
+      ],
+      "auc_mean": 0.007820793585041128,
+      "eligible": false,
+      "failed": [],
+      "lr": 0.0003,
+      "n_pass": 0,
+      "success": [
+        0.12,
+        0.12,
+        0.05
+      ]
+    },
+    "0.001": {
+      "auc": [
+        0.004865990102857997,
+        0.03625993844889811,
+        0.005716167551006529
+      ],
+      "auc_mean": 0.01561403203425421,
+      "eligible": false,
+      "failed": [],
+      "lr": 0.001,
+      "n_pass": 0,
+      "success": [
+        0.12,
+        0.31,
+        0.1
+      ]
+    },
+    "0.003": {
+      "auc": [
+        0.002391305791522816,
+        0.03294486741495655,
+        0.0005089306042762023
+      ],
+      "auc_mean": 0.011948367936918523,
+      "eligible": false,
+      "failed": [],
+      "lr": 0.003,
+      "n_pass": 0,
+      "success": [
+        0.0,
+        0.0,
+        0.01
+      ]
+    }
+  },
+  "passed": false,
+  "pilot_worst_case_transitions": 12000000,
+  "reason": "fresh matched PG reached 70% success on < 2 pilot seeds at every lr: TIS / TIS SC would be compared in a regime where neither learns"
+}

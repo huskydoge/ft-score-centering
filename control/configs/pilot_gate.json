@@ -1,0 +1,16 @@
+{
+  "tasks": {
+    "queue_switch": {
+      "kl_gate_passed": true,
+      "passed": true,
+      "reason": "",
+      "threshold": -30.461773175803152
+    },
+    "reacher": {
+      "kl_gate_passed": true,
+      "passed": true,
+      "reason": "",
+      "threshold": -27.014917063190545
+    }
+  }
+}

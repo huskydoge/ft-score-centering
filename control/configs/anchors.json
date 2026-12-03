@@ -1,0 +1,18 @@
+{
+  "queue_switch": {
+    "degradation_scale": 14.720041600641107,
+    "fresh_pg_auc": -22.616153797948694,
+    "gap_ok": true,
+    "meaningful_effect": 0.7360020800320554,
+    "random_auc": -37.3361953985898,
+    "random_to_fresh_gap": 14.720041600641107
+  },
+  "reacher": {
+    "degradation_scale": 14.186718200120097,
+    "fresh_pg_auc": -19.581928128868086,
+    "gap_ok": true,
+    "meaningful_effect": 0.7093359100060049,
+    "random_auc": -33.76864632898818,
+    "random_to_fresh_gap": 14.186718200120097
+  }
+}

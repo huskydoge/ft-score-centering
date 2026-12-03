@@ -1,0 +1,102 @@
+{
+  "chosen_K_all_gaussian_sc": 1024,
+  "rule": {
+    "checkpoint_names": [
+      "diag_050",
+      "diag_090"
+    ],
+    "ladder": [
+      16,
+      64,
+      256,
+      1024
+    ],
+    "ratio_threshold": 0.3333,
+    "reference_k": 4096
+  },
+  "tasks": {
+    "hopper": {
+      "checks": [
+        {
+          "k_ref": 4096,
+          "n": 4332,
+          "name": "diag_050",
+          "ratio": {
+            "1024": 0.09914107773931802,
+            "16": 0.6629853478537894,
+            "256": 0.17005306003689724,
+            "64": 0.3020185048063817
+          },
+          "realized_lag": 4,
+          "ref_norm": 0.03527750887535547,
+          "replicates": 4,
+          "round": 43,
+          "run_dir": "/ssd0/foke/score_centering/results/followup/runs/fu.pilot_stress.hopper.tis_gae.L4.s0"
+        },
+        {
+          "k_ref": 4096,
+          "n": 4305,
+          "name": "diag_090",
+          "ratio": {
+            "1024": 0.10034273990050399,
+            "16": 0.8011073020679635,
+            "256": 0.21772994157448478,
+            "64": 0.3939370163629384
+          },
+          "realized_lag": 4,
+          "ref_norm": 0.03059602210051563,
+          "replicates": 4,
+          "round": 80,
+          "run_dir": "/ssd0/foke/score_centering/results/followup/runs/fu.pilot_stress.hopper.tis_gae.L4.s0"
+        },
+        {
+          "k_ref": 4096,
+          "n": 4246,
+          "name": "diag_050",
+          "ratio": {
+            "1024": 0.38104322362482534,
+            "16": 2.89955075406912,
+            "256": 0.7172453082195838,
+            "64": 1.3960202100486243
+          },
+          "realized_lag": 4,
+          "ref_norm": 0.003886428117670334,
+          "replicates": 4,
+          "round": 43,
+          "run_dir": "/ssd0/foke/score_centering/results/followup/runs/fu.pilot_stress.hopper.tis_gae.L4.s1"
+        },
+        {
+          "k_ref": 4096,
+          "n": 4609,
+          "name": "diag_090",
+          "ratio": {
+            "1024": 0.8992705063621773,
+            "16": 5.808874678283406,
+            "256": 1.671250094548538,
+            "64": 3.5124293982916672
+          },
+          "realized_lag": 4,
+          "ref_norm": 0.0021754840854131606,
+          "replicates": 4,
+          "round": 80,
+          "run_dir": "/ssd0/foke/score_centering/results/followup/runs/fu.pilot_stress.hopper.tis_gae.L4.s1"
+        }
+      ],
+      "chosen_K": 1024,
+      "k_rule_satisfied": true,
+      "k_rule_status": "satisfied",
+      "lag": 4,
+      "median_ratio_by_K": {
+        "1024": 0.24069298176266468,
+        "16": 1.8503290280685418,
+        "256": 0.46748762489703427,
+        "64": 0.8949786132057813
+      },
+      "n_full_age_checkpoints": 4
+    }
+  },
+  "tasks_considered": [
+    "lunar",
+    "hopper"
+  ]
+}

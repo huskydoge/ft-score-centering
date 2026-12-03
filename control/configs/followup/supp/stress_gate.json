@@ -1,0 +1,158 @@
+{
+  "tasks": {
+    "fetch": {
+      "activation_thresholds": {
+        "min_rel_correction": 0.01,
+        "min_tail_mass": 0.001,
+        "rule": "both must hold, else the TIS confirmatory block is replaced by frozen diagnostics and reported as inactive",
+        "statistic": "rel_center_grad_unbiased"
+      },
+      "fresh_gate_tis": true,
+      "kl_window": [
+        0.01,
+        0.1
+      ],
+      "mechanism_active": null,
+      "rows": {
+        "16": {
+          "auc_by_seed": {
+            "0": -43.92528478174603,
+            "1": -41.244986527777776
+          },
+          "calibrated": true,
+          "center_grad_norm_median": 0.032760507244406045,
+          "clip_fraction_median": 0.03654761904761905,
+          "ess_weight_frac_median": 0.8530087009433844,
+          "full_age_updates_by_seed": {
+            "0": 39,
+            "1": 39
+          },
+          "kl_q_p_median": 0.11040796218736379,
+          "kl_q_p_p95_median": 0.2553940352527529,
+          "ratio_q99_median": 2.7610914303186673,
+          "rel_center_grad_median": 0.07592581594608686,
+          "rel_center_grad_unbiased_median": 0.05126081935334833,
+          "tail_mass_median": 0.02298497440723929
+        },
+        "4": {
+          "auc_by_seed": {
+            "0": -40.55799371031746,
+            "1": -39.68454631944445
+          },
+          "calibrated": true,
+          "center_grad_norm_median": 0.007378159038280161,
+          "clip_fraction_median": 0.0,
+          "ess_weight_frac_median": 0.9826618252166097,
+          "full_age_updates_by_seed": {
+            "0": 51,
+            "1": 51
+          },
+          "kl_q_p_median": 0.00858144530869263,
+          "kl_q_p_p95_median": 0.01914972406264413,
+          "ratio_q99_median": 1.3733516324134443,
+          "rel_center_grad_median": 0.01632974486999917,
+          "rel_center_grad_unbiased_median": -0.0033557240645423845,
+          "tail_mass_median": 2.680602157657996e-06
+        },
+        "64": {
+          "auc_by_seed": {
+            "0": -45.946942797619045,
+            "1": -41.35411503968254
+          },
+          "calibrated": false,
+          "center_grad_norm_median": "nan",
+          "clip_fraction_median": "nan",
+          "ess_weight_frac_median": "nan",
+          "full_age_updates_by_seed": {
+            "0": 0,
+            "1": 0
+          },
+          "kl_q_p_median": "nan",
+          "kl_q_p_p95_median": null,
+          "ratio_q99_median": null,
+          "rel_center_grad_median": "nan",
+          "rel_center_grad_unbiased_median": "nan",
+          "tail_mass_median": "nan"
+        }
+      },
+      "selected_lag": null
+    },
+    "swimmer": {
+      "activation_thresholds": {
+        "min_rel_correction": 0.01,
+        "min_tail_mass": 0.001,
+        "rule": "both must hold, else the TIS confirmatory block is replaced by frozen diagnostics and reported as inactive",
+        "statistic": "rel_center_grad_unbiased"
+      },
+      "fresh_gate_tis": false,
+      "kl_window": [
+        0.01,
+        0.1
+      ],
+      "mechanism_active": false,
+      "rows": {
+        "16": {
+          "auc_by_seed": {
+            "0": 19.520512836322734,
+            "1": 20.93282921869845
+          },
+          "calibrated": true,
+          "center_grad_norm_median": 0.1442429097613044,
+          "clip_fraction_median": 0.11625,
+          "ess_weight_frac_median": 0.5733045706481714,
+          "full_age_updates_by_seed": {
+            "0": 32,
+            "1": 32
+          },
+          "kl_q_p_median": 0.7133876645395525,
+          "kl_q_p_p95_median": 0.9199858275927936,
+          "ratio_q99_median": 7.698176808471371,
+          "rel_center_grad_median": 0.5123027398837692,
+          "rel_center_grad_unbiased_median": 0.5101368828808046,
+          "tail_mass_median": 0.2621554014611849
+        },
+        "4": {
+          "auc_by_seed": {
+            "0": 18.88442768206972,
+            "1": 19.123159919844618
+          },
+          "calibrated": true,
+          "center_grad_norm_median": 0.0074217655267812795,
+          "clip_fraction_median": 0.0005,
+          "ess_weight_frac_median": 0.9632085552117189,
+          "full_age_updates_by_seed": {
+            "0": 44,
+            "1": 44
+          },
+          "kl_q_p_median": 0.01876426333971712,
+          "kl_q_p_p95_median": 0.02707672025941812,
+          "ratio_q99_median": 1.550624590088584,
+          "rel_center_grad_median": 0.026386385857215675,
+          "rel_center_grad_unbiased_median": 0.004591630678412225,
+          "tail_mass_median": 6.775355247531106e-05
+        },
+        "64": {
+          "auc_by_seed": {
+            "0": 18.209932049918717,
+            "1": 19.939140759000676
+          },
+          "calibrated": false,
+          "center_grad_norm_median": "nan",
+          "clip_fraction_median": "nan",
+          "ess_weight_frac_median": "nan",
+          "full_age_updates_by_seed": {
+            "0": 0,
+            "1": 0
+          },
+          "kl_q_p_median": "nan",
+          "kl_q_p_p95_median": null,
+          "ratio_q99_median": null,
+          "rel_center_grad_median": "nan",
+          "rel_center_grad_unbiased_median": "nan",
+          "tail_mass_median": "nan"
+        }
+      },
+      "selected_lag": 4
+    }
+  }
+}

@@ -1,0 +1,1053 @@
+{
+  "J_random": 15.530130371003093,
+  "arms": {
+    "off": {
+      "best_lr": "5e-4",
+      "best_mean": 894.6298996570749,
+      "best_se": 25.945827975358657,
+      "chosen": "5e-4",
+      "chosen_lr": 0.0005,
+      "method": "tis_gae",
+      "table": {
+        "1e-3": {
+          "auc_by_seed": {
+            "0": 1015.8607751205053,
+            "1": 786.0549378408025,
+            "2": 795.504683724799,
+            "3": 678.4276293914276,
+            "4": 886.384952834332,
+            "5": 689.3717373941148,
+            "6": 940.3808095049585,
+            "7": 724.8112389092843,
+            "8": 744.649807518502,
+            "9": 790.9946103439945
+          },
+          "failed": {},
+          "lr": 0.001,
+          "mean": 805.244118258272,
+          "mean_complete_only": 805.244118258272,
+          "n": 10,
+          "n_complete": 10,
+          "n_failed": 0,
+          "sd": 110.31329892658253,
+          "se": 34.88412808150084
+        },
+        "2e-3": {
+          "auc_by_seed": {
+            "0": 379.927570057755,
+            "1": 570.6266101989156,
+            "2": 618.5285588815141,
+            "3": 660.051265750073,
+            "4": 94.50148924629666,
+            "5": 399.0689479297116,
+            "6": 463.2133442720897,
+            "7": 59.422039439626666,
+            "8": 341.3638218559222,
+            "9": 387.9404111620739
+          },
+          "failed": {},
+          "lr": 0.002,
+          "mean": 397.4644058793978,
+          "mean_complete_only": 397.4644058793978,
+          "n": 10,
+          "n_complete": 10,
+          "n_failed": 0,
+          "sd": 200.48179694477616,
+          "se": 63.39791077488789
+        },
+        "4e-3": {
+          "auc_by_seed": {
+            "0": 240.50159670930864,
+            "1": 312.87578028736505,
+            "2": 147.00048119240847,
+            "3": 301.2706719243548,
+            "4": 395.41440022841283,
+            "5": 222.03738269124173,
+            "6": 477.80160808805806,
+            "7": 481.79046716873194,
+            "8": 398.2880649281993,
+            "9": 101.34044369257465
+          },
+          "failed": {},
+          "lr": 0.004,
+          "mean": 307.83208969106556,
+          "mean_complete_only": 307.83208969106556,
+          "n": 10,
+          "n_complete": 10,
+          "n_failed": 0,
+          "sd": 131.43326277183542,
+          "se": 41.562847066641545
+        },
+        "5e-4": {
+          "auc_by_seed": {
+            "0": 1045.406685756978,
+            "1": 912.6429414725565,
+            "2": 806.985920545624,
+            "3": 966.8559081195943,
+            "4": 887.6588208049059,
+            "5": 820.8050263241673,
+            "6": 955.3833144771838,
+            "7": 784.4839925155483,
+            "8": 844.0508535658097,
+            "9": 922.025532988381
+          },
+          "failed": {},
+          "lr": 0.0005,
+          "mean": 894.6298996570749,
+          "mean_complete_only": 894.6298996570749,
+          "n": 10,
+          "n_complete": 10,
+          "n_failed": 0,
+          "sd": 82.04791218104846,
+          "se": 25.945827975358657
+        }
+      },
+      "tie_threshold": 868.6840716817163,
+      "ties": [
+        "5e-4"
+      ]
+    },
+    "on": {
+      "best_lr": "2e-3",
+      "best_mean": 928.870814812312,
+      "best_se": 60.032431344060804,
+      "chosen": "1e-3",
+      "chosen_lr": 0.001,
+      "method": "tis_gae_sc",
+      "table": {
+        "1e-3": {
+          "auc_by_seed": {
+            "0": 959.3724861877207,
+            "1": 911.8631680309381,
+            "2": 903.2962763794324,
+            "3": 911.0178743442432,
+            "4": 1032.5735855739683,
+            "5": 946.737201223547,
+            "6": 914.2323794812359,
+            "7": 976.9341969255398,
+            "8": 743.5580156278941,
+            "9": 809.0047774201835
+          },
+          "failed": {},
+          "lr": 0.001,
+          "mean": 910.8589961194702,
+          "mean_complete_only": 910.8589961194702,
+          "n": 10,
+          "n_complete": 10,
+          "n_failed": 0,
+          "sd": 82.49894663078813,
+          "se": 26.088457591796466
+        },
+        "2e-3": {
+          "auc_by_seed": {
+            "0": 1049.8878783389875,
+            "1": 893.3406948497112,
+            "2": 824.2175643749656,
+            "3": 851.0906737193403,
+            "4": 1252.02332479939,
+            "5": 1207.437225936856,
+            "6": 834.5214368007557,
+            "7": 650.4108514663401,
+            "8": 947.3436756858148,
+            "9": 778.4348221509592
+          },
+          "failed": {},
+          "lr": 0.002,
+          "mean": 928.870814812312,
+          "mean_complete_only": 928.870814812312,
+          "n": 10,
+          "n_complete": 10,
+          "n_failed": 0,
+          "sd": 189.83921652491549,
+          "se": 60.032431344060804
+        },
+        "4e-3": {
+          "auc_by_seed": {
+            "0": 501.0770275155814,
+            "1": 958.9123784442311,
+            "2": 262.9267936670908,
+            "3": 1004.504421883296,
+            "4": 969.0919807110355,
+            "5": 962.3844567477157,
+            "6": 673.4754268528671,
+            "7": 725.7848480628271,
+            "8": 754.3145603971103,
+            "9": 1033.5683150637121
+          },
+          "failed": {},
+          "lr": 0.004,
+          "mean": 784.6040209345467,
+          "mean_complete_only": 784.6040209345467,
+          "n": 10,
+          "n_complete": 10,
+          "n_failed": 0,
+          "sd": 252.9000453918903,
+          "se": 79.97401637983437
+        },
+        "5e-4": {
+          "auc_by_seed": {
+            "0": 973.5834726697592,
+            "1": 966.263781237092,
+            "2": 824.8055013976261,
+            "3": 803.1591355803062,
+            "4": 1001.368359988884,
+            "5": 768.3262513040144,
+            "6": 936.6119531011213,
+            "7": 827.1354628066521,
+            "8": 778.3587744233243,
+            "9": 783.5755555474765
+          },
+          "failed": {},
+          "lr": 0.0005,
+          "mean": 866.3188248056256,
+          "mean_complete_only": 866.3188248056256,
+          "n": 10,
+          "n_complete": 10,
+          "n_failed": 0,
+          "sd": 91.95892899036586,
+          "se": 29.07996667992443
+        }
+      },
+      "tie_threshold": 868.8383834682512,
+      "ties": [
+        "1e-3",
+        "2e-3"
+      ]
+    }
+  },
+  "code_hash_now": "b3cf11b98b07e996",
+  "complete": true,
+  "computed_utc": "2026-11-07T15:03:58Z",
+  "errors_as_failures": false,
+  "grid": [
+    0.0005,
+    0.001,
+    0.002,
+    0.004
+  ],
+  "inputs": {
+    "LR_DESIGN.md": "2c054705206f83b02cf6610c5c441511831867589123c3418c8073bb6ab8f5f3",
+    "experiment_matrix.yaml": "fb3e661c16aa26bf790e02839abd72bf755e0bbb4166d6d6e4e24fdfb244c9eb",
+    "pilot_resolutions.json": "6943d08c0c8de51251e7b4700f5d5170931384b0b9909e1a3ea6631932fc0943"
+  },
+  "lr_off": 0.0005,
+  "lr_on": 0.001,
+  "pilot_runs": {
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr1e-3.s0": {
+      "arm": "off",
+      "auc": 1015.8607751205053,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "0da7b07fb6a9d44fac6da26b5c79ef4e9de28b628636dcf402f9d298fed78cde",
+      "lr": 0.001,
+      "planned_config_hash": "0da7b07fb6a9d44fac6da26b5c79ef4e9de28b628636dcf402f9d298fed78cde",
+      "seed": 0,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr1e-3.s1": {
+      "arm": "off",
+      "auc": 786.0549378408025,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "55ced52b5a0299fdb340f07e2879ee011a80981a38401b136c37f4d7f132df03",
+      "lr": 0.001,
+      "planned_config_hash": "55ced52b5a0299fdb340f07e2879ee011a80981a38401b136c37f4d7f132df03",
+      "seed": 1,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr1e-3.s2": {
+      "arm": "off",
+      "auc": 795.504683724799,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "3a832129e0ea2566c8c981556914e5f452f80b043f8e5113393b8754f0dc2628",
+      "lr": 0.001,
+      "planned_config_hash": "3a832129e0ea2566c8c981556914e5f452f80b043f8e5113393b8754f0dc2628",
+      "seed": 2,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr1e-3.s3": {
+      "arm": "off",
+      "auc": 678.4276293914276,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "a5d296217fda30f83ab4cfdf6dbf80b0e0333216d699e06cc2cc9ad24705883c",
+      "lr": 0.001,
+      "planned_config_hash": "a5d296217fda30f83ab4cfdf6dbf80b0e0333216d699e06cc2cc9ad24705883c",
+      "seed": 3,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr1e-3.s4": {
+      "arm": "off",
+      "auc": 886.384952834332,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "214f9fa9235f3e9cae2e15bf51fb3e97fb208aabd397bbfdaf4d44d6980118c0",
+      "lr": 0.001,
+      "planned_config_hash": "214f9fa9235f3e9cae2e15bf51fb3e97fb208aabd397bbfdaf4d44d6980118c0",
+      "seed": 4,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr1e-3.s5": {
+      "arm": "off",
+      "auc": 689.3717373941148,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "97b79b7a46eb9ba62080f7aac27feea9a3641f1bd7a26f5caa60ab19451a1c21",
+      "lr": 0.001,
+      "planned_config_hash": "97b79b7a46eb9ba62080f7aac27feea9a3641f1bd7a26f5caa60ab19451a1c21",
+      "seed": 5,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr1e-3.s6": {
+      "arm": "off",
+      "auc": 940.3808095049585,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "15088a8c53b8f0575082a40e77af5c52ed784ece692ce7dfe1586b36c0d09a77",
+      "lr": 0.001,
+      "planned_config_hash": "15088a8c53b8f0575082a40e77af5c52ed784ece692ce7dfe1586b36c0d09a77",
+      "seed": 6,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr1e-3.s7": {
+      "arm": "off",
+      "auc": 724.8112389092843,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "855d20b2369cbaa600a0b130d35f424a37b6983f0c42a2596aae0463abcb1200",
+      "lr": 0.001,
+      "planned_config_hash": "855d20b2369cbaa600a0b130d35f424a37b6983f0c42a2596aae0463abcb1200",
+      "seed": 7,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr1e-3.s8": {
+      "arm": "off",
+      "auc": 744.649807518502,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "aff8e070ea0d4d046c04982e300c12311b5ae7515dc57bc649811b701ea355d1",
+      "lr": 0.001,
+      "planned_config_hash": "aff8e070ea0d4d046c04982e300c12311b5ae7515dc57bc649811b701ea355d1",
+      "seed": 8,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr1e-3.s9": {
+      "arm": "off",
+      "auc": 790.9946103439945,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "a9a67e670a707593d4d9f931622b6cf4f00b9833e4d0355d0674758e816bc874",
+      "lr": 0.001,
+      "planned_config_hash": "a9a67e670a707593d4d9f931622b6cf4f00b9833e4d0355d0674758e816bc874",
+      "seed": 9,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s0": {
+      "arm": "off",
+      "auc": 379.927570057755,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "87856a96422371377a6f10472f74413797805ecac277e2ce10290b371da99ac9",
+      "lr": 0.002,
+      "planned_config_hash": "87856a96422371377a6f10472f74413797805ecac277e2ce10290b371da99ac9",
+      "seed": 0,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1": {
+      "arm": "off",
+      "auc": 570.6266101989156,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "8c70ddd7a69094aa8d3817e69cc376e9c53d70cefd08c7c164eea229f5ec3b3f",
+      "lr": 0.002,
+      "planned_config_hash": "8c70ddd7a69094aa8d3817e69cc376e9c53d70cefd08c7c164eea229f5ec3b3f",
+      "seed": 1,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s2": {
+      "arm": "off",
+      "auc": 618.5285588815141,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "9752c1be432c8c6d650749c221aa6c2e3362dd1531d4bd3fc024d6394aacdc61",
+      "lr": 0.002,
+      "planned_config_hash": "9752c1be432c8c6d650749c221aa6c2e3362dd1531d4bd3fc024d6394aacdc61",
+      "seed": 2,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s3": {
+      "arm": "off",
+      "auc": 660.051265750073,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "428f847fd915e88308f0bb20063dde14bd6ef9515228d60b620e8e5e41822a96",
+      "lr": 0.002,
+      "planned_config_hash": "428f847fd915e88308f0bb20063dde14bd6ef9515228d60b620e8e5e41822a96",
+      "seed": 3,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s4": {
+      "arm": "off",
+      "auc": 94.50148924629666,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "86828439c3bb193181480da3b06b99abdd894960b7253a05b795aa8e87429dde",
+      "lr": 0.002,
+      "planned_config_hash": "86828439c3bb193181480da3b06b99abdd894960b7253a05b795aa8e87429dde",
+      "seed": 4,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s5": {
+      "arm": "off",
+      "auc": 399.0689479297116,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "ce1dee3e2915683b6db1408126b287d49fbf683089cbee8d954336ad983c7b09",
+      "lr": 0.002,
+      "planned_config_hash": "ce1dee3e2915683b6db1408126b287d49fbf683089cbee8d954336ad983c7b09",
+      "seed": 5,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s6": {
+      "arm": "off",
+      "auc": 463.2133442720897,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "929e5beb2f443534e7aeed9e81bd2a3e4140bbad76ec31af5ecd971487e8a579",
+      "lr": 0.002,
+      "planned_config_hash": "929e5beb2f443534e7aeed9e81bd2a3e4140bbad76ec31af5ecd971487e8a579",
+      "seed": 6,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s7": {
+      "arm": "off",
+      "auc": 59.422039439626666,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "c2a721c69041190c6361b57d16714ef9125aaa54b2ee74b60be1007366e1a191",
+      "lr": 0.002,
+      "planned_config_hash": "c2a721c69041190c6361b57d16714ef9125aaa54b2ee74b60be1007366e1a191",
+      "seed": 7,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s8": {
+      "arm": "off",
+      "auc": 341.3638218559222,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "e30701fd646d5cfb751ec6b391e06528e6c92c1578a0149d7a2d57d52cb7d5ad",
+      "lr": 0.002,
+      "planned_config_hash": "e30701fd646d5cfb751ec6b391e06528e6c92c1578a0149d7a2d57d52cb7d5ad",
+      "seed": 8,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s9": {
+      "arm": "off",
+      "auc": 387.9404111620739,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "ff9962a03ad57ee452819f95956a1cb61f254e2ad767474a2ee698222d3788cc",
+      "lr": 0.002,
+      "planned_config_hash": "ff9962a03ad57ee452819f95956a1cb61f254e2ad767474a2ee698222d3788cc",
+      "seed": 9,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr4e-3.s0": {
+      "arm": "off",
+      "auc": 240.50159670930864,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "d589ac584d959d6d284d879efc634b91d4a500a7cd85db275651f96cf82374f3",
+      "lr": 0.004,
+      "planned_config_hash": "d589ac584d959d6d284d879efc634b91d4a500a7cd85db275651f96cf82374f3",
+      "seed": 0,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr4e-3.s1": {
+      "arm": "off",
+      "auc": 312.87578028736505,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "82f5f7c8adbd2e27b4d4a865da88c9f8e8694cfd980e4a0bbd7e30bf64262293",
+      "lr": 0.004,
+      "planned_config_hash": "82f5f7c8adbd2e27b4d4a865da88c9f8e8694cfd980e4a0bbd7e30bf64262293",
+      "seed": 1,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr4e-3.s2": {
+      "arm": "off",
+      "auc": 147.00048119240847,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "6ee835fe80f9bb006137023b8a6b7f421b4bbbbc8f45a1e9a5bb42252d517e99",
+      "lr": 0.004,
+      "planned_config_hash": "6ee835fe80f9bb006137023b8a6b7f421b4bbbbc8f45a1e9a5bb42252d517e99",
+      "seed": 2,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr4e-3.s3": {
+      "arm": "off",
+      "auc": 301.2706719243548,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "5f37bdc00f2b5cbed338ccc167be845ae6b32f58f6c9dfd05252f80499875e78",
+      "lr": 0.004,
+      "planned_config_hash": "5f37bdc00f2b5cbed338ccc167be845ae6b32f58f6c9dfd05252f80499875e78",
+      "seed": 3,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr4e-3.s4": {
+      "arm": "off",
+      "auc": 395.41440022841283,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "d104dc9b21fe8e1716b21f7312f6d3472ddcffaf2dfb89f2e74549b5446fa593",
+      "lr": 0.004,
+      "planned_config_hash": "d104dc9b21fe8e1716b21f7312f6d3472ddcffaf2dfb89f2e74549b5446fa593",
+      "seed": 4,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr4e-3.s5": {
+      "arm": "off",
+      "auc": 222.03738269124173,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "5df38f387995a1358d9dddbe06feef15bc9a5732b90465c29e0f4b1d82ecb986",
+      "lr": 0.004,
+      "planned_config_hash": "5df38f387995a1358d9dddbe06feef15bc9a5732b90465c29e0f4b1d82ecb986",
+      "seed": 5,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr4e-3.s6": {
+      "arm": "off",
+      "auc": 477.80160808805806,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "80cc37c8441211d46203927eae7849a73236bfb8c0a6a83c8aa3f4c4d754bcbc",
+      "lr": 0.004,
+      "planned_config_hash": "80cc37c8441211d46203927eae7849a73236bfb8c0a6a83c8aa3f4c4d754bcbc",
+      "seed": 6,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr4e-3.s7": {
+      "arm": "off",
+      "auc": 481.79046716873194,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "64db3eee13c613d12a916c22b595223198fd4a32cb6fc34ea7badc94279eee12",
+      "lr": 0.004,
+      "planned_config_hash": "64db3eee13c613d12a916c22b595223198fd4a32cb6fc34ea7badc94279eee12",
+      "seed": 7,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr4e-3.s8": {
+      "arm": "off",
+      "auc": 398.2880649281993,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "9aa1ddab57dadb40bf3da6fb83f5c98b8e53238098242d6d969542f5b67e72af",
+      "lr": 0.004,
+      "planned_config_hash": "9aa1ddab57dadb40bf3da6fb83f5c98b8e53238098242d6d969542f5b67e72af",
+      "seed": 8,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr4e-3.s9": {
+      "arm": "off",
+      "auc": 101.34044369257465,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "b780dcc02d7964499b3faed2011073b5cc3616e1a54526eb4e40a55f09244482",
+      "lr": 0.004,
+      "planned_config_hash": "b780dcc02d7964499b3faed2011073b5cc3616e1a54526eb4e40a55f09244482",
+      "seed": 9,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s0": {
+      "arm": "off",
+      "auc": 1045.406685756978,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "16718b92cde076278105cfb92e69f59e87e4e38854d6ee30b1fbcd9a7fef255b",
+      "lr": 0.0005,
+      "planned_config_hash": "16718b92cde076278105cfb92e69f59e87e4e38854d6ee30b1fbcd9a7fef255b",
+      "seed": 0,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s1": {
+      "arm": "off",
+      "auc": 912.6429414725565,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "274e19dad153255a576c3ff28dc4f5450d62130afd5c15964941ddd66840d6ba",
+      "lr": 0.0005,
+      "planned_config_hash": "274e19dad153255a576c3ff28dc4f5450d62130afd5c15964941ddd66840d6ba",
+      "seed": 1,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s2": {
+      "arm": "off",
+      "auc": 806.985920545624,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "85f84dbedc26cf8e17fcdeaf6081251390a60aaf5208ff44c33b61e967a2e3be",
+      "lr": 0.0005,
+      "planned_config_hash": "85f84dbedc26cf8e17fcdeaf6081251390a60aaf5208ff44c33b61e967a2e3be",
+      "seed": 2,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s3": {
+      "arm": "off",
+      "auc": 966.8559081195943,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "8dcf2c70b49bdad5108f2fc9a7b4796a37c88aa4c8aed446282446697f041dac",
+      "lr": 0.0005,
+      "planned_config_hash": "8dcf2c70b49bdad5108f2fc9a7b4796a37c88aa4c8aed446282446697f041dac",
+      "seed": 3,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s4": {
+      "arm": "off",
+      "auc": 887.6588208049059,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "d7ddf773013197c3338c2cb8b658fb7d3d7e856f1ca222f5d5d124bc7a6e6890",
+      "lr": 0.0005,
+      "planned_config_hash": "d7ddf773013197c3338c2cb8b658fb7d3d7e856f1ca222f5d5d124bc7a6e6890",
+      "seed": 4,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s5": {
+      "arm": "off",
+      "auc": 820.8050263241673,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "c95372dbaab54bea8c1f3b694b9c1f97866d6a3a018ae07451482796451d758f",
+      "lr": 0.0005,
+      "planned_config_hash": "c95372dbaab54bea8c1f3b694b9c1f97866d6a3a018ae07451482796451d758f",
+      "seed": 5,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s6": {
+      "arm": "off",
+      "auc": 955.3833144771838,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "32fe148f055858443d0dbca5a3106356605c22296df373cdf8902f90e7b90072",
+      "lr": 0.0005,
+      "planned_config_hash": "32fe148f055858443d0dbca5a3106356605c22296df373cdf8902f90e7b90072",
+      "seed": 6,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s7": {
+      "arm": "off",
+      "auc": 784.4839925155483,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "11ebc8fbd3ae2eac840fa2efd47d9c63d70d9ee2627d7f74ec3aa425be7616a4",
+      "lr": 0.0005,
+      "planned_config_hash": "11ebc8fbd3ae2eac840fa2efd47d9c63d70d9ee2627d7f74ec3aa425be7616a4",
+      "seed": 7,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s8": {
+      "arm": "off",
+      "auc": 844.0508535658097,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "393c47638e622989dc5c93be335b0c24a69569bacc52c3331e56d88f43381b63",
+      "lr": 0.0005,
+      "planned_config_hash": "393c47638e622989dc5c93be335b0c24a69569bacc52c3331e56d88f43381b63",
+      "seed": 8,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s9": {
+      "arm": "off",
+      "auc": 922.025532988381,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "73019e153b1cc22489c525f5e3a64e5fdb67ee89cc42181c2bb12fb37680a2a3",
+      "lr": 0.0005,
+      "planned_config_hash": "73019e153b1cc22489c525f5e3a64e5fdb67ee89cc42181c2bb12fb37680a2a3",
+      "seed": 9,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr1e-3.s0": {
+      "arm": "on",
+      "auc": 959.3724861877207,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "47b5b852524f66a14a14f505ae4c0f93d7802638c64795100a4379022659b3fe",
+      "lr": 0.001,
+      "planned_config_hash": "47b5b852524f66a14a14f505ae4c0f93d7802638c64795100a4379022659b3fe",
+      "seed": 0,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr1e-3.s1": {
+      "arm": "on",
+      "auc": 911.8631680309381,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "9739154272d5cabe27c1d961ffafedad8205860cfb08cfd1a1baeebe617a7d05",
+      "lr": 0.001,
+      "planned_config_hash": "9739154272d5cabe27c1d961ffafedad8205860cfb08cfd1a1baeebe617a7d05",
+      "seed": 1,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr1e-3.s2": {
+      "arm": "on",
+      "auc": 903.2962763794324,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "b0ca90840886941f5d6815e0451ee88e66da2dacd3f38768e171b07f07f228af",
+      "lr": 0.001,
+      "planned_config_hash": "b0ca90840886941f5d6815e0451ee88e66da2dacd3f38768e171b07f07f228af",
+      "seed": 2,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr1e-3.s3": {
+      "arm": "on",
+      "auc": 911.0178743442432,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "422227e7f30dba20540e8712d5153cfd712dc2e25ac15941baf9e96546856bf5",
+      "lr": 0.001,
+      "planned_config_hash": "422227e7f30dba20540e8712d5153cfd712dc2e25ac15941baf9e96546856bf5",
+      "seed": 3,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr1e-3.s4": {
+      "arm": "on",
+      "auc": 1032.5735855739683,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "f3abaf05aff8f4c9618f6d2917bc61c7ce3fc0c47124817b429d978f42f52a9a",
+      "lr": 0.001,
+      "planned_config_hash": "f3abaf05aff8f4c9618f6d2917bc61c7ce3fc0c47124817b429d978f42f52a9a",
+      "seed": 4,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr1e-3.s5": {
+      "arm": "on",
+      "auc": 946.737201223547,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "27615262c973051f638f2996b0276ece8741481ca65c53a68ef34093519ebb53",
+      "lr": 0.001,
+      "planned_config_hash": "27615262c973051f638f2996b0276ece8741481ca65c53a68ef34093519ebb53",
+      "seed": 5,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr1e-3.s6": {
+      "arm": "on",
+      "auc": 914.2323794812359,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "bba4b0e74b9c3c20076d4b5b847d6cacebeac5233f73f72231c624c6d517b16a",
+      "lr": 0.001,
+      "planned_config_hash": "bba4b0e74b9c3c20076d4b5b847d6cacebeac5233f73f72231c624c6d517b16a",
+      "seed": 6,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr1e-3.s7": {
+      "arm": "on",
+      "auc": 976.9341969255398,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "af4f4dae5df87c908731198e132d75a3e110b8d2392e5d457602e1c886d1fb64",
+      "lr": 0.001,
+      "planned_config_hash": "af4f4dae5df87c908731198e132d75a3e110b8d2392e5d457602e1c886d1fb64",
+      "seed": 7,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr1e-3.s8": {
+      "arm": "on",
+      "auc": 743.5580156278941,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "e298b8a22df9befa6f22becdcdccf5c6fa037d291f3e1fb64b8a5db35584a1c5",
+      "lr": 0.001,
+      "planned_config_hash": "e298b8a22df9befa6f22becdcdccf5c6fa037d291f3e1fb64b8a5db35584a1c5",
+      "seed": 8,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr1e-3.s9": {
+      "arm": "on",
+      "auc": 809.0047774201835,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "e1d8609aefe638f7de6cf61e05a0b47c9d2e84daf1b7c7456d94f9b0b3d88b20",
+      "lr": 0.001,
+      "planned_config_hash": "e1d8609aefe638f7de6cf61e05a0b47c9d2e84daf1b7c7456d94f9b0b3d88b20",
+      "seed": 9,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s0": {
+      "arm": "on",
+      "auc": 1049.8878783389875,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "5208af7e6182d4b9b798d662c39ffba59ed36002743d56edeaf93940a2b02b08",
+      "lr": 0.002,
+      "planned_config_hash": "5208af7e6182d4b9b798d662c39ffba59ed36002743d56edeaf93940a2b02b08",
+      "seed": 0,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1": {
+      "arm": "on",
+      "auc": 893.3406948497112,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "5eecd77fd4687dfd1718597beadf638da6c075af7e79f78479f0294470c23e68",
+      "lr": 0.002,
+      "planned_config_hash": "5eecd77fd4687dfd1718597beadf638da6c075af7e79f78479f0294470c23e68",
+      "seed": 1,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s2": {
+      "arm": "on",
+      "auc": 824.2175643749656,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "668acdcf98dab83c536f6888e7f2f68b3fda5869a82fb72d24737a527398b900",
+      "lr": 0.002,
+      "planned_config_hash": "668acdcf98dab83c536f6888e7f2f68b3fda5869a82fb72d24737a527398b900",
+      "seed": 2,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s3": {
+      "arm": "on",
+      "auc": 851.0906737193403,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "86bc6ed6f47baa14251f700f3d81a09f7a3466bc7c2ca4a0950e7b80200c4f03",
+      "lr": 0.002,
+      "planned_config_hash": "86bc6ed6f47baa14251f700f3d81a09f7a3466bc7c2ca4a0950e7b80200c4f03",
+      "seed": 3,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s4": {
+      "arm": "on",
+      "auc": 1252.02332479939,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "89a3581c77a52fc24811ba1d359fe54ed4126c283096400490877c65e547380c",
+      "lr": 0.002,
+      "planned_config_hash": "89a3581c77a52fc24811ba1d359fe54ed4126c283096400490877c65e547380c",
+      "seed": 4,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s5": {
+      "arm": "on",
+      "auc": 1207.437225936856,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "0859db0150cdd52fa6f58ff84f6d5277813adce479bd1614a28ad241d42b5da4",
+      "lr": 0.002,
+      "planned_config_hash": "0859db0150cdd52fa6f58ff84f6d5277813adce479bd1614a28ad241d42b5da4",
+      "seed": 5,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s6": {
+      "arm": "on",
+      "auc": 834.5214368007557,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "112f3f4e65dfc3e6ca84a4a1431566656f2c11d2d5d5ea23dd2e854d9a96f780",
+      "lr": 0.002,
+      "planned_config_hash": "112f3f4e65dfc3e6ca84a4a1431566656f2c11d2d5d5ea23dd2e854d9a96f780",
+      "seed": 6,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s7": {
+      "arm": "on",
+      "auc": 650.4108514663401,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "f41cadd6fa646991d60a463350be5cfccccbe1d1d1522294a05f0520abeb029b",
+      "lr": 0.002,
+      "planned_config_hash": "f41cadd6fa646991d60a463350be5cfccccbe1d1d1522294a05f0520abeb029b",
+      "seed": 7,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s8": {
+      "arm": "on",
+      "auc": 947.3436756858148,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "5b4db3b65d86059418139543559069203da0e0f4ea7b38572ef08774c2b9dc7c",
+      "lr": 0.002,
+      "planned_config_hash": "5b4db3b65d86059418139543559069203da0e0f4ea7b38572ef08774c2b9dc7c",
+      "seed": 8,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s9": {
+      "arm": "on",
+      "auc": 778.4348221509592,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "476a02055cd173ff5bc008ba6b854df259aa83729d672ff7053488afeb953386",
+      "lr": 0.002,
+      "planned_config_hash": "476a02055cd173ff5bc008ba6b854df259aa83729d672ff7053488afeb953386",
+      "seed": 9,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr4e-3.s0": {
+      "arm": "on",
+      "auc": 501.0770275155814,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "0fd85a6b6bfda6747007cd7272a0ad60f1649143b5de9956f5f70197ae18626a",
+      "lr": 0.004,
+      "planned_config_hash": "0fd85a6b6bfda6747007cd7272a0ad60f1649143b5de9956f5f70197ae18626a",
+      "seed": 0,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr4e-3.s1": {
+      "arm": "on",
+      "auc": 958.9123784442311,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "3a807f0e53b493991cca21029fd1532b686799d11eeda9e585afca4183794833",
+      "lr": 0.004,
+      "planned_config_hash": "3a807f0e53b493991cca21029fd1532b686799d11eeda9e585afca4183794833",
+      "seed": 1,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr4e-3.s2": {
+      "arm": "on",
+      "auc": 262.9267936670908,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "80e83be6a0d8c74d54aae06751210d254d021578f50b50cffd1e21317fab3933",
+      "lr": 0.004,
+      "planned_config_hash": "80e83be6a0d8c74d54aae06751210d254d021578f50b50cffd1e21317fab3933",
+      "seed": 2,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr4e-3.s3": {
+      "arm": "on",
+      "auc": 1004.504421883296,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "2f7c286f0f01c584d5ade860566c87d102ebc912f407ebe4eeaf44991d48baad",
+      "lr": 0.004,
+      "planned_config_hash": "2f7c286f0f01c584d5ade860566c87d102ebc912f407ebe4eeaf44991d48baad",
+      "seed": 3,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr4e-3.s4": {
+      "arm": "on",
+      "auc": 969.0919807110355,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "07bcbf01895c8b552e1a41ec60a669fbf2f83842c00e0afa5f0345a8f79f8cf2",
+      "lr": 0.004,
+      "planned_config_hash": "07bcbf01895c8b552e1a41ec60a669fbf2f83842c00e0afa5f0345a8f79f8cf2",
+      "seed": 4,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr4e-3.s5": {
+      "arm": "on",
+      "auc": 962.3844567477157,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "08adf205b508d7bc544cbea6017418fb50c956f621b8f38a63f86ade02794b0d",
+      "lr": 0.004,
+      "planned_config_hash": "08adf205b508d7bc544cbea6017418fb50c956f621b8f38a63f86ade02794b0d",
+      "seed": 5,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr4e-3.s6": {
+      "arm": "on",
+      "auc": 673.4754268528671,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "1a4dcbb0048f2db75fd480df3a6bce765db813ceba229245b7765fa300de4bd9",
+      "lr": 0.004,
+      "planned_config_hash": "1a4dcbb0048f2db75fd480df3a6bce765db813ceba229245b7765fa300de4bd9",
+      "seed": 6,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr4e-3.s7": {
+      "arm": "on",
+      "auc": 725.7848480628271,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "602b5090082ce7e324095940a25f29534ba9ddf6bcf36625adf81fd3fe5bf3f5",
+      "lr": 0.004,
+      "planned_config_hash": "602b5090082ce7e324095940a25f29534ba9ddf6bcf36625adf81fd3fe5bf3f5",
+      "seed": 7,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr4e-3.s8": {
+      "arm": "on",
+      "auc": 754.3145603971103,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "ced0fa2db4e1f6f0fe715b8667a681065df127234aa1d8d28f845698e1fa4a48",
+      "lr": 0.004,
+      "planned_config_hash": "ced0fa2db4e1f6f0fe715b8667a681065df127234aa1d8d28f845698e1fa4a48",
+      "seed": 8,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr4e-3.s9": {
+      "arm": "on",
+      "auc": 1033.5683150637121,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "3bcf6e6f45d6143da8172f4d159d7851c22bfeec3bcefe678b5c8efc762bcc4c",
+      "lr": 0.004,
+      "planned_config_hash": "3bcf6e6f45d6143da8172f4d159d7851c22bfeec3bcefe678b5c8efc762bcc4c",
+      "seed": 9,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s0": {
+      "arm": "on",
+      "auc": 973.5834726697592,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "6e0d8d636cdf97d194a69ed7bc40acb49ec1834a3c211ba89df4cd7052fc6bf3",
+      "lr": 0.0005,
+      "planned_config_hash": "6e0d8d636cdf97d194a69ed7bc40acb49ec1834a3c211ba89df4cd7052fc6bf3",
+      "seed": 0,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s1": {
+      "arm": "on",
+      "auc": 966.263781237092,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "5af7ec0471a3ba6bcdfff3bd34bd8970f367fdac47f907b9ef19961b5396715b",
+      "lr": 0.0005,
+      "planned_config_hash": "5af7ec0471a3ba6bcdfff3bd34bd8970f367fdac47f907b9ef19961b5396715b",
+      "seed": 1,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s2": {
+      "arm": "on",
+      "auc": 824.8055013976261,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "36e7a8c4233f31f34f7af83575f08cf044d8446745f0e2e37e59c75f61ec2d96",
+      "lr": 0.0005,
+      "planned_config_hash": "36e7a8c4233f31f34f7af83575f08cf044d8446745f0e2e37e59c75f61ec2d96",
+      "seed": 2,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s3": {
+      "arm": "on",
+      "auc": 803.1591355803062,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "0f6494e8229ad7518ad19c28a6d5a2c666dcf07a3b91b0df977a53a0dfad57dd",
+      "lr": 0.0005,
+      "planned_config_hash": "0f6494e8229ad7518ad19c28a6d5a2c666dcf07a3b91b0df977a53a0dfad57dd",
+      "seed": 3,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s4": {
+      "arm": "on",
+      "auc": 1001.368359988884,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "63efb1a64ba2b862a4f4fb51ca4a9f3616757d452a9eaa98d7db8397c59c65c5",
+      "lr": 0.0005,
+      "planned_config_hash": "63efb1a64ba2b862a4f4fb51ca4a9f3616757d452a9eaa98d7db8397c59c65c5",
+      "seed": 4,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s5": {
+      "arm": "on",
+      "auc": 768.3262513040144,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "952ed5984a7aab71cf645a078dd66fb3b747dd734f6cec9845dbf12aee6b8372",
+      "lr": 0.0005,
+      "planned_config_hash": "952ed5984a7aab71cf645a078dd66fb3b747dd734f6cec9845dbf12aee6b8372",
+      "seed": 5,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s6": {
+      "arm": "on",
+      "auc": 936.6119531011213,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "3587529bb22aa99fd6c3a8fa0544f3a9e4fb55b64402a088c9aab0d8838c14f0",
+      "lr": 0.0005,
+      "planned_config_hash": "3587529bb22aa99fd6c3a8fa0544f3a9e4fb55b64402a088c9aab0d8838c14f0",
+      "seed": 6,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s7": {
+      "arm": "on",
+      "auc": 827.1354628066521,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "0e5091b8e2633372a1f3afeba8af6c7e566cbcc3fb679c74edd4497ff5ae5f0e",
+      "lr": 0.0005,
+      "planned_config_hash": "0e5091b8e2633372a1f3afeba8af6c7e566cbcc3fb679c74edd4497ff5ae5f0e",
+      "seed": 7,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s8": {
+      "arm": "on",
+      "auc": 778.3587744233243,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "8d1f0e1daf2df11161415ce72f85155a62cc5ec4f2c7e5e77658a7daf56d7739",
+      "lr": 0.0005,
+      "planned_config_hash": "8d1f0e1daf2df11161415ce72f85155a62cc5ec4f2c7e5e77658a7daf56d7739",
+      "seed": 8,
+      "state": "complete"
+    },
+    "fu.pilot_stress.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s9": {
+      "arm": "on",
+      "auc": 783.5755555474765,
+      "code_hash": "b3cf11b98b07e996",
+      "config_hash": "19f7f7e531c08eb0f9ed1b082c8d6653dad74faf1ac12112da965b2c925fd1a5",
+      "lr": 0.0005,
+      "planned_config_hash": "19f7f7e531c08eb0f9ed1b082c8d6653dad74faf1ac12112da965b2c925fd1a5",
+      "seed": 9,
+      "state": "complete"
+    }
+  },
+  "pilot_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "replication_of_F1": false,
+  "rule": "per arm: lr* is the lr with the highest mean undiscounted AUC over the pilot seeds; any lr whose mean is within one seed-SE (the SE of the best lr's mean) of the best counts as tied (mean >= best mean - SE(best)); among tied lrs the smallest is chosen; a failed or non-finite pilot run counts as AUC = J_random for this rule, and the count is reported",
+  "schema": "np_lr_selection_v1",
+  "training_code_hash": "b3cf11b98b07e996"
+}

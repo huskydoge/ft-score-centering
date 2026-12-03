@@ -1,0 +1,41 @@
+% Method schematic: three ways to compute the likelihood of a sampled response.
+% Drawn in TikZ so that all text is set in the document's own fonts.
+\begin{tikzpicture}[x=1cm,y=1cm,
+  st/.style={draw=black,line width=0.4pt,minimum width=0.72cm,minimum height=0.62cm,inner sep=0pt,font=\footnotesize},
+  smp/.style={st,fill=black!80,text=white},
+  trn/.style={st,fill=white},
+  ar/.style={-{Stealth[length=1.5mm,width=1.1mm]},line width=0.4pt},
+  row/.style={font=\footnotesize,anchor=east,inner sep=0pt},
+  ttl/.style={font=\footnotesize,anchor=base west,inner sep=0pt}]
+\def\dx{0.86}
+\def\xo{1.40}
+% ---------- exact recursion
+\begin{scope}[shift={(0,0)}]
+  \node[ttl] at (0,1.55) {Exact $\pi_\theta$: $T$ sequential steps};
+  \node[row] at (0.98,0.525) {states};
+  \foreach \t in {1,...,4} \node[smp] (a\t) at ({\xo+(\t-1)*\dx},0.525) {$h^\star_{\t}$};
+  \foreach \s/\t in {1/2,2/3,3/4} \draw[ar] (a\s.east) -- (a\t.west);
+\end{scope}
+% ---------- K parallel passes
+\begin{scope}[shift={(4.62,0)}]
+  \node[ttl] at (0,1.55) {$K$-pass $\pi^{(K)}_\theta$: $K$ parallel passes};
+  \node[row] at (0.98,0) {pass 1};
+  \node[row] at (0.98,1.05) {pass 2};
+  \foreach \t in {1,...,4} {
+    \node[trn] (b\t) at ({\xo+(\t-1)*\dx},0) {$h^{(1)}_{\t}$};
+    \node[trn] (c\t) at ({\xo+(\t-1)*\dx},1.05) {$h^{(2)}_{\t}$};
+  }
+  \foreach \s/\t in {1/2,2/3,3/4} \draw[ar] (b\s.north) -- (c\t.south west);
+\end{scope}
+% ---------- replay of the sampler's stored states
+\begin{scope}[shift={(9.24,0)}]
+  \node[ttl] at (0,1.55) {Replay ${=}\,\pi_\theta$: one pass on stored states};
+  \node[row] at (0.98,0) {stored};
+  \node[row] at (0.98,1.05) {pass 1};
+  \foreach \t in {1,...,4} {
+    \node[smp] (d\t) at ({\xo+(\t-1)*\dx},0) {$h^\star_{\t}$};
+    \node[trn] (e\t) at ({\xo+(\t-1)*\dx},1.05) {$h^{(1)}_{\t}$};
+  }
+  \foreach \s/\t in {1/2,2/3,3/4} \draw[ar] (d\s.north) -- (e\t.south west);
+\end{scope}
+\end{tikzpicture}%

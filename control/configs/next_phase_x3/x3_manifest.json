@@ -1,0 +1,2410 @@
+{
+  "code_hash": "b3cf11b98b07e996",
+  "design_sha256": "d767dfa1146dda27c1afc3d3ab5d172a6f718a7a8fbd67d6d2d285ae607a0883",
+  "matrix_sha256": "8908033f5aad3fe409777b331247aa6727c949545fdf8945021d7a924196868b",
+  "resolutions_sha256": "6943d08c0c8de51251e7b4700f5d5170931384b0b9909e1a3ea6631932fc0943",
+  "runs": [
+    {
+      "config_hash": "7d202c098e633b17d7ac609dcd40c8ee0f96e420158daa36ba2cbdc2538e5429",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s800",
+      "seed": 800
+    },
+    {
+      "config_hash": "0e5fb16cd698bcae83a3a4451110a77adf28904b3c373e62c90d4794947fd4fb",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s800",
+      "seed": 800
+    },
+    {
+      "config_hash": "59dac719ac9e387af591c417fb4c56d501f66216a7adf42ab55c7125f9ac157f",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s801",
+      "seed": 801
+    },
+    {
+      "config_hash": "184caf2bc4c3d3cba775f00ef6b2a7f1ca479c07ae1fb5b30a3bf794434d5ad5",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s801",
+      "seed": 801
+    },
+    {
+      "config_hash": "f28ddda3a4e8d34782b109990329f19761cfd891282e2db6d5ed7d3d3f85474d",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s802",
+      "seed": 802
+    },
+    {
+      "config_hash": "f96eb4b6162912de3148eba37836a1471b84a89c51b2f1adcff2be487577cb54",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s802",
+      "seed": 802
+    },
+    {
+      "config_hash": "935d9bb9dec90a6648cf618d08985c2a9e671e36695e7379d67d07a40890108e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s803",
+      "seed": 803
+    },
+    {
+      "config_hash": "bd2b46fe93a63b07be0b45f6d127df366cacb85a8d17c00cfe180e3163634ab6",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s803",
+      "seed": 803
+    },
+    {
+      "config_hash": "96746e671222a728dfcfb347966bbe2b9cc896001034b565960c7e0a242d57d5",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s804",
+      "seed": 804
+    },
+    {
+      "config_hash": "62262adb04ac7df59e150dbc849284f5443832dfb046b66fe296e4bf2e7cca9c",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s804",
+      "seed": 804
+    },
+    {
+      "config_hash": "1481ffc164d0c3c954b0b85351e9626a7a685aa4992c1fc315768046b67ba1da",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s805",
+      "seed": 805
+    },
+    {
+      "config_hash": "5280645b06b912fa732e17c74a92c01cbfcc8bca9637180523e1e5c8b0a7e16b",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s805",
+      "seed": 805
+    },
+    {
+      "config_hash": "ef174b300a23f1c943230a71f1405c2c99265d2b1db150658110c0935d4d36a1",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s806",
+      "seed": 806
+    },
+    {
+      "config_hash": "fc9be74d2b2b3bade81d59bf1c4cb08de383f0555ac41e84238bdba8919f37cb",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s806",
+      "seed": 806
+    },
+    {
+      "config_hash": "43c80a6559d6816dda1907bbd6ebe9f8e761613dd53f5ad1be4bcf46621d5d3f",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s807",
+      "seed": 807
+    },
+    {
+      "config_hash": "4ba4bfc5d92d670a7036df829b9d08401bfa054cf2f062cd724f2f62e0935178",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s807",
+      "seed": 807
+    },
+    {
+      "config_hash": "ae1636a3c6587e4eab59dd51b2badbb362d85e2c6446f52a078d2fda5bff24c6",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s808",
+      "seed": 808
+    },
+    {
+      "config_hash": "ab993e64b604d2849504b97bc43650ca803d994b65e435ec490743af00d6783f",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s808",
+      "seed": 808
+    },
+    {
+      "config_hash": "141a75a41e58f387071ecfdcffc7e0646888bf2fe51d59583e1c72a2bd8689dd",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s809",
+      "seed": 809
+    },
+    {
+      "config_hash": "947039577cb0b88478ade191f816d1a467a4917e6aa70276d1e436691dee9791",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s809",
+      "seed": 809
+    },
+    {
+      "config_hash": "f45cd10814a1e5c68276001ef8d463649ad55ac067aad731551294f0a185f0dd",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s810",
+      "seed": 810
+    },
+    {
+      "config_hash": "5360826990291d7794f57bf18e18c2f93845c9770332c82efa855749577b6642",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s810",
+      "seed": 810
+    },
+    {
+      "config_hash": "f247af3255f64cf5cfb0fcda613f81872ae3ffdf091cf2ab0c07f17eaf70c9a1",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s811",
+      "seed": 811
+    },
+    {
+      "config_hash": "344890e289923da0d18f017ac18669c1ec8fe97a3fc378671d97555a120fbc99",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s811",
+      "seed": 811
+    },
+    {
+      "config_hash": "64f4cb4ac657702e7ae769d35377a4b77bc75cdc9911669c043c4b091523385b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s812",
+      "seed": 812
+    },
+    {
+      "config_hash": "1c053c694e0105107a3281b7a55e5446fc5cb8250871670c9bb7ee55c6516a1d",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s812",
+      "seed": 812
+    },
+    {
+      "config_hash": "40383e06ec44343d701ff1e32626c1e71c9c1b1c95e6fab47715923f37538870",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s813",
+      "seed": 813
+    },
+    {
+      "config_hash": "80260a4b68039974b9c55d8d44cd674f04d3f60a73f820fbc3a6327839a6608a",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s813",
+      "seed": 813
+    },
+    {
+      "config_hash": "fc4d5b22f7f0607f7a07caa35cf61212e3fa1d22b18fb9ccee186ed5380cb24b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s814",
+      "seed": 814
+    },
+    {
+      "config_hash": "7386e351cfb8ef75bf7d49f450af3f956214669b28febe3a13ac678c941c66bf",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s814",
+      "seed": 814
+    },
+    {
+      "config_hash": "43675553dc0de489c6b6ddb2fc1b238e656cc7edfe66bc28df82012d40e58f8e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s815",
+      "seed": 815
+    },
+    {
+      "config_hash": "104eb77f6214b93ce407b71fd045e7bfbc9de24c3bae9c2dc6d1603c4d74a5b6",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s815",
+      "seed": 815
+    },
+    {
+      "config_hash": "3324397cbb139df71ae9764c53824b18279b19a65e62e0056e2ae6d37b4296db",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s816",
+      "seed": 816
+    },
+    {
+      "config_hash": "229896ed1c2624e05e49a3d0f6373c806a891f3d1a62f534fc59d59fec41012b",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s816",
+      "seed": 816
+    },
+    {
+      "config_hash": "738dbfc037147e63e1fa04e5b54ea0a4239e8e33f08194e7f5a7a2e924758edc",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s817",
+      "seed": 817
+    },
+    {
+      "config_hash": "39ddba8166404f5b04bcc2707870850244fb3e01ca17e408edf4f53ad1a4c8fc",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s817",
+      "seed": 817
+    },
+    {
+      "config_hash": "c11204165680d30e4ef2df4767899f12dead1d336be0a5e2a3320c7010eeb630",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s818",
+      "seed": 818
+    },
+    {
+      "config_hash": "1a1b58b2a1c92a5473540b7096b08edc32d5203be534c0cd5215b2e5fb076a76",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s818",
+      "seed": 818
+    },
+    {
+      "config_hash": "b529917d24e332835520b52bddf08882891d179d59102d524cd45ed37283f953",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s819",
+      "seed": 819
+    },
+    {
+      "config_hash": "876f7301ece73e9079acd6bacb3f985141ed9bdde3349dd273ba56aed0fd4970",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s819",
+      "seed": 819
+    },
+    {
+      "config_hash": "a3ae9da2705d464fc635113d508d5f00fed027162e83631f3f2447d6f4f800c0",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s820",
+      "seed": 820
+    },
+    {
+      "config_hash": "7c832638f974a4384e4315d44b04b434f4a5ee776f92a78bf3439a2f24d35a36",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s820",
+      "seed": 820
+    },
+    {
+      "config_hash": "39d5e6a714b33d81300f8dc74dc3c3f64b258ee6f23e655966e96249e7b6a9ff",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s821",
+      "seed": 821
+    },
+    {
+      "config_hash": "e4a24be8633be09d017a065dd72ccc243b14ecdfa4dbc2decc08ec77c1a75941",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s821",
+      "seed": 821
+    },
+    {
+      "config_hash": "fd5bd1498aaa40eaeb89d472027c6515065773e07aa7dad11a768e3435f315a3",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s822",
+      "seed": 822
+    },
+    {
+      "config_hash": "cc5631b1cfd2b71f3019744011c0af1d153ce2782fb131a266686643a8aaffe6",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s822",
+      "seed": 822
+    },
+    {
+      "config_hash": "2a45ff11e14276b08cad2372045f1a1b5f8480083c093c40266045a392427443",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s823",
+      "seed": 823
+    },
+    {
+      "config_hash": "a07a37aeab120265025e7ab5c459bad9dd9ee64b797a400f2618416ed1946528",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s823",
+      "seed": 823
+    },
+    {
+      "config_hash": "19120c7ecdfe06ea7ac1215177bc78269fdad24270776d1426255c54f1b91910",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s824",
+      "seed": 824
+    },
+    {
+      "config_hash": "4773f10402d7cc873b1104e07329c9262375fe1ee70d31051a4ed05af0c31b67",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s824",
+      "seed": 824
+    },
+    {
+      "config_hash": "790219840c22ac538fd2be66c92b6a48444c61b8d9495f93e7ad77aa204c4265",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s825",
+      "seed": 825
+    },
+    {
+      "config_hash": "76db6ccd226e19706f78e2a513af6bed7a642bb60ca48dd019cb992fd6f65725",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s825",
+      "seed": 825
+    },
+    {
+      "config_hash": "bdbb43a33bcb560ffab94ff1e63ef3e01512d558e4188611fbeb3dcc15309b19",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s826",
+      "seed": 826
+    },
+    {
+      "config_hash": "70698cd95f2e5535416d97566a32278765deb246072caa446476efe163e6225e",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s826",
+      "seed": 826
+    },
+    {
+      "config_hash": "f990ddd2fb956a0a30b0260f938b01a9e9f87c4560b9831ce98957b685d03f6b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s827",
+      "seed": 827
+    },
+    {
+      "config_hash": "f81517c1011b7b7047b8770a4e49d94d75b24380619a80c531779feb459c8050",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s827",
+      "seed": 827
+    },
+    {
+      "config_hash": "a2a5578f58991378e293776f452728ec7097557ba653d1465cede04570c591ad",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s828",
+      "seed": 828
+    },
+    {
+      "config_hash": "f15fd05d442f3b07577d6b746b48ce6556db67ce9a35af92e65f60423093ac48",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s828",
+      "seed": 828
+    },
+    {
+      "config_hash": "2f571b6398eb1eab2f63943d9431cbc60c623b5f5af8c5be41c79527df2c275b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s829",
+      "seed": 829
+    },
+    {
+      "config_hash": "438e8517c236cb36a3fb06ab5b5cc24ca0cade92230a636fe8c2683888f64c14",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s829",
+      "seed": 829
+    },
+    {
+      "config_hash": "d45f475de6dbb7dd947badb1311ba946eeffe1cb43845f1bd502951536170c41",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s830",
+      "seed": 830
+    },
+    {
+      "config_hash": "290221b67af4bf5c8aacb8ab912964a922d682134feca3fed5c9335a67bde6cd",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s830",
+      "seed": 830
+    },
+    {
+      "config_hash": "bd6d68530159171fac70e0de9972e66ecb6b1c9bee8df892d8a6641f2d659cc7",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s831",
+      "seed": 831
+    },
+    {
+      "config_hash": "77babffa344b33baa4aa7db302a18ed8a4a168fc0e7932342d7024438ff2a08a",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s831",
+      "seed": 831
+    },
+    {
+      "config_hash": "eceee21d15b95539a549ed3079228eed90543dd0dbb8bdb2fc2b2f26d4c05ef9",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s832",
+      "seed": 832
+    },
+    {
+      "config_hash": "9171ca79e5058410100cd424086c4f4a8e28623248afefe776f0d416f202d8c9",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s832",
+      "seed": 832
+    },
+    {
+      "config_hash": "57e55119d2a36a30b6accbe56c8bf866bf7738ad1e695e5184e03c0283888489",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s833",
+      "seed": 833
+    },
+    {
+      "config_hash": "82a27407b216e1cc1291a15f03700093ca3f9599cf2d9d35ec95fa48fa9d217b",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s833",
+      "seed": 833
+    },
+    {
+      "config_hash": "64b737ad288a8416a551bbe5ce63e4875b6d5b2814c7975986d6c8b02b61e0c7",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s834",
+      "seed": 834
+    },
+    {
+      "config_hash": "874ce7119fc1cdcd651f7f6726a0bc050cc4a2134e602444baf84799803f3763",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s834",
+      "seed": 834
+    },
+    {
+      "config_hash": "71f645ccca1430b5c9e02d1b3bc4d21d55a2ab15e8a54f57e8b548d453a55bae",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s835",
+      "seed": 835
+    },
+    {
+      "config_hash": "909cde8a8d822b3db4e3f0998e37eda6c31d6bd9271974d48d2dd78e9e518c54",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s835",
+      "seed": 835
+    },
+    {
+      "config_hash": "690efa2b2b48ba261dd856362682c8037fbd2a2c7297da5f45403bcb4de82b18",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s836",
+      "seed": 836
+    },
+    {
+      "config_hash": "e42138246f17cd9b30794f0662abfb0157b982e882e6b38357db912671659332",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s836",
+      "seed": 836
+    },
+    {
+      "config_hash": "8adfbfbc8de8694de24975cb77e7f809ee206ece8435ceda446086415638ccc2",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s837",
+      "seed": 837
+    },
+    {
+      "config_hash": "c7fefc424132048e0f85db05712a1c2357f8d23cc32f42d3e30896cdfa37e0dd",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s837",
+      "seed": 837
+    },
+    {
+      "config_hash": "54692399992e00f2a298ada2e33f0160f60abf4a859ab950fc4806d6aa92ea3c",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s838",
+      "seed": 838
+    },
+    {
+      "config_hash": "04a788f95fe9f441a9ecf590e76ba81305619058a2eb14b08def6c4f0f54ddeb",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s838",
+      "seed": 838
+    },
+    {
+      "config_hash": "28b9b773729ef295bfca25d5c3ca4c7ac8ac38b96430a24cfc9043ff10a1853d",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s839",
+      "seed": 839
+    },
+    {
+      "config_hash": "41e91ac73c88d40012df9cb4b1d8346831aabc4a98e1d744dacd2e8749ae2253",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s839",
+      "seed": 839
+    },
+    {
+      "config_hash": "76163aca0b14a4b9728b403a711ef4bf488c51a5d0ca8da11520b094ee8877bd",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s840",
+      "seed": 840
+    },
+    {
+      "config_hash": "443ba4d1a039c30d6f0f6b201d17367c582f33ba46df18aef305da26aec1e830",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s840",
+      "seed": 840
+    },
+    {
+      "config_hash": "a55e080ed712b00b53ef3ca557c0e4c4632935ba8eab25909506151d9f20a288",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s841",
+      "seed": 841
+    },
+    {
+      "config_hash": "5cf1745db7ad2040b785b921d62aba9c7928424f94a6b7a06c84c87b7f5e08cc",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s841",
+      "seed": 841
+    },
+    {
+      "config_hash": "7f110657092b55e52f323765d6e6ebfec001163d19b88334c875f72e1bc14149",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s842",
+      "seed": 842
+    },
+    {
+      "config_hash": "e92238a18f157c632be3c579fa02d8d01664bce8a6a38afe3f728c2acfd4acc8",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s842",
+      "seed": 842
+    },
+    {
+      "config_hash": "989b81385012680cf236ba23498699bd0e03e07abb8c57341c69237b9702c488",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s843",
+      "seed": 843
+    },
+    {
+      "config_hash": "47195252ccfd8cd3c18a3a1d24cc3d9290afd12f02982a4de4f4dac60eb8bc27",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s843",
+      "seed": 843
+    },
+    {
+      "config_hash": "72bb5a12662f54f0f40f5ecb8a5e878520d1369a1a676833147093eaad8769d2",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s844",
+      "seed": 844
+    },
+    {
+      "config_hash": "4b24598729c9d6804c238d09d494f7632ac0efcfc9a1eb3ca9b29c4e04dc2f40",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s844",
+      "seed": 844
+    },
+    {
+      "config_hash": "7f6256f105221758ebf6c8093cb592cc1fb5240797e5613bc3c6a354973d75cf",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s845",
+      "seed": 845
+    },
+    {
+      "config_hash": "b518ea0ec66f443fbbdf618122e2cb73ee29f23066469a7aabb62c39ecb303b7",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s845",
+      "seed": 845
+    },
+    {
+      "config_hash": "acb4387479eab787e4139d7d912bee22bb9ce5461751036dca7396ac6720108e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s846",
+      "seed": 846
+    },
+    {
+      "config_hash": "15fe5661175a3b86359b92f2171f993c7580798152d43a9ad26df22eda954d53",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s846",
+      "seed": 846
+    },
+    {
+      "config_hash": "5ca939c088a0d836e0c0911118fc4ab350a561b92ca954f5fd414ad88baf9504",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s847",
+      "seed": 847
+    },
+    {
+      "config_hash": "c2a9d3aa1edf66dc50fc796eb6888479279cbfb05325b56c39ca47056395d448",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s847",
+      "seed": 847
+    },
+    {
+      "config_hash": "79d977b1a24fcef3d3c7af375c7a2f83b8cd1888af2c92f37b75dd2eada049e8",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s848",
+      "seed": 848
+    },
+    {
+      "config_hash": "01f8697f8dccfd47ec00778b9cf740b3bcfaa79e062011c3d2d1df88ca21c1f7",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s848",
+      "seed": 848
+    },
+    {
+      "config_hash": "33e04f076e7551b637c1b10db3ff6d07d993a1f2042cb073724f93575423bcb4",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s849",
+      "seed": 849
+    },
+    {
+      "config_hash": "f37d9ad3d58d4a0eb8d52395961c6c322617634ac3a056da5698de2b7ac0f3bd",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s849",
+      "seed": 849
+    },
+    {
+      "config_hash": "0c22a1187b8e96a487fca0a29a093c8b9e4f2701a414f826868d9fe9f237af89",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s850",
+      "seed": 850
+    },
+    {
+      "config_hash": "f9385605388d3d0c34ae4f018db79db0570fba173072eaed194a6341dd66a070",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s850",
+      "seed": 850
+    },
+    {
+      "config_hash": "ea191c57f22fe1a0ec71fa4506e83002cb98a7cbe5628254d655d74b9c1b7fb4",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s851",
+      "seed": 851
+    },
+    {
+      "config_hash": "d3f25cd855e4d8280cefd509ccbeb203aecb9b56799b742cf8c3d336ff0d1396",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s851",
+      "seed": 851
+    },
+    {
+      "config_hash": "c475b07ae872f51bbe773ced269513ffa914e09649b15c0e81ebfbb87c5a007b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s852",
+      "seed": 852
+    },
+    {
+      "config_hash": "c71106be83cfc5afbfd03f44113b17ad18f0ba3322158e1e5cff59dca44392d5",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s852",
+      "seed": 852
+    },
+    {
+      "config_hash": "f1bb6d7e071aadaed68e7f520fbdfead749d70b5401915573bb73136490f2fcb",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s853",
+      "seed": 853
+    },
+    {
+      "config_hash": "df876461f18453471a3a8b047107d6ca3f921421051069b1a93fe3e94bfb1e5c",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s853",
+      "seed": 853
+    },
+    {
+      "config_hash": "a632c44ecca282ad86e6f5c38e0aa107512ad272f51000c98f1d7fe47f454689",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s854",
+      "seed": 854
+    },
+    {
+      "config_hash": "b1142c9138dbb601b7c582a55dfcf3b73689713b5152cc5f34dd79ee61711728",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s854",
+      "seed": 854
+    },
+    {
+      "config_hash": "55d38db48930ce1447e7506bd0792a28e7aa62078ddaffab1fad10306da13509",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s855",
+      "seed": 855
+    },
+    {
+      "config_hash": "a811e507f50a3ffb97db80afa571d9aa7598e1ff16529747953c6f89ac897b6a",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s855",
+      "seed": 855
+    },
+    {
+      "config_hash": "97c1ae29d35eaf4c5cead9879f0afc881bb45afde0892f964c7945f7a97e2551",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s856",
+      "seed": 856
+    },
+    {
+      "config_hash": "7344b0b29f0e219677fe08e92f8e1801dd92fde8f4eb2271f845b7aa74e425cd",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s856",
+      "seed": 856
+    },
+    {
+      "config_hash": "eff615ac59617c3aef429e339107bb84fae615a89d6d4b21d9371b56001dfa2f",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s857",
+      "seed": 857
+    },
+    {
+      "config_hash": "66ce20dd22f739f72ee92c2e16397465c7a00528270de77c27fded4e40c3c564",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s857",
+      "seed": 857
+    },
+    {
+      "config_hash": "6ba8af87f4f5115f61fdbcce331fff2441f2df6d80d6076a22d12e9211ff7e45",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s858",
+      "seed": 858
+    },
+    {
+      "config_hash": "25a3884b1ed87e5061c49569f7c311a46444f34fe530c0b91d73ba0c45126a9b",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s858",
+      "seed": 858
+    },
+    {
+      "config_hash": "89872a682b4323d2a7112174cc50599e19012d379dcff4a73d4d7aad8589fc2a",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s859",
+      "seed": 859
+    },
+    {
+      "config_hash": "8be6be2843a0717480ef10571717d9b926a8733e3e83adf86e5bb046cb0af045",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s859",
+      "seed": 859
+    },
+    {
+      "config_hash": "5117a7bae299f11fd6f4f13c0c7844c419254dd1be73b2136eb8b5f9d5795e80",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s860",
+      "seed": 860
+    },
+    {
+      "config_hash": "4573b6c2a4e9a31cc5942c00e62a16df49ecad917a548be21103a84a754b6c7b",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s860",
+      "seed": 860
+    },
+    {
+      "config_hash": "811ecd5e4065fe259f1337e66fa8bebb815fb91d731b34c3f06e970b64bcee53",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s861",
+      "seed": 861
+    },
+    {
+      "config_hash": "2936a7690890f3c1868c9829a7c8bcdfc96ef21029dc478bbdf75b22d43f6e2a",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s861",
+      "seed": 861
+    },
+    {
+      "config_hash": "0dca3164366678c3218babc1d932984518808466f76b55615754f40e49383d52",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s862",
+      "seed": 862
+    },
+    {
+      "config_hash": "cd4bc03d7b0a7db1fb1ff7b437351436cd1c5189ee34439fa1caeeb2c2d4e140",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s862",
+      "seed": 862
+    },
+    {
+      "config_hash": "607e29d985d66c545b19e83d2123e7892442df346d6ce2de3462b77dadf99771",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s863",
+      "seed": 863
+    },
+    {
+      "config_hash": "2b4f539b9bdc2d5903423f8ed6de15a0a3db6491a1514fe5a286293944ac1e74",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s863",
+      "seed": 863
+    },
+    {
+      "config_hash": "becb3affb89d0f50483a896acc337fd088fe368bb6078dd81ced6b18179bc899",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s864",
+      "seed": 864
+    },
+    {
+      "config_hash": "4d1b837cda33b965628d54524866eca20580d4014f47c937db7cac62fe1316dc",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s864",
+      "seed": 864
+    },
+    {
+      "config_hash": "def2107028797b5dd6877378b3865b9d3e573476e996727563a66f6fef0f8f56",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s865",
+      "seed": 865
+    },
+    {
+      "config_hash": "16ed42239f5a320726097561628b0196ea28461147e772a39dfb45112f18dd11",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s865",
+      "seed": 865
+    },
+    {
+      "config_hash": "8690ccb0b44758b7cda3b33d0b28741b37313c8ece85c9181025763ebb860bf9",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s866",
+      "seed": 866
+    },
+    {
+      "config_hash": "0be63ce2aaf2d5c675af30254f84172ba991a6c34896884bce572b8459f8d2ce",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s866",
+      "seed": 866
+    },
+    {
+      "config_hash": "8859d62bcf8e574b62298ebe1faf3898ef352e1b67437f95e5be68283a0c231d",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s867",
+      "seed": 867
+    },
+    {
+      "config_hash": "20f48abe604d6ddce2aa2c2b32dd48c307d6bd889460732ab133229faaee303c",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s867",
+      "seed": 867
+    },
+    {
+      "config_hash": "107a6e9fe3a64e117ff3b24e2bd0eafa47560b8db2c1e98173b730dc26d7a7c8",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s868",
+      "seed": 868
+    },
+    {
+      "config_hash": "cc60274ca772ccd359d815fb50d0eedcda3aa76828828ff26ac1551155804ffd",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s868",
+      "seed": 868
+    },
+    {
+      "config_hash": "cc253dff02f3803711ac616298496d673cf52440edba312b8d1219c28257ec07",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s869",
+      "seed": 869
+    },
+    {
+      "config_hash": "761f81d7df17a5c87efb1c2c53b2b290e2e176c4f0ebb82d9e761489b6dc6640",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s869",
+      "seed": 869
+    },
+    {
+      "config_hash": "f4c06b9056b3be9b8621ae73e26a0ef6bdd5b38b9898fd7737c687fa061625d9",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s870",
+      "seed": 870
+    },
+    {
+      "config_hash": "680144673f0613b277b28f936975b4820b067842f6fb45f8739413f588633c86",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s870",
+      "seed": 870
+    },
+    {
+      "config_hash": "7b6c0e7e9b4598cc4dd45a7b3bc0acdb325b0a7e50902a9221a8932401ce0a8c",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s871",
+      "seed": 871
+    },
+    {
+      "config_hash": "f5ac0259ea7b1014831f28db6fa523fcb9159389cf2d66c3a0b530b0e9166264",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s871",
+      "seed": 871
+    },
+    {
+      "config_hash": "7d5b8a681f81d093aa54698644cb3c10394c2d7f7ea01b4dbc0677c603e7c85a",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s872",
+      "seed": 872
+    },
+    {
+      "config_hash": "6c5c0d8d5c215a5f1dbab29065a9faea23ad37db39a8c0c166e41867e55f4caf",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s872",
+      "seed": 872
+    },
+    {
+      "config_hash": "d21dcf03c54ed45e1754dab4ce736de08b15db2a419ecb9759156a6dd781a430",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s873",
+      "seed": 873
+    },
+    {
+      "config_hash": "c972624a3a7f31a1ee92ca89efdb4d6cba18d7363f674fab8e0d26806fe4d2bb",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s873",
+      "seed": 873
+    },
+    {
+      "config_hash": "66ac810468affaa488d731cd8a1cbe2b2fecb29763740efdb7234e8ee988fc42",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s874",
+      "seed": 874
+    },
+    {
+      "config_hash": "11bab40937992c6d8dcb81ba4356e8bf9a634288918bec8e9ac47a1b164164f6",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s874",
+      "seed": 874
+    },
+    {
+      "config_hash": "0b03b85a699a79774afeb33fe036d133d4d588d7c8edb82ae9157d933a385e4c",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s875",
+      "seed": 875
+    },
+    {
+      "config_hash": "ff6856441010d7581511a247fb8bf75ae8af9d59919f0df8c8c1ac1361c6c5fa",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s875",
+      "seed": 875
+    },
+    {
+      "config_hash": "80ce5c535378590a3604528f1eb2de1b32181bfd715880b605b416bab390cb90",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s876",
+      "seed": 876
+    },
+    {
+      "config_hash": "2b5f96009ca9b2c5ccebfeb283a4252e6eb60fffe5fc27c0bf8b23973ea09bcf",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s876",
+      "seed": 876
+    },
+    {
+      "config_hash": "f84e7cee9aab2debc25c2c317dbb94692c33dbfa89b64f510bff2e058ab32453",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s877",
+      "seed": 877
+    },
+    {
+      "config_hash": "caf2bfda80dde01ac760902811b24c0bfec5ea92cf657883f24e840d785f1f14",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s877",
+      "seed": 877
+    },
+    {
+      "config_hash": "2a43730400db418acb91632106f0d903163a133ac841028686bf4f044ed758d2",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s878",
+      "seed": 878
+    },
+    {
+      "config_hash": "ec63ad54cc966a68e0082d9e61b641cb5129c587c9c7ca1ee1fe2cd463774c44",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s878",
+      "seed": 878
+    },
+    {
+      "config_hash": "49ad57d0d96b45f918a0834cd52f39e84acb35efac18da022715bc9a4434650c",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s879",
+      "seed": 879
+    },
+    {
+      "config_hash": "9ba22615e69b0fbde966df0537bce130b8e01a014de3ae466a8a5b76b6f35a7d",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s879",
+      "seed": 879
+    },
+    {
+      "config_hash": "3467674aab0b0ef03757460b7d35231886170a3d89de09b25ac222ad871fe21e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s880",
+      "seed": 880
+    },
+    {
+      "config_hash": "059f451184a20155f9ee9dfa725785559d9a64a376ee6c9e2032d1ffa03d9772",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s880",
+      "seed": 880
+    },
+    {
+      "config_hash": "2c7f3c58945ea0f8f999aee07f572d9a6911061a6ee08ca140082b1bac07ad90",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s881",
+      "seed": 881
+    },
+    {
+      "config_hash": "087e7086a6403b875250df76b03a74695583c0099148d1b6ab3b23c41ace6595",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s881",
+      "seed": 881
+    },
+    {
+      "config_hash": "8c932f8b3adb9c1b3a063a99288007a7e8ccbf65e91c2712a75e3a49ec37fb4b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s882",
+      "seed": 882
+    },
+    {
+      "config_hash": "d31ab571eb6e149b3d46cc2464e1e9867c16be4fa049b557abb198bf4e955c52",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s882",
+      "seed": 882
+    },
+    {
+      "config_hash": "8a34fa62dcc673e34419d7670476428e2687c96533340592178c27788c01c0b1",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s883",
+      "seed": 883
+    },
+    {
+      "config_hash": "a523cc28a895cd0b4f260628ff2abac74c6076d0f02947488dd1e596cf0441ae",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s883",
+      "seed": 883
+    },
+    {
+      "config_hash": "0f79e2250baac27a98296126a05ca922716bc810b98d0ce812816a582ced6922",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s884",
+      "seed": 884
+    },
+    {
+      "config_hash": "b6c0986dd6db371258828f3f695bb584e59b8f0dea816e5b1438ce4bf8f9860a",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s884",
+      "seed": 884
+    },
+    {
+      "config_hash": "7421bcaab86207f479bd4317864c88d40bf08680683e5623fe5523b2b95c59e3",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s885",
+      "seed": 885
+    },
+    {
+      "config_hash": "f8ace5da5da2bc3cd18673ebc09a742758a29f565fcfd737e8b922e4dc7c6813",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s885",
+      "seed": 885
+    },
+    {
+      "config_hash": "b44bfcf9b67dcfe1594e9dee769375f89f9d70976ef965737603540fe2952e71",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s886",
+      "seed": 886
+    },
+    {
+      "config_hash": "f00af48847958c4dbe029c0b899602bfe94395676f01f9769c92c517e0e71297",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s886",
+      "seed": 886
+    },
+    {
+      "config_hash": "a6bc93fb3b903876e07a7ea61cb9ba3fc97cd0d29e7ecdc18ad3dd5827ec1fee",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s887",
+      "seed": 887
+    },
+    {
+      "config_hash": "adb901d07b3bae03449881c0d550cb8371bac772bcfd4eb9a1e3c4ac97375968",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s887",
+      "seed": 887
+    },
+    {
+      "config_hash": "08c4a3fdb19617591ea237b924976204f50cc3e5f6014671f39d4b4cae10286d",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s888",
+      "seed": 888
+    },
+    {
+      "config_hash": "ea75d186ea5102094cd5e3893b95eec37654e24fca58fa12d66111b1158a0691",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s888",
+      "seed": 888
+    },
+    {
+      "config_hash": "d0bb8fcc00ff2652d38459d1ce8e7abd978cd2ad8d9c8779b409a6ac969b93ee",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s889",
+      "seed": 889
+    },
+    {
+      "config_hash": "420cd3986030a375571f42d668f4b360bb12ef676f4d6e42bc05a7023cddc30f",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s889",
+      "seed": 889
+    },
+    {
+      "config_hash": "be49e823f4751beca4fda2591969981970fc6ed297ca12eb7cde9959cf0accbd",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s890",
+      "seed": 890
+    },
+    {
+      "config_hash": "e4c1cbd6a0315b42a2114d936417bdf843019026727998ae02d9af5ca50bc2c7",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s890",
+      "seed": 890
+    },
+    {
+      "config_hash": "a0252d6670b5bdf2a72737dece985516e3715f86e7ecbf0cb64002ab87b5cdd5",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s891",
+      "seed": 891
+    },
+    {
+      "config_hash": "ba4efbfd98519b699e01e9334451754aaf1bdf2fcd906fcd4c17624c50cacc71",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s891",
+      "seed": 891
+    },
+    {
+      "config_hash": "8054d521c24059fcb255019fb97e35b4f9daae610cf931ceacecc07333d3d2a5",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s892",
+      "seed": 892
+    },
+    {
+      "config_hash": "f631ae3b4b1b3c0005f5a5e0d6486de2564af38f6d29528836ab7c61a1882fa6",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s892",
+      "seed": 892
+    },
+    {
+      "config_hash": "08a72a9770fdadb9af6672026cdde87233b117c06113565b15aea3e3d7fe316d",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s893",
+      "seed": 893
+    },
+    {
+      "config_hash": "70ea5c102d774fa2daa41afdc25765936ab04aade297f05ac4b854ddb797ee9d",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s893",
+      "seed": 893
+    },
+    {
+      "config_hash": "3e95a829c30bc9fe2d14e8f1111f5e3da617559bba86d5d191c9a0c517f6b4f8",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s894",
+      "seed": 894
+    },
+    {
+      "config_hash": "0bdcc103fbc8fed3abe29c48eeac2a60518a18e842e481b708fc37fb871a5445",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s894",
+      "seed": 894
+    },
+    {
+      "config_hash": "9b14df16cbb072ae5e391894e2c85f1cbc9199ec71251292501bab5edd92731e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s895",
+      "seed": 895
+    },
+    {
+      "config_hash": "b9b1b4b0afcb63fea830259f2d1dc0201b663ef0666145c79ba1a384949b113a",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s895",
+      "seed": 895
+    },
+    {
+      "config_hash": "872377f245bcbeeaa4d6a97a6e99f846fde228701a9e78ed9ef223363550b09e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s896",
+      "seed": 896
+    },
+    {
+      "config_hash": "c9537f50b324ec356bea3b959925c731a511632d37cbd350a992ba859c3c7144",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s896",
+      "seed": 896
+    },
+    {
+      "config_hash": "76331f601bf8feb7e3b189f420cdc7bc486a182ef8d91b0a4cbda26f051ed39b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s897",
+      "seed": 897
+    },
+    {
+      "config_hash": "c3d8d24b6395ebff03a73015a94869bc0bd45f52754441e272f72a23d503ecbc",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s897",
+      "seed": 897
+    },
+    {
+      "config_hash": "3e3a7fb5489e553fb46aff5322db907de6da8263563dada7559432f102265ee0",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s898",
+      "seed": 898
+    },
+    {
+      "config_hash": "19d17d90248dd2fa596526866d9f4398430a4cd8753a35c82a733202f9dd51d8",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s898",
+      "seed": 898
+    },
+    {
+      "config_hash": "9bbabbfef8520b9a151419bf8a024ea6e4adc421e284c7b9bcf2040d29ea308c",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s899",
+      "seed": 899
+    },
+    {
+      "config_hash": "b2c22142e6a85a1c7d95759e5fa9dcc18354c0bd190d6dd973318bff9cae6fa8",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s899",
+      "seed": 899
+    },
+    {
+      "config_hash": "5d9e70c26c7b32add30c50bb81771058a13c20ad0a04e65ffb5f9f638fdca06a",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s900",
+      "seed": 900
+    },
+    {
+      "config_hash": "2eefa94f6a748b6b9ed845e4c1d39fecd1db3dc595f3731f2b164decb6e119ed",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s900",
+      "seed": 900
+    },
+    {
+      "config_hash": "20c6c749da98cde01a99e0276bba3e604500eeeef0104d884e8b55730ceb75b7",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s901",
+      "seed": 901
+    },
+    {
+      "config_hash": "4c21c362e2c7a0494aa189692860ee08e303991a8a48874abd83e549683bc4cf",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s901",
+      "seed": 901
+    },
+    {
+      "config_hash": "e14c97cf39feb69ded6be01a136610d853b6a240b52150d9e11d7eb13791d9c3",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s902",
+      "seed": 902
+    },
+    {
+      "config_hash": "978e3d34e6ff4a75655b6e0965b23f246287fd1fa0e01d80fc10139508893ccd",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s902",
+      "seed": 902
+    },
+    {
+      "config_hash": "43f3063d46b2f25c389aec2f552b479b0e997e9420ad3cc7a21a3211b706dddd",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s903",
+      "seed": 903
+    },
+    {
+      "config_hash": "55ad95f7d9c3d9ddee0e5be962c0726e50a891e1c06102f0b8a2a89bd0bfd2dc",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s903",
+      "seed": 903
+    },
+    {
+      "config_hash": "12faa593dc166a5f045c1949755b4cf7fbc8b372d8a0a8edc480b13e76cc733b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s904",
+      "seed": 904
+    },
+    {
+      "config_hash": "79f18252a4ed4b6d829e78339a208faa40d4738d24ba54d11e043f53f19199a8",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s904",
+      "seed": 904
+    },
+    {
+      "config_hash": "957654bfa66bd4529be30dbee45e1ccf25ea68f5cc646116446f26da99816940",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s905",
+      "seed": 905
+    },
+    {
+      "config_hash": "0dcb0b427fa7d2084053355b0eff5594ef356b59225713b1d2078d035366cc86",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s905",
+      "seed": 905
+    },
+    {
+      "config_hash": "d73b76a3a4fbed5d2162a660d42cb5bbcf8456ed28e6eecb897d876c9fd8790a",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s906",
+      "seed": 906
+    },
+    {
+      "config_hash": "49df2cb9f90e48a9c02d382079329c0e34a3f85b60f1f954ea6f85574a19f16d",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s906",
+      "seed": 906
+    },
+    {
+      "config_hash": "238421551bde67e10640965edc0d8f1a4b086a8eb436e04a3fd8cc397539db5d",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s907",
+      "seed": 907
+    },
+    {
+      "config_hash": "42e12ddaa9bcedcdee9dacfc56dbc7906bdde72d35a577a141477ff6f317655a",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s907",
+      "seed": 907
+    },
+    {
+      "config_hash": "ca5c212a0cbac36621be3293fce31d12dd41e63530354880e9372b24931a2a35",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s908",
+      "seed": 908
+    },
+    {
+      "config_hash": "4663b6e6a143dca283abdfb474c6555b0403c5d804ee353aed1b78c58a8bd68d",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s908",
+      "seed": 908
+    },
+    {
+      "config_hash": "7956786d069b0220252bd441a4fd91ffcc88e7e821da938146810afc7127d2db",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s909",
+      "seed": 909
+    },
+    {
+      "config_hash": "ebe349dd1231a11d4c9ae647a738a3b090accda7e25554669b8163fa34e7d9d8",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s909",
+      "seed": 909
+    },
+    {
+      "config_hash": "93fec48401c121762e85a0c3829619ba1126f01d45e081477557e71878db29fc",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s910",
+      "seed": 910
+    },
+    {
+      "config_hash": "b234febf379894e4e040a229013bb832fdcf1514ee5f49c623626d84e81c5c46",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s910",
+      "seed": 910
+    },
+    {
+      "config_hash": "07042be8434f0f753971d7fc7c576bb4a9f2a9a48a32d0f29dc5877b407d7177",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s911",
+      "seed": 911
+    },
+    {
+      "config_hash": "0ffda06887b80f7c474b4f4a42ae3c7d40e2b9ec4a4cd8fa26ee98eb986195fb",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s911",
+      "seed": 911
+    },
+    {
+      "config_hash": "96231beccaeaecd9bfd43a383101125d8ce5d0a16515f2069e74bb03da1deeeb",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s912",
+      "seed": 912
+    },
+    {
+      "config_hash": "6dffabd587c0cd17540fb42120d70ec36f8f57192adf9a0c81147f8aa46d751a",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s912",
+      "seed": 912
+    },
+    {
+      "config_hash": "1546f6c01248b9b3a9f97a988cd8c9fb55b074222ed107ea6394b6fc8ea27756",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s913",
+      "seed": 913
+    },
+    {
+      "config_hash": "b2c69137de962584b5fc47e3c502ee3547b1674be72adf531c40a409c3ff5306",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s913",
+      "seed": 913
+    },
+    {
+      "config_hash": "d79515f4ad6a6d5eb828eb7227ad5af323292df30c9e22ffae9ea1fdea5b815d",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s914",
+      "seed": 914
+    },
+    {
+      "config_hash": "8e876e0ee9dde1591c45e6749a9d8961fde75ebc03a1425aeec8d0e70d812765",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s914",
+      "seed": 914
+    },
+    {
+      "config_hash": "38290932c27453f134a36375fc5b9c74ba0315886d7ac94314a174b80720eb52",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s915",
+      "seed": 915
+    },
+    {
+      "config_hash": "39db57b766cbe36e2402b65a9a12545d1ff96280e278a7800d2c62df5789d647",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s915",
+      "seed": 915
+    },
+    {
+      "config_hash": "43846226669eb270ad627725812ebc2a7923917a3350fbd1bbba6dd54408db21",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s916",
+      "seed": 916
+    },
+    {
+      "config_hash": "292cdfde423d416c61ef7f4289d91f1abd271deaba3318d8f5c71dffed39bc0c",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s916",
+      "seed": 916
+    },
+    {
+      "config_hash": "2d4fdb211a75e0e29f1f5511b5f09de10e1f9668fba74150afba2e1cd403e688",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s917",
+      "seed": 917
+    },
+    {
+      "config_hash": "70a935e6ba2d94f442ee37422b25c504e4d676a3599256ec762f77100db5e65c",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s917",
+      "seed": 917
+    },
+    {
+      "config_hash": "c32a19872949df99ab56a669dbf4958c7827d25d432ae61eeaa5c32913b98ee5",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s918",
+      "seed": 918
+    },
+    {
+      "config_hash": "ea7a6fb8a420657ad2f767e427233f70d43ded3702c00bad2a3337733b5c2a3c",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s918",
+      "seed": 918
+    },
+    {
+      "config_hash": "85bb38ef2f62f00bf369a15cf12664502e8ce1ba130b6a5a7e091b472a492060",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s919",
+      "seed": 919
+    },
+    {
+      "config_hash": "7a1b5cfe525498a4bc43d74b36533e31f315bc744a5485f3f86a8e304f26a4b0",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s919",
+      "seed": 919
+    },
+    {
+      "config_hash": "878118b277e145f31c018bfd04d6aa3217cbe21d4f5b5ee92b00d7b79fb9bbf2",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s920",
+      "seed": 920
+    },
+    {
+      "config_hash": "c62e747c92e3b1356295a6ae3d69aa49ef1903b06fb3370ae311854a3bfc9048",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s920",
+      "seed": 920
+    },
+    {
+      "config_hash": "65a97f8f960b5e54be10a3cf80c3a4d35165bdc15fcb693cc401972cb22d5875",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s921",
+      "seed": 921
+    },
+    {
+      "config_hash": "56a7992dd771d959adeb87119f154e30833760cbf9a631e06f512fea1683cd88",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s921",
+      "seed": 921
+    },
+    {
+      "config_hash": "92aafedb3a59fdd6013c9dbe6dbdfaa472f878d63be6ea55500e36b41530c0a6",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s922",
+      "seed": 922
+    },
+    {
+      "config_hash": "d6778d3f1f9c850e38a417e4a1082641f0b64820c2153e613d4145a04a32a714",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s922",
+      "seed": 922
+    },
+    {
+      "config_hash": "110d42d46adfca089d95b5599e166cf5d48caab6320f625c14ea2e38d67d1cb4",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s923",
+      "seed": 923
+    },
+    {
+      "config_hash": "2832fbd8ab4b07e162dc77fa58b6d6779fd71c65ae0cce9171ad14b894cbe58d",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s923",
+      "seed": 923
+    },
+    {
+      "config_hash": "23963e07a34619626f46e9041529281cf50fe8143ba6b4a156898f1da172f197",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s924",
+      "seed": 924
+    },
+    {
+      "config_hash": "caaa72a4a70b7cd7b6f637fdfe8a88257effbcc2e524e9c1c20928040f787e0e",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s924",
+      "seed": 924
+    },
+    {
+      "config_hash": "433262a4627dbd9e4f932712764b70f27172ebed6915df24d24565de3ab44556",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s925",
+      "seed": 925
+    },
+    {
+      "config_hash": "1b8446a1ec71d3fc17ae9849951f3b9bea782d44ff6f0966fbf8e07f21b5f7d9",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s925",
+      "seed": 925
+    },
+    {
+      "config_hash": "22110f75aaa0cd27040443d2b3be7791285365bf16cb80f95a6484faee345bc7",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s926",
+      "seed": 926
+    },
+    {
+      "config_hash": "6cdbfd6011384e328c70d748889e3b1ff2e9e92c84551f16f968a2d3de3518f3",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s926",
+      "seed": 926
+    },
+    {
+      "config_hash": "ecf74754c9676bbf3cd9f53ce49178b3cfcd28b284eaa73beb8eccc6cb5c0c78",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s927",
+      "seed": 927
+    },
+    {
+      "config_hash": "2198db1222b54a5dbfe62ebe6bddba215f9b3ec19f1afa0eb20f8fae829fce3a",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s927",
+      "seed": 927
+    },
+    {
+      "config_hash": "54d1bab7b6f4bdd28bacef09b029e8d26ed47889f3b9b88f45bed9bd001b719b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s928",
+      "seed": 928
+    },
+    {
+      "config_hash": "24a8f48e7d0299eeff20759ce919fa7253a4ca44eeae08eba69696a0d7a93576",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s928",
+      "seed": 928
+    },
+    {
+      "config_hash": "dcbedf0609dd607fd888dc3c09e434d8deb4488659a9ce34d79992c08300ac60",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s929",
+      "seed": 929
+    },
+    {
+      "config_hash": "6955232d20cb017b75cba8b198f63f464520b6fa3e6acc57f7eac5f1354c6d0f",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s929",
+      "seed": 929
+    },
+    {
+      "config_hash": "255de01c932a40053a4227eaeb47f40eadf754ffae654f192f1a816dae36b02a",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s930",
+      "seed": 930
+    },
+    {
+      "config_hash": "d01c1d038e6775bd94ed8d000793d582b3f2147eb729714a2804756bec5517eb",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s930",
+      "seed": 930
+    },
+    {
+      "config_hash": "62c5f053569886ff20344525e89d9ae8efa9da96cf010d6e0d82a48f1dfea9f0",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s931",
+      "seed": 931
+    },
+    {
+      "config_hash": "4baff83b0f4356cc64954bb856037002efcad4940923f2a16a28602e0a702eb6",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s931",
+      "seed": 931
+    },
+    {
+      "config_hash": "86f4bbb0c23717f044ed69675cdf51b94fb53b83c98d84048cfd2671a3d72479",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s932",
+      "seed": 932
+    },
+    {
+      "config_hash": "9670129e756429f82204f4f8c0b076df6a10a3eb18257f4ce07c4594c1cd1aa8",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s932",
+      "seed": 932
+    },
+    {
+      "config_hash": "d6b2a49d0603579ccbff174f0bedd7636f2c44ef9a19dc183a45fa69898af94e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s933",
+      "seed": 933
+    },
+    {
+      "config_hash": "d70dc127663a6a52a1e8d018f8b6e0d75338671610b936c33800995074954a3b",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s933",
+      "seed": 933
+    },
+    {
+      "config_hash": "a5dff86bb602621370773616d89b98e074780bee2409ea7fbcdd62e29ee6155f",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s934",
+      "seed": 934
+    },
+    {
+      "config_hash": "8b6a24b68f2f600cc221cd1cd25936dee8576866e72215b274a3cbcd8a450842",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s934",
+      "seed": 934
+    },
+    {
+      "config_hash": "f748f89ae581671ee450aeb30480e25d0f882a24b2d53527c23ac73b02fe5b92",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s935",
+      "seed": 935
+    },
+    {
+      "config_hash": "eeb685cd578c89c15a198d9a3b38e4bbd076de2cfbcd89bc1bd97273de55b2d4",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s935",
+      "seed": 935
+    },
+    {
+      "config_hash": "b377c84e62585393f1452ced3bbbc57ea06b88b7caace8dba01a2796929becd7",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s936",
+      "seed": 936
+    },
+    {
+      "config_hash": "addd3cad7016d34a1ee5f3a17fb7172e5b58c1703117b0c57d4e3d9c92cee3ea",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s936",
+      "seed": 936
+    },
+    {
+      "config_hash": "2e61ccc5d1954f5f8014824b49a465a9e6e7ed3f048edc6a5896b1df653401a8",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s937",
+      "seed": 937
+    },
+    {
+      "config_hash": "cd5f6d59be6e5442d06befa067f704e2a069ace01bf20aae00b88d56ffbdaa34",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s937",
+      "seed": 937
+    },
+    {
+      "config_hash": "5cf11e71193d5b07c5d001ea609389e3d0379adc4b4abde7b4942087f7fd0ff8",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s938",
+      "seed": 938
+    },
+    {
+      "config_hash": "7ca4a58b71aed3c5de2ceb11124824f987a504caed4a99e32f030b2fb392cddc",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s938",
+      "seed": 938
+    },
+    {
+      "config_hash": "a4ab232539e8314e59b4ace28950b5deb8670696e323e40c53960720668a9dbd",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s939",
+      "seed": 939
+    },
+    {
+      "config_hash": "5a4faba6add336dbf5903fdcc91b763fca65e537bef8d82df0d30366505deeeb",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s939",
+      "seed": 939
+    },
+    {
+      "config_hash": "128d04a24e551824bf73d9e6bb5a6b8b60acf17e50dfa3f765d3e39193363749",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s940",
+      "seed": 940
+    },
+    {
+      "config_hash": "0dcb527f24a258c361f5fbfb4bbb4b4483cd3e746463d883522327453c5af898",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s940",
+      "seed": 940
+    },
+    {
+      "config_hash": "07f7a85180af51d11f9b8550415f6c9c694043773fb1dab72dfdbcf728e6939b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s941",
+      "seed": 941
+    },
+    {
+      "config_hash": "ee0752688768698c0bc3500a3d5e1269830ccda6fc02c0fa6615df1656d77025",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s941",
+      "seed": 941
+    },
+    {
+      "config_hash": "13aebceb47d7087707630478d97788bf1472b6d310fdde9847c2f2d5caecfa33",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s942",
+      "seed": 942
+    },
+    {
+      "config_hash": "d73ee619ee5abaef9f84dd06501387dd124beaf03adbd3a652d1e83619eb76fc",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s942",
+      "seed": 942
+    },
+    {
+      "config_hash": "fe3d8687a34d60ee0e59356f23df9a14e2124aef028b5484f1e8a5db044e11bb",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s943",
+      "seed": 943
+    },
+    {
+      "config_hash": "571c72b4c1386580f2835d6b267d86e474823d83b63a37486c5b01aceca03efa",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s943",
+      "seed": 943
+    },
+    {
+      "config_hash": "dcaca715adbadfebf987f0c9129674c86229300f7426aeb50200c11235312167",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s944",
+      "seed": 944
+    },
+    {
+      "config_hash": "a5b26373b26f3aa8f7c7f72503d1c17451eab5a99cba0de01ada30281b4ad10c",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s944",
+      "seed": 944
+    },
+    {
+      "config_hash": "3c8e87f35fe2c9a72914141beaf4b33b210fa1480f4e17a29e2bf62f2f307749",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s945",
+      "seed": 945
+    },
+    {
+      "config_hash": "b7e0f605b1bc4753e2588f456ad693c592dc1138875cb449057e9a050e7caf0f",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s945",
+      "seed": 945
+    },
+    {
+      "config_hash": "dd8c52df6684aa87b6d5e34279ff6507cfa7aa8692863e5886eff4a0028d4e49",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s946",
+      "seed": 946
+    },
+    {
+      "config_hash": "d45ac6b8c929c0dd0fbf4f1ea9bebea3b72ce29b5bb5528f2c3dca08a871df4d",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s946",
+      "seed": 946
+    },
+    {
+      "config_hash": "d9b8db13eb1317fbd3732e1b1c9c8de308a535fa838e523d551b5527fc4a5d3f",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s947",
+      "seed": 947
+    },
+    {
+      "config_hash": "9eea1a4ff6f0a2237347d3996569047dc3a30e666e321ffcbb0bd36b8808c2cd",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s947",
+      "seed": 947
+    },
+    {
+      "config_hash": "13da0402cc2e19906b4818d4594bba90850f9c368c32c0fab55da9ddaae851e6",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s948",
+      "seed": 948
+    },
+    {
+      "config_hash": "bbb3f3ccba37efd35267e16456c28afa8695f46f41be6a3e03b5f3bbea192132",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s948",
+      "seed": 948
+    },
+    {
+      "config_hash": "0a2deda25b8e492b3e09432e8a032c6d3d4356f73a9e01ebc92954e1ea56117e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s949",
+      "seed": 949
+    },
+    {
+      "config_hash": "bdc8cf8d8836fd8acc28fbe6d5902f94538f3a3297276b2e5cb56452051c8266",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s949",
+      "seed": 949
+    },
+    {
+      "config_hash": "34c85c2a68b62d326147512d9003382fdd93cd0d69ad543d361cd236e95911d4",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s950",
+      "seed": 950
+    },
+    {
+      "config_hash": "2014d47b64464e9d0d5feb5b7cdbeada899dcd15f5ef99a6e576040d9f839c19",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s950",
+      "seed": 950
+    },
+    {
+      "config_hash": "880f3f533eda13f9df926c5ad75beecd4e5d9799ef1ff207a3885fd2d720194a",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s951",
+      "seed": 951
+    },
+    {
+      "config_hash": "67bd9551af0fc0ccf4c92bb2c4469b2d3307b2ed37f1288da114465893a60398",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s951",
+      "seed": 951
+    },
+    {
+      "config_hash": "d4399037edfe5e6867c1f9daf34d171f4835b74c2450950f9028338d25ecebd4",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s952",
+      "seed": 952
+    },
+    {
+      "config_hash": "db3a4d708a5fcbf276628c144079c44f00f5dd17bd51079875cff92194f11c8c",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s952",
+      "seed": 952
+    },
+    {
+      "config_hash": "f0326206565f8b056b33c3be6752c2adc4e8bd8f8c4e2d97ff68253e064566b9",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s953",
+      "seed": 953
+    },
+    {
+      "config_hash": "8a14301e0352c966a8a8f4ddae8838c2add6a8cf3f2f25f3325948ebe8f23c95",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s953",
+      "seed": 953
+    },
+    {
+      "config_hash": "c0e53e6a0f8d82fb0b7af04de20510de6d239c59a8f3389ebd268bd64f777436",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s954",
+      "seed": 954
+    },
+    {
+      "config_hash": "c7f0b14d75585dd1cc5886e189f7c7c61143f0a93587d1f52e81aea6e1e7c687",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s954",
+      "seed": 954
+    },
+    {
+      "config_hash": "4190bc52905fb5e93e59e6ddc60838fbb66eb2fa8d992072c60f7d2c4bd4b3e1",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s955",
+      "seed": 955
+    },
+    {
+      "config_hash": "5811c7d4fdc74117b08dff313f96335d9861aa96dc8132360c3dd55df257df29",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s955",
+      "seed": 955
+    },
+    {
+      "config_hash": "7e9219676ebb7cb1be819956008a3562e12523547d2e8a742341fcb4c418173c",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s956",
+      "seed": 956
+    },
+    {
+      "config_hash": "c3ba0e64bad3a6efa9c816d8a0d86f6b7ca7ffb770fc388f99c1c75154d048be",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s956",
+      "seed": 956
+    },
+    {
+      "config_hash": "4af1656328245cead7dc0fad34b8e88e5c4bdab0651abfa29d94a8df405aaaef",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s957",
+      "seed": 957
+    },
+    {
+      "config_hash": "62504c0b438958d6ecda3aa17c2eb5ee4bee7d1c3eebc990cfbf87904771ce08",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s957",
+      "seed": 957
+    },
+    {
+      "config_hash": "615f1cc4d595505b190e16156d82570bf77ce82e1aec8ca4a779da8856aea733",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s958",
+      "seed": 958
+    },
+    {
+      "config_hash": "e7906a40ba2920002c5411499483e735411e60e3b712ef7acf3dc8e98dd6cbd9",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s958",
+      "seed": 958
+    },
+    {
+      "config_hash": "6e7dead5eb733b3ac4733565711899d08b27a0b8ac2d25e1235c7426f89ddd0b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s959",
+      "seed": 959
+    },
+    {
+      "config_hash": "84ce0fbf0edd2f5086e35a372b05b6409a655b5061ebe9e7bd090a71cf19654b",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s959",
+      "seed": 959
+    },
+    {
+      "config_hash": "b607a6bbfe7b1bcae07de56b482c00ecd743370f78dd32af196aeabb183784f3",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s960",
+      "seed": 960
+    },
+    {
+      "config_hash": "2698b1f1888e10e88788df5147695fcc09195e250601a18ea80ffd71ad6994be",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s960",
+      "seed": 960
+    },
+    {
+      "config_hash": "5910740feb693a27b25c895edbf66e04c44c30ea62c9406b011f430d80829461",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s961",
+      "seed": 961
+    },
+    {
+      "config_hash": "6ba1666e25a5d103dac27b41b2bcec36659c796ac9ef5f8051e60da7d979beb4",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s961",
+      "seed": 961
+    },
+    {
+      "config_hash": "57324cb5a95f54dac525f12566f81da8cca7663d6391b1fb5ccda51a99af2d96",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s962",
+      "seed": 962
+    },
+    {
+      "config_hash": "74961ea0be658ad861a0ef84655ed7015225103f3f30ffa4775caf85610dd57a",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s962",
+      "seed": 962
+    },
+    {
+      "config_hash": "d964a6b981b2c8070f9a300c22901b128408e2c91ce29585afef4708e47202a4",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s963",
+      "seed": 963
+    },
+    {
+      "config_hash": "7334dc6f825cb671a4fdb5248c0270cd68b8d2fb9b3909ca0bc92305cf18eb13",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s963",
+      "seed": 963
+    },
+    {
+      "config_hash": "d8a851f49cd008595ff429513e0d9e301514ff5323d565bfa85422e4b8b8c682",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s964",
+      "seed": 964
+    },
+    {
+      "config_hash": "8dd2f721edd30c0606872f797d88e8dea3a3ce161a18a226163df809eb1a49e7",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s964",
+      "seed": 964
+    },
+    {
+      "config_hash": "7301654bbbe8340ba56681c1de73a892aaa0f2bc73421485172786615d153a22",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s965",
+      "seed": 965
+    },
+    {
+      "config_hash": "6dd385b04d2f9c476b953ed287f6974f045377407bc58c157d282df9783507b3",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s965",
+      "seed": 965
+    },
+    {
+      "config_hash": "9994e484f7b2f8210d65f5311971bc824655800ea8081b5d84ce9f07e5059b95",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s966",
+      "seed": 966
+    },
+    {
+      "config_hash": "30b95202c1f9c091ba37c58e1dd32abbce25d2188674b663ddf813a6adb800d4",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s966",
+      "seed": 966
+    },
+    {
+      "config_hash": "2ea984900433ee53a5847645ba7789f3c5c9b527be13fc2393c001b0bbc2adbc",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s967",
+      "seed": 967
+    },
+    {
+      "config_hash": "e9f7c6cfd2875e163f780692fd17e4a70d55f12016ab9c3b4895d82ddfb89241",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s967",
+      "seed": 967
+    },
+    {
+      "config_hash": "1b4947c85e8bc59fdd7e1503451c8038c5698ef3cfab3058ff5d3e3cc316212d",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s968",
+      "seed": 968
+    },
+    {
+      "config_hash": "b7052df207fb43523e89ce603dc429c38c0aca1138a771c58137f7e4574a210e",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s968",
+      "seed": 968
+    },
+    {
+      "config_hash": "0a80af3b664cba3fc55393924a75d89a0b3d88cfb0bafd5a3b903457e2cb786a",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s969",
+      "seed": 969
+    },
+    {
+      "config_hash": "848931d76cee94e0dcd27c15969290af74f66d833b2686937068e6b2e80d0b2f",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s969",
+      "seed": 969
+    },
+    {
+      "config_hash": "16370c9901e037bf9f62d2b1c26e5e643f9cdb7d4b8e2b0d608e1c15bef0c13e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s970",
+      "seed": 970
+    },
+    {
+      "config_hash": "3e617af35c5d6fb6e5ff3b140c8c23fb35def744a62e8228372855ba9531b5e8",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s970",
+      "seed": 970
+    },
+    {
+      "config_hash": "a8222fe4f7aceea4d2e1857b845112de58e11c05704c54fc8062757ff196b85c",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s971",
+      "seed": 971
+    },
+    {
+      "config_hash": "603013266f968ad25fa90e84707822bd104b4f4b0b22dad53beff174a3cc05dd",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s971",
+      "seed": 971
+    },
+    {
+      "config_hash": "a9b12dd9b3347f55ea2c09b38aa26bbfdd38c265fdd43a27265d3eda58cee7cb",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s972",
+      "seed": 972
+    },
+    {
+      "config_hash": "4f99f41f89a1bf62a754abe13733d0aec2d57ba5fb8e403c5d19f85c9ccbb81c",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s972",
+      "seed": 972
+    },
+    {
+      "config_hash": "7bd7637df27edeebb71462d712e9113bbd7b2c864915ea16ede12e9f8d74e0f3",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s973",
+      "seed": 973
+    },
+    {
+      "config_hash": "f4c568aa71d2c0d86632febdc32a98150cc8dd2c8da9122bf1baef66688f1cfb",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s973",
+      "seed": 973
+    },
+    {
+      "config_hash": "28924bc781435b558171cb5404edf2f3ad013a6e4315c1f45f38076ac2d4c9bf",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s974",
+      "seed": 974
+    },
+    {
+      "config_hash": "43b6a35006bc2a048cfb7f230e599cfd5bd7f99879dd97a324f32c81451afce9",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s974",
+      "seed": 974
+    },
+    {
+      "config_hash": "f57ff4a7cc135a4d3991704dfaf7c527f697859edf04703db437d4ef4857d9c5",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s975",
+      "seed": 975
+    },
+    {
+      "config_hash": "173d82ebf08e767056c1858d9df2a834f075e43ef5cd8600aef24112eb7b314e",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s975",
+      "seed": 975
+    },
+    {
+      "config_hash": "10aab193efb0e0edccba0eb20ca86f42f09b9b644dc58a6ebb48f8ff09725b9a",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s976",
+      "seed": 976
+    },
+    {
+      "config_hash": "b7dda05082531e328f3936dbb6cbdad973226692348f6d6a8c4d24da383aa610",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s976",
+      "seed": 976
+    },
+    {
+      "config_hash": "7bb34e4bf3453b3208eb3b3a4016cd89682d8efb267d3c554b0ef8a1b52425bc",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s977",
+      "seed": 977
+    },
+    {
+      "config_hash": "b2e1a9144de35c349f37305f3ccc77d0182f9a1ab6bc07ff71c1974da758f2e2",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s977",
+      "seed": 977
+    },
+    {
+      "config_hash": "7b865df1d8c971b9b98d526dc83bc44e921c52afaa0a3ff5a986b89935bb2f7b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s978",
+      "seed": 978
+    },
+    {
+      "config_hash": "01735e0499be5db4f17b8f56ba1fe3937b00f625da905f6f72b8fbdfd17d2e61",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s978",
+      "seed": 978
+    },
+    {
+      "config_hash": "54026d76f5cf73bfc912a2aef4eee531621cb45919bd6f8aefa02d2e048db81b",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s979",
+      "seed": 979
+    },
+    {
+      "config_hash": "c8a1234b0a27a7ea6d04842aaa787081f5bbf10de2401b9f3ee2d4d9fb7bb0e0",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s979",
+      "seed": 979
+    },
+    {
+      "config_hash": "8f149f7dd3e4096d03a8b6eb4f275ed5654898d7b6afe02b049d6e776a5c1546",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s980",
+      "seed": 980
+    },
+    {
+      "config_hash": "14a7f1c85cb199450e101b7392ad797c09d97e1886fb278b26c79cd1506bf3c2",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s980",
+      "seed": 980
+    },
+    {
+      "config_hash": "9db201cf16e6e32cfabcbb7e00b10242d300d8a772390e9c8e317bb19c5e6ada",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s981",
+      "seed": 981
+    },
+    {
+      "config_hash": "6df7d9fa35cdb370f82d2836c215321643726819632d9faaa38b083274b49948",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s981",
+      "seed": 981
+    },
+    {
+      "config_hash": "8b5076e4b27108296f9683570c42819175ec4a84e187d261bcc48cd0203ada46",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s982",
+      "seed": 982
+    },
+    {
+      "config_hash": "437d7025352996d304ccb2a2436edfb2e1e330dde2a89aca1450dd70d8c37b27",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s982",
+      "seed": 982
+    },
+    {
+      "config_hash": "f487616bd47f1f5026918812d42fdf1f0c6a187d0092ded4770f8a134d2649de",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s983",
+      "seed": 983
+    },
+    {
+      "config_hash": "76ace2d2f20bc702f3a82ce352409ac2b5e6c3e2428b35e3a30e23770ed2bc34",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s983",
+      "seed": 983
+    },
+    {
+      "config_hash": "daf822dc25634124177c7cb30389f22e198190b1fb2f101994505a1790d1675f",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s984",
+      "seed": 984
+    },
+    {
+      "config_hash": "2392443f438565e655077f3c42adb62487e63ac8d339a65373a39bf55d26a466",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s984",
+      "seed": 984
+    },
+    {
+      "config_hash": "993d13a83b0810c9c7d83b9d934cb3cee282ce61378ee1dc189c331699a17e4e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s985",
+      "seed": 985
+    },
+    {
+      "config_hash": "61be934bd41645002740db641613238990a698e2a98edbdf7a18458139615ed4",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s985",
+      "seed": 985
+    },
+    {
+      "config_hash": "7e92ff1fc0ff54f94e7b472bda432bece5b0c3c0fbeedf10d0c2c7c2ad716e4e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s986",
+      "seed": 986
+    },
+    {
+      "config_hash": "8f1efad4d84ba904cae763395eb97f2953cbaff38e3da18d378118e014bcc873",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s986",
+      "seed": 986
+    },
+    {
+      "config_hash": "972390693d69473cd0405429c95bdff4cf4a2e8b2f530ad07761f1c8da81249e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s987",
+      "seed": 987
+    },
+    {
+      "config_hash": "da06ddfa699f19c9402c39e7032c247c926383656d3e95b205882b483c9b26dc",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s987",
+      "seed": 987
+    },
+    {
+      "config_hash": "d8e7b510e8ddff975ab02f779004fa15ba1e8ce2202146448edf504b875a4f5e",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s988",
+      "seed": 988
+    },
+    {
+      "config_hash": "d529bb1bf7e414dc50d24b5fbe8e1c6d8c5a0ecd1758fcdbcb00b464288820f0",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s988",
+      "seed": 988
+    },
+    {
+      "config_hash": "2762339e707e45be29c72d827a95fa822beedc6afddda2fb50342bf550b67267",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s989",
+      "seed": 989
+    },
+    {
+      "config_hash": "aae96893ebe8f8c4d015fcf713eab6bef4cf786a331e528bdd0671e21d7ef81d",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s989",
+      "seed": 989
+    },
+    {
+      "config_hash": "f8916929c54c6022b5971af5ab90ed00503bbd30a42034e974b5fc73c63c3787",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s990",
+      "seed": 990
+    },
+    {
+      "config_hash": "4b793ed504a505911d8c34c4e147cebc8f31f08da1908708a49d788140a90829",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s990",
+      "seed": 990
+    },
+    {
+      "config_hash": "0d9830cbb8fb7b0aa3d628df1048620721ce1acb9618dfc429df9fd9829023f3",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s991",
+      "seed": 991
+    },
+    {
+      "config_hash": "7431897f07cb2085fe5e3d2c18bb41a2f596d2e2622a5f393936bff0b2ecc785",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s991",
+      "seed": 991
+    },
+    {
+      "config_hash": "ae2464dd5ace21dd096f0655566920a513d17525d9222014b62a95735a63a2ca",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s992",
+      "seed": 992
+    },
+    {
+      "config_hash": "3f71736d4fc7389283c1a8c5a29e2ad7987b83a58d52434906ec465a00a3f5af",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s992",
+      "seed": 992
+    },
+    {
+      "config_hash": "bb9edf1ec56d2d600fe22961bdcc70cfa8254c0a75ff08e95fdc88cac703cfa7",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s993",
+      "seed": 993
+    },
+    {
+      "config_hash": "e8178904d75641d301a21b0add853d042db7dfab206ae2689d82b78a38621ecb",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s993",
+      "seed": 993
+    },
+    {
+      "config_hash": "9fde19880d2596345782ad39c1c5139ae341e559c9aad77a48f1538f16a112ff",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s994",
+      "seed": 994
+    },
+    {
+      "config_hash": "c6a6bdab849694da1368dd4afb1b0e4748dbc00511055d359433171490f10fd6",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s994",
+      "seed": 994
+    },
+    {
+      "config_hash": "817a838fdc2500095417e0d71989e8be99730ca360d2287f597487ab5bc1d0e2",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s995",
+      "seed": 995
+    },
+    {
+      "config_hash": "49cf04fb5551e406d8c4befbf99ec9a7259c55be43fbc0abf7caa0fb908205d0",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s995",
+      "seed": 995
+    },
+    {
+      "config_hash": "4b28038c5cafadb292618f1c994aac22818c7b14580471cd1b5bcd9517951cbe",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s996",
+      "seed": 996
+    },
+    {
+      "config_hash": "7ca2eea11017e3c1702d77ef12f54451abd528826f47c1a2ac0bff5def883f88",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s996",
+      "seed": 996
+    },
+    {
+      "config_hash": "9411db917a202896ff071b9e1b37becff68386244c9eca6ed866a2886cc3abe6",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s997",
+      "seed": 997
+    },
+    {
+      "config_hash": "b1ee162fc7f7a3ac38618181e22a900055936a496ad04f0ada7c22c1992c8ebf",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s997",
+      "seed": 997
+    },
+    {
+      "config_hash": "fb1f20b31c1c124327186f5ce16f079f13e1d764395c364d6272b9eaaf4407ee",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s998",
+      "seed": 998
+    },
+    {
+      "config_hash": "e010d6e701aa6d8a4d2d9fbbebf3456864a38151fe1efd8b3cedcdc4bdfa0202",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s998",
+      "seed": 998
+    },
+    {
+      "config_hash": "e66cf4184d2b8058ec923a9ac5ec54226ba37c9af2bfcc43f32a8df44c339bb7",
+      "method": "tis_gae",
+      "run_id": "fu.np_x3.hopper.tis_gae.L4.c1.N.K16.lr5e-4.s999",
+      "seed": 999
+    },
+    {
+      "config_hash": "c1d10142a1ba7e3e8afdf2c4f3e605d30b0b19a9b689221d0ef3a75a6109141b",
+      "method": "tis_gae_sc",
+      "run_id": "fu.np_x3.hopper.tis_gae_sc.L4.c1.N.K16.lr5e-4.s999",
+      "seed": 999
+    }
+  ],
+  "written_unix": 1794084657.7618148,
+  "written_utc": "2026-11-07T20:50:57Z"
+}

@@ -1,0 +1,21 @@
+{
+  "actor_lr": {
+    "hopper": {
+      "tis_gae": 0.001,
+      "vtrace": 0.001
+    },
+    "lunar": {
+      "tis_gae": 0.001,
+      "vtrace": 0.001
+    }
+  },
+  "aux_k": 1024,
+  "eval_len": {
+    "hopper": 140.87225806451613,
+    "lunar": 219.97053763440863
+  },
+  "lag": {
+    "hopper": 4,
+    "lunar": 16
+  }
+}

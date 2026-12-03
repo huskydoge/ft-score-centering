@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/runs/*/checkpoints/*.tmp
+results/dev/
+*.egg-info/
+results/**/checkpoints/
+results/**/rollouts/*.npz
+results/**/stdout.log
+results/followup/runs/*/diag/
+results/followup/**/.run.lock
+results/followup/.executor.lock

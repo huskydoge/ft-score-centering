@@ -1,0 +1,13 @@
+# Continue the K=3 SFT from sft-k3 with a fresh schedule, evaluating the 2- and 3-digit levels RL needs.
+base: sft-nanochat.yaml
+seed: 1
+base_model: outputs/fbt_rl/nanochat/sft-k3
+output_dir: outputs/fbt_rl/nanochat/sft-k3-cont
+name: sft-nanochat-k3-cont
+train: {steps: 8000}
+eval:
+  every: 1000
+  sets:
+    t2d2: {terms: [2, 2], digits: [2, 2], count: 256}
+    t3d2: {terms: [3, 3], digits: [2, 2], count: 256}
+    t2d3: {terms: [2, 2], digits: [3, 3], count: 256}

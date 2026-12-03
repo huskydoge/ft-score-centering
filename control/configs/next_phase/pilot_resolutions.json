@@ -1,0 +1,17 @@
+{
+  "actor_lr": {
+    "hopper": {
+      "tis_gae": 0.001,
+      "vtrace": 0.001
+    },
+    "lunar": {
+      "tis_gae": 0.001,
+      "vtrace": 0.001
+    }
+  },
+  "eval_len": {
+    "hopper": 140.87225806451613,
+    "lunar": 219.97053763440863
+  },
+  "note": "copied from configs/followup/pilot_resolutions.json (actor_lr: follow-up lr pilot; eval_len: mean eval episode length, used only for eval-budget commitments). No aux_k: the Gaussian centre K is a per-cell run override chosen by G3."
+}

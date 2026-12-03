@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-02",
+  "user_instruction": "预算无所谓",
+  "context": "sent while the addendum (TIS main block + FrozenLake matrix) was running, after the instruction '没跑的跑完'; it lifts the transition caps that would otherwise censor runs",
+  "caps": {
+    "train_transitions": 300000000,
+    "eval_transitions": 100000000,
+    "diag_clone_transitions": 4000000,
+    "blocks": {
+      "frozenlake": 9000000,
+      "reserve": 20000000,
+      "swimmer_fallback": 24300000,
+      "fetch": 15000000,
+      "supp_main": 30000000,
+      "supp_fetch": 7500000,
+      "supp_vtrace": 15000000
+    }
+  },
+  "unchanged": "gpu_hours cap 144 (no GPU in use); at most two concurrent jobs, one device each; CPU learners; no cloud, paid API, LLM, DDP or extra GPU",
+  "note": "experiment_matrix.yaml is not edited; accounting is unchanged and the report shows usage against both the original and the raised caps"
+}

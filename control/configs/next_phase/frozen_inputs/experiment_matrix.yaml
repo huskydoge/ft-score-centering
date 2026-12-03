@@ -1,0 +1,214 @@
+# Next-phase ("NP") contract. Design and rules are in configs/next_phase/DESIGN.md (written before any NP run).
+# The top-level layout is the follow-up matrix (configs/followup/experiment_matrix.yaml), so that
+# sc_rl.followup.config / schedule / runner / trainer can be reused unchanged. The NP study itself is described
+# under `next_phase:`.
+# Results root: results/next_phase. Configs root: configs/next_phase.
+
+schema_version: 1
+study: score_centering_next_phase
+
+budget:                                   # user 2026-11-06: "no limitation on resources"; caps are set far above the plan
+  train_transitions: 6000000000
+  eval_transitions: 2000000000
+  gpu_hours: 144.0                        # no GPU in use (CPU learners)
+  forecast_reserve: 1.3
+  blocks:
+    pilot_stress: 200000000               # Stage 0 pilots (+ c = 1.5 fallback)
+    np_A: 1500000000                      # Lunar factorial, 960 runs x 1M
+    np_B: 2500000000                      # Hopper L4, 1000 runs x 2M
+    np_C: 200000000                       # Hopper L16, 60 runs x 2M
+    np_V: 400000000                       # V-trace, 80 x 1M + 80 x 2M
+    np_lr: 1000000000                     # conditional lr follow-up (only if F1 shows a benefit)
+    reserve: 500000000                    # batch overshoot of all runs
+  diag_transitions: 300000000             # Stage 2 direction diagnostic and clone checks
+
+resources:
+  max_concurrent_jobs: 32                 # CPU jobs, one thread each (40-core machine)
+  learner_device: cpu
+  env_slots: 4
+  eval_slots: 20
+  omp_num_threads: 1
+
+seeds:
+  pilot: [0, 1, 2]
+  main10: [200, 201, 202, 203, 204, 205, 206, 207, 208, 209]   # follow-up phase (kept so the loader's overlap check runs)
+  np_A: {start: 300, n: 80}
+  np_B_primary: {start: 300, n: 200}
+  np_B: {start: 300, n: 100}
+  np_C: {start: 300, n: 30}
+  np_V: {start: 300, n: 40}
+  eval_env_seed_base: 700000000
+  tuning_eval_offset: 500000
+  random_policy_seed_offset: 900000
+
+defaults:
+  gamma: 0.99
+  gae_lambda: 0.95
+  actor_hidden: [64, 64]
+  critic_hidden: [128, 128]
+  actor_lr: 1.0e-3                        # follow-up lr pilot (configs/followup/pilot_resolutions.json)
+  critic_lr: 1.0e-3
+  critic_epochs: 4
+  critic_minibatch: 256
+  actor_max_grad_norm: 0.5
+  critic_max_grad_norm: 1.0
+  tis_cap: 2.0
+  aux_k: 16
+  adv_norm_eps: 1.0e-8
+  batch_target_transitions: 4096
+  calibration: {transitions: 20000, max_epochs: 20, val_frac: 0.2, sigma_floor: 0.01, target: mc_return}
+  obs_norm: {clip: 10.0, eps: 1.0e-8}
+  checkpoint_every_rounds: 10
+  diag_fractions: [0.1, 0.5, 0.9]
+  per_sample_every_rounds: 10
+  per_sample_n: 256
+  baseline: critic                        # critic | constant (NP option; constant = A_raw from V := mu0)
+
+tasks:
+  lunar:
+    env_id: LunarLander-v3
+    action: discrete
+    horizon: 1000
+    nominal_steps: 1000000
+    pilot_steps: 1000000
+    entropy_coef: 0.001
+    eval: {episodes: 20, final_episodes: 100, det_final_episodes: 20}
+  hopper:
+    env_id: Hopper-v5
+    action: continuous
+    horizon: 1000
+    nominal_steps: 2000000
+    pilot_steps: 2000000
+    entropy_coef: 0.0
+    log_std_init: -0.5
+    log_std_range: [-5.0, 2.0]
+    eval: {episodes: 20, final_episodes: 100, det_final_episodes: 20}
+
+methods:
+  tis_gae:    {algo: tis_gae, sc: false}
+  tis_gae_sc: {algo: tis_gae, sc: true}
+  vtrace:     {algo: vtrace, sc: false, rho_bar: 1.0, c_bar: 1.0, lambda: 1.0, pg_rho_bar: 1.0}
+  vtrace_sc:  {algo: vtrace, sc: true,  rho_bar: 1.0, c_bar: 1.0, lambda: 1.0, pg_rho_bar: 1.0}
+
+frozenlake:                               # unused in NP; kept because the shared loader requires the key
+  env_id: FrozenLake-v1
+  map_name: 4x4
+  is_slippery: true
+  horizon: 100
+  gamma: 1.0
+  groups: 8
+  group_size: 8
+  actor: tabular_16x4
+  actor_lr: 0.01
+  entropy_coef: 0.001
+  actor_max_grad_norm: 1.0
+  tis_cap: 2.0
+  nominal_steps: 100000
+  baselines: [group_loo, oracle_state]
+  stale_lag: 16
+  eval: {every_frac: 0.1, sampled_episodes: 50}
+  gate: {frac_of_gap: 0.5, min_seeds: 2}
+
+pilot:
+  pilot_eval: {episodes: 10, final_episodes: 20, det_final_episodes: 5}
+
+analysis:
+  primary_metric: undisc_auc
+  secondary_metrics: [disc_auc, final_return, return_at_50pct, det_final_return, unstable]
+  ci_level: 0.95
+  bootstrap_resamples: 20000
+  signflip: {flips: 1000000, seed: 12345, two_sided: true}
+  multiple_comparison: holm
+
+next_phase:
+  lags: {lunar: 16, hopper: 4}
+  reference:                              # follow-up phase values (fresh_gate.json; main-block SC-off median AUC)
+    lunar:  {J_random: -189.25150016351404, A_ref: 6.4, delta: 17.988964478165354}
+    hopper: {J_random: 15.530130371003093, A_ref: 983.5, delta: 56.50957265626965}
+  critic_levels:
+    N: {}
+    D1: {calibration: {transitions: 20000, max_epochs: 0, val_frac: 0.2, sigma_floor: 0.01, target: mc_return},
+         critic_epochs: 1, critic_lr: 1.0e-4}
+    D2: {calibration: {transitions: 20000, max_epochs: 0, val_frac: 0.2, sigma_floor: 0.01, target: mc_return},
+         critic_epochs: 0}
+    Z: {baseline: constant, gae_lambda: 1.0}
+  weak_candidates: [D1, D2]               # W = first that passes G2 (+ G1)
+
+  pilots:                                 # Stage 0: SC-off only, pilot seeds, block pilot_stress, full nominal length
+    seeds: pilot
+    diag_fractions: [0.1, 0.2, 0.3, 0.4, 0.5, 0.51, 0.52, 0.53, 0.6, 0.7, 0.8, 0.9, 0.91, 0.92, 0.93]
+    hopper_aux_k: 16
+    configs:                              # [task, algo, lag, cap, critic]
+      - [lunar, tis_gae, 16, 1.0, N]
+      - [lunar, tis_gae, 16, 1.0, D1]
+      - [lunar, tis_gae, 16, 1.0, D2]
+      - [lunar, tis_gae, 16, 1.0, Z]
+      - [lunar, tis_gae, 16, 2.0, N]
+      - [lunar, tis_gae, 16, 2.0, D1]
+      - [lunar, tis_gae, 16, 2.0, D2]
+      - [lunar, tis_gae, 16, 2.0, Z]
+      - [hopper, tis_gae, 4, 1.0, N]
+      - [hopper, tis_gae, 4, 1.0, D1]
+      - [hopper, tis_gae, 4, 1.0, D2]
+      - [hopper, tis_gae, 4, 1.0, Z]
+      - [hopper, tis_gae, 4, 2.0, N]
+      - [hopper, tis_gae, 16, 2.0, N]
+      - [hopper, vtrace, 4, 1.0, N]
+    fallback_cap: 1.5                     # G1: tried once if a task's (c1, N) pilot fails learnability
+
+  gates:
+    G1:
+      normal_c1_frac: 0.5                 # AUC >= J_rand + frac (A_ref - J_rand), median over pilot seeds
+      weak_frac: 0.25                     # W and Z cells
+      ungated: ["c2 N", "layer C"]
+      on_fail: exploratory                # the cell still runs, labelled exploratory, excluded from F1-F3
+    G2:
+      min_fraction: 0.1
+      require_full_age: true
+      statistic: "S = sum corr_sys_sq / sum base_raw^2 pooled over seeds and checkpoints (episode U-statistic)"
+      gaussian_center_k: 1024
+      aux_seed: 5
+      bootstrap: {resamples: 10000, lower_quantile: 0.10, seed: 0}
+      ratio_vs_normal: 2.0
+      on_fail: "W = D1, exploratory"
+    G3:
+      checkpoint_names: [diag_050, diag_090]
+      ladder: [16, 64, 256, 1024]
+      reference_k: 4096
+      replicates: 4
+      ratio_threshold: 0.3333
+      none_pass: 1024
+
+  layers:                                 # Stage 1, confirmatory; priority = launch order (lower first)
+    - {name: np_A, task: lunar,  algo: tis_gae, lag: 16, seeds: np_A,         cells: [[1, N]], priority: 0, family: F1}
+    - {name: np_B, task: hopper, algo: tis_gae, lag: 4,  seeds: np_B_primary, cells: [[1, N]], priority: 0, family: F1}
+    - {name: np_A, task: lunar,  algo: tis_gae, lag: 16, seeds: np_A,         cells: [[1, W], [1, Z], [2, N], [2, W], [2, Z]],
+       priority: 1, family: F3}
+    - {name: np_B, task: hopper, algo: tis_gae, lag: 4,  seeds: np_B,         cells: [[1, W], [1, Z]], priority: 2, family: F3}
+    - {name: np_V, task: lunar,  algo: vtrace,  lag: 16, seeds: np_V,         cells: [[1, N]], priority: 3, family: F3}
+    - {name: np_V, task: hopper, algo: vtrace,  lag: 4,  seeds: np_V,         cells: [[1, N]], priority: 3, family: F3}
+    - {name: np_C, task: hopper, algo: tis_gae, lag: 16, seeds: np_C,         cells: [[2, N]], priority: 4, family: F3}
+    - {name: np_B, task: hopper, algo: tis_gae, lag: 4,  seeds: np_B,         cells: [[2, N]], priority: 5, family: F3}
+
+  interactions:                           # F2, paired per seed over the seeds both cells share
+    - {task: lunar,  a: [1, W], b: [1, N]}
+    - {task: lunar,  a: [1, Z], b: [1, N]}
+    - {task: lunar,  a: [1, N], b: [2, N]}
+    - {task: hopper, a: [1, W], b: [1, N]}
+    - {task: hopper, a: [1, Z], b: [1, N]}
+    - {task: hopper, a: [1, N], b: [2, N]}
+
+  practical:                              # CI only: [arm a] - [arm b]; arm = [c, critic, sc]
+    - {task: lunar,  a: [1, W, on], b: [1, N, off]}
+    - {task: lunar,  a: [1, Z, on], b: [1, N, off]}
+    - {task: lunar,  a: [1, N, on], b: [2, N, off]}
+    - {task: lunar,  a: [1, N, off], b: [2, N, off]}
+    - {task: hopper, a: [1, W, on], b: [1, N, off]}
+    - {task: hopper, a: [1, Z, on], b: [1, N, off]}
+    - {task: hopper, a: [1, N, on], b: [2, N, off]}
+    - {task: hopper, a: [1, N, off], b: [2, N, off]}
+
+  equivalence:
+    lunar:  {equiv: 17.988964478165354}
+    hopper: {equiv: 56.50957265626965, large: 113.0191453125393}
+  dose_response: {seeds_per_cell: 10, checkpoints: [diag_050, diag_090], statistic: "signed sqrt of pooled S (G2)"}

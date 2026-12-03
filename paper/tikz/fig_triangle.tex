@@ -1,0 +1,20 @@
+% The three error terms of Eq. (3) as the edges of a triangle of policies.
+% Each edge is one mismatch; its colour matches the error-share figure and its label names the fix.
+% Sized for a half-width column, with the explanation set beside it.
+\definecolor{cDrift}{HTML}{0072B2}
+\definecolor{cRw}{HTML}{D55E00}
+\definecolor{cScore}{HTML}{A8A8A8}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  pol/.style={draw=black,line width=0.4pt,rounded corners=2pt,fill=white,minimum width=1.75cm,minimum height=0.9cm,inner sep=2pt,font=\small,align=center},
+  edge/.style={line width=2.2pt},
+  lab/.style={font=\footnotesize,align=center,inner sep=2pt,text=black}]
+\node[pol] (E) at (0,2.45) {exact policy\\[1pt]$\pi_\theta$};
+\node[pol] (T) at (-2.2,0) {trainer\\[1pt]$p_\theta=\pi^{(K)}_\theta$};
+\node[pol] (S) at (2.2,0) {sampler\\[1pt]$\mu$};
+\draw[edge,cDrift] (T) -- (S)
+  node[lab,midway,below=1pt] {\textcolor{cDrift}{drift $\Delta_{\mathrm{drift}}$}\\fix: SC};
+\draw[edge,cRw] (E) -- (S)
+  node[lab,midway,anchor=west,xshift=4pt,yshift=4pt] {\textcolor{cRw}{reweighting}\\\textcolor{cRw}{$\Delta_{\mathrm{rw}}$}\\fix: TIS};
+\draw[edge,cScore] (T) -- (E)
+  node[lab,midway,anchor=east,xshift=-4pt,yshift=4pt] {\textcolor{black!60}{score error $\Delta_{\mathrm{score}}$}\\fix: larger $K$, replay};
+\end{tikzpicture}

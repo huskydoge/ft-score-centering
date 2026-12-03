@@ -1,0 +1,298 @@
+{
+  "block": "critic_init",
+  "change": {
+    "critic_bias_init": "first_batch_mean"
+  },
+  "confound": "none in the gradient scale or clipping; the critic still fits the same MC targets afterwards",
+  "core_plan_hash": "145c70492fd60485c0462d5aa43fc43c6bf1023bd72370b41e20778a37c125a7",
+  "core_preregistration_sha256": "d23daf3a7ba944060ef5d5fd84a11899be8b44eadf0749f30ad8d10fc173a5e3",
+  "created_unix": 1792718666.175608,
+  "lag": 16,
+  "methods": [
+    "tis",
+    "tis_sc"
+  ],
+  "metric": "discounted AUC to the frozen endpoint (same eval seeds as core)",
+  "motivation": "claim verification found that initialising the critic output bias near the return scale (-18, -9 or -4) stopped Reacher TIS L=16 from collapsing in 50-60-round diagnostics; this block tests it at full budget with a pre-specified, data-derived rule",
+  "predictions": [
+    "round-0 mean advantage ~ 0 (by construction) and early explained variance higher than core",
+    "TIS no longer collapses (AUC well above random, no degradation events) on most seeds",
+    "TIS SC - TIS much smaller than the core primary effect (+52.6)"
+  ],
+  "questions": [
+    "paired TIS SC - TIS discounted AUC within the ablation",
+    "descriptive comparison with the same seeds in the core primary block"
+  ],
+  "runs": [
+    {
+      "auc_endpoint": 500000,
+      "config_hash": "0c376b0df6b58ce798491cdf63cf715296a581fd456329bba40fd18d24189986",
+      "expected_eval_transitions": 29000,
+      "nominal_steps": 500000,
+      "priority": 0,
+      "run_id": "ablation.critic_init.reacher.tis.L16.cbinit.s100",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_init",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "critic_bias_init": "first_batch_mean"
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_init.reacher.tis.L16.cbinit.s100",
+        "seed": 100,
+        "task": "reacher"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 500000,
+      "config_hash": "248f9b06c92d962a1d74194f17dc4386ce1f5cbd17dc61095f8416424a27f5c3",
+      "expected_eval_transitions": 29000,
+      "nominal_steps": 500000,
+      "priority": 0,
+      "run_id": "ablation.critic_init.reacher.tis_sc.L16.cbinit.s100",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_init",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "critic_bias_init": "first_batch_mean"
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_init.reacher.tis_sc.L16.cbinit.s100",
+        "seed": 100,
+        "task": "reacher"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 500000,
+      "config_hash": "83fda121c7be02c00182e05a27ff942765b39d081839312148e12d6447467082",
+      "expected_eval_transitions": 29000,
+      "nominal_steps": 500000,
+      "priority": 0,
+      "run_id": "ablation.critic_init.reacher.tis.L16.cbinit.s101",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_init",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "critic_bias_init": "first_batch_mean"
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_init.reacher.tis.L16.cbinit.s101",
+        "seed": 101,
+        "task": "reacher"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 500000,
+      "config_hash": "01d4ae13618044487344c779d84e79277d0d2bb187a1913db8b91ef44c29def9",
+      "expected_eval_transitions": 29000,
+      "nominal_steps": 500000,
+      "priority": 0,
+      "run_id": "ablation.critic_init.reacher.tis_sc.L16.cbinit.s101",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_init",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "critic_bias_init": "first_batch_mean"
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_init.reacher.tis_sc.L16.cbinit.s101",
+        "seed": 101,
+        "task": "reacher"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 500000,
+      "config_hash": "fedc2d621a6e0a7721092acd0f7daf267243bf38b9195b2f91c7233a2431cc3d",
+      "expected_eval_transitions": 29000,
+      "nominal_steps": 500000,
+      "priority": 0,
+      "run_id": "ablation.critic_init.reacher.tis.L16.cbinit.s102",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_init",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "critic_bias_init": "first_batch_mean"
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_init.reacher.tis.L16.cbinit.s102",
+        "seed": 102,
+        "task": "reacher"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 500000,
+      "config_hash": "aa08b9480ce55238747d9014101456fe31fc9e580dfea604b359d5b7668f1e17",
+      "expected_eval_transitions": 29000,
+      "nominal_steps": 500000,
+      "priority": 0,
+      "run_id": "ablation.critic_init.reacher.tis_sc.L16.cbinit.s102",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_init",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "critic_bias_init": "first_batch_mean"
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_init.reacher.tis_sc.L16.cbinit.s102",
+        "seed": 102,
+        "task": "reacher"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 500000,
+      "config_hash": "06174cc7d7f4733bd99340e00ebd022ec2fe2feac698e7834ef5a3df70555eaa",
+      "expected_eval_transitions": 29000,
+      "nominal_steps": 500000,
+      "priority": 0,
+      "run_id": "ablation.critic_init.reacher.tis.L16.cbinit.s103",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_init",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "critic_bias_init": "first_batch_mean"
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_init.reacher.tis.L16.cbinit.s103",
+        "seed": 103,
+        "task": "reacher"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 500000,
+      "config_hash": "ad4fb6c6f73c14e4bdae0507b65d41c09f7421c30f679395bf4fd4f5876a2376",
+      "expected_eval_transitions": 29000,
+      "nominal_steps": 500000,
+      "priority": 0,
+      "run_id": "ablation.critic_init.reacher.tis_sc.L16.cbinit.s103",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_init",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "critic_bias_init": "first_batch_mean"
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_init.reacher.tis_sc.L16.cbinit.s103",
+        "seed": 103,
+        "task": "reacher"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 500000,
+      "config_hash": "77c70cecdf3568c9a9bbfb2696a7c267e52fc673966578f905c4a3ffda5e3026",
+      "expected_eval_transitions": 29000,
+      "nominal_steps": 500000,
+      "priority": 0,
+      "run_id": "ablation.critic_init.reacher.tis.L16.cbinit.s104",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_init",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "critic_bias_init": "first_batch_mean"
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_init.reacher.tis.L16.cbinit.s104",
+        "seed": 104,
+        "task": "reacher"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 500000,
+      "config_hash": "3e6c97bb862761d686f3c856e6267a6cb6345f1027befa8c4179629286836f14",
+      "expected_eval_transitions": 29000,
+      "nominal_steps": 500000,
+      "priority": 0,
+      "run_id": "ablation.critic_init.reacher.tis_sc.L16.cbinit.s104",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_init",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "critic_bias_init": "first_batch_mean"
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_init.reacher.tis_sc.L16.cbinit.s104",
+        "seed": 104,
+        "task": "reacher"
+      },
+      "trainer": "mc"
+    }
+  ],
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "status": "exploratory (5 seeds), designed after the core results were seen",
+  "task": "reacher",
+  "versions": {
+    "code_hash": "ec0490bb3a886577",
+    "git_commit": "86f9d2552448932b777e1614225667fbe3cc8d1d",
+    "git_dirty": "True",
+    "gymnasium": "1.2.1",
+    "mujoco": "3.16.0",
+    "numpy": "2.5.4",
+    "platform": "Linux-6.5.0-1024-oem-x86_64-with-glibc2.35",
+    "python": "3.12.14",
+    "torch": "2.8.0+cu128"
+  }
+}

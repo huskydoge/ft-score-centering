@@ -1,0 +1,148 @@
+{
+  "tasks": {
+    "fetch": {
+      "J_random": -49.24,
+      "J_random_se": 0.22024779433422464,
+      "J_random_success": 0.0,
+      "algos": {
+        "tis_gae": {
+          "auc": {
+            "100": -19.8760425,
+            "101": -20.0868259375,
+            "102": -20.17196515625
+          },
+          "final": {
+            "100": -2.02,
+            "101": -2.03,
+            "102": -2.01
+          },
+          "n_pass": 3,
+          "numerical_failures": [],
+          "passed": true,
+          "status": {
+            "100": "complete",
+            "101": "complete",
+            "102": "complete"
+          },
+          "success_final": {
+            "100": 1.0,
+            "101": 1.0,
+            "102": 1.0
+          }
+        },
+        "vtrace": {
+          "auc": {
+            "100": -23.353025625,
+            "101": -23.612876875,
+            "102": -23.18760453125
+          },
+          "final": {
+            "100": -2.83,
+            "101": -3.03,
+            "102": -2.84
+          },
+          "n_pass": 3,
+          "numerical_failures": [],
+          "passed": true,
+          "status": {
+            "100": "complete",
+            "101": "complete",
+            "102": "complete"
+          },
+          "success_final": {
+            "100": 1.0,
+            "101": 1.0,
+            "102": 1.0
+          }
+        }
+      },
+      "delta_auc": 2.1498854375,
+      "delta_rule": "0.05 * (median fresh PPO AUC - random AUC)",
+      "matched_threshold": 0.8,
+      "median_ppo_auc": -6.24229125,
+      "median_ppo_final": -1.86,
+      "ppo_abs_threshold": null,
+      "ppo_auc": {
+        "100": -6.24229125,
+        "101": -6.24103046875,
+        "102": -6.8572596875
+      },
+      "ppo_final": {
+        "100": -1.85,
+        "101": -1.88,
+        "102": -1.86
+      },
+      "ppo_passed": true,
+      "ppo_success_final": {
+        "100": 1.0,
+        "101": 1.0,
+        "102": 1.0
+      },
+      "rule": "success_rate",
+      "success_threshold": 0.8
+    },
+    "swimmer": {
+      "J_random": 0.17635527677175386,
+      "J_random_se": 1.0200313124280087,
+      "algos": {
+        "tis_gae": {
+          "auc": {
+            "100": 27.841057714819048,
+            "101": 27.518678246205635,
+            "102": 26.630145296874336
+          },
+          "final": {
+            "100": 35.92565990906522,
+            "101": 34.9235676856058,
+            "102": 34.0635165082044
+          },
+          "n_pass": 0,
+          "numerical_failures": [],
+          "passed": false,
+          "status": {
+            "100": "complete",
+            "101": "complete",
+            "102": "complete"
+          }
+        },
+        "vtrace": {
+          "auc": {
+            "100": 22.654981241732226,
+            "101": 23.76163665402286,
+            "102": 23.74209116686644
+          },
+          "final": {
+            "100": 26.695591051168208,
+            "101": 29.60768007377509,
+            "102": 28.360168324188923
+          },
+          "n_pass": 0,
+          "numerical_failures": [],
+          "passed": false,
+          "status": {
+            "100": "complete",
+            "101": "complete",
+            "102": "complete"
+          }
+        }
+      },
+      "delta_auc": 2.868253524620018,
+      "delta_rule": "0.05 * (median fresh PPO AUC - random AUC)",
+      "matched_threshold": 42.405124448775986,
+      "median_ppo_auc": 57.54142576917211,
+      "median_ppo_final": 105.74827820678235,
+      "ppo_abs_threshold": 40.0,
+      "ppo_auc": {
+        "100": 80.2421318421669,
+        "101": 49.57046805410337,
+        "102": 57.54142576917211
+      },
+      "ppo_final": {
+        "100": 119.68323976841893,
+        "101": 93.0594367496158,
+        "102": 105.74827820678235
+      },
+      "ppo_passed": true
+    }
+  }
+}

@@ -1,0 +1,175 @@
+# Experiment contract for PROPOSAL.md (score centering in small non-language RL).
+# Values marked "pilot-resolved" are fixed by scripts/pilot.py and written into
+# configs/preregistration.json before any confirmatory run.  run_suite.py refuses
+# to run a confirmatory phase unless the frozen hash matches this file + resolutions.
+
+schema_version: 1
+project: score_centering_rl
+
+budget:
+  gpu_hours: 144.0            # reserved-device hours = process wall time x devices held
+  train_transitions: 150000000
+  eval_transitions: 30000000
+  forecast_reserve: 1.3
+  phase_gpu_hours: {pilot: 16.0, core: 80.0, distortion: 24.0, pilot_transfer: 4.0, transfer: 20.0}
+  # transfer's 25M is split between its own pilot (pilot_transfer) and its 25 confirmatory runs
+  phase_train_transitions: {pilot: 25000000, core: 80000000, distortion: 20000000, pilot_transfer: 10000000,
+                            transfer: 15000000}
+
+resources:
+  max_gpu_workers: 2          # at most two concurrent training jobs, one device each, no DDP
+  max_env_workers_per_job: 8
+  omp_num_threads: 1
+  learner_device: pilot-resolved   # cpu | cuda, chosen by measured throughput
+
+seeds:
+  pilot: [0, 1, 2]
+  confirm10: [100, 101, 102, 103, 104, 105, 106, 107, 108, 109]
+  confirm5: [100, 101, 102, 103, 104]
+  eval_env_seed_base: 900000000   # evaluation episodes use fixed env seeds, disjoint from training
+  gate_env_seed_base: 800000000   # heuristic/random gate episodes
+
+defaults:                      # shared by the four matched actors (PG, SC, TIS, TIS SC)
+  actor_lr: 3.0e-4
+  critic_lr: 1.0e-3
+  actor_max_grad_norm: 0.5
+  critic_max_grad_norm: null
+  critic_epochs: 2
+  critic_minibatch: 256
+  entropy_coef: 0.0
+  tis_cap: 2.0
+  aux_k: 16                    # Gaussian TIS-SC residual samples
+  sampler_kl_penalty: 0.0
+  return_scale: 1.0            # fixed constant dividing rewards for critic and advantage; not per-batch normalization
+  adv_normalization: false
+  checkpoint_every_rounds: 25
+  log_every_rounds: 1
+
+tasks:
+  queue_switch:
+    env_id: QueueSwitch-v0
+    action: discrete
+    horizon: 256
+    gamma: 0.99
+    episodes_per_batch: 8
+    nominal_steps: 500000      # -> 244 rounds, 499712 transitions
+    hidden: [64, 64]
+    eval: {interval_steps: 50000, episodes: 20, final_episodes: 100}
+    env_kwargs: {n_queues: 4, capacity: 32, hot_prob: 0.35, cold_prob: 0.10, hot_period: 64,
+                 queue_cost: 0.01, drop_cost: 1.0, switch_cost: 0.02}
+  reacher:
+    env_id: Reacher-v5
+    action: continuous
+    horizon: 50
+    gamma: 0.99
+    episodes_per_batch: 40
+    nominal_steps: 500000      # -> 250 rounds
+    hidden: [64, 64]
+    log_std_init: -0.5
+    log_std_range: [-5.0, 2.0]
+    eval: {interval_steps: 50000, episodes: 20, final_episodes: 100}
+    smoke_env_id: Pendulum-v1
+  # Optional transfer task. Per-run budget 0.5M (PROPOSAL allows <= 1M): the 150M global cap minus
+  # pilot (~25M), core (80M) and distortion (20M) leaves ~25M for the MiniGrid pilot plus 25 runs.
+  minigrid_doorkey:
+    env_id: MiniGrid-DoorKey-6x6-v0
+    action: discrete
+    horizon: 360               # env max_steps for 6x6 (10 * 6^2); success terminates earlier
+    variable_length: true
+    gamma: 0.99
+    episodes_per_batch: 16
+    nominal_steps: 500000      # variable-length batches only start if a full max-cost batch fits
+    hidden: [128, 128]
+    eval: {interval_steps: 100000, episodes: 20, final_episodes: 100}
+  minigrid_doorkey_5x5:        # pre-declared fallback if 6x6 fails the fresh-PPO learnability gate
+    env_id: MiniGrid-DoorKey-5x5-v0
+    action: discrete
+    horizon: 250               # 10 * 5^2
+    variable_length: true
+    gamma: 0.99
+    episodes_per_batch: 16
+    nominal_steps: 500000
+    hidden: [128, 128]
+    eval: {interval_steps: 100000, episodes: 20, final_episodes: 100}
+
+lags:
+  medium: 4
+  high: pilot-resolved         # smallest of candidates passing the KL gate
+  high_candidates: [16, 32, 64]
+  kl_gate: {threshold_nats: 0.001, min_fraction_updates: 0.2, startup_rounds: "lag"}
+
+methods:
+  pg:      {trainer: mc, weight: none, sc: false}
+  sc:      {trainer: mc, weight: none, sc: true}
+  tis:     {trainer: mc, weight: tis,  sc: false}
+  tis_sc:  {trainer: mc, weight: tis,  sc: true}
+  is:      {trainer: mc, weight: is,   sc: false, oracle_only: true}
+  vtrace:  {trainer: vtrace, rho_bar: 1.0, c_bar: 1.0, lambda: 1.0, entropy_coef: 0.0}
+  ppo:
+    trainer: ppo
+    native: true
+    # return_scale 10 (PPO only): with unscaled QueueSwitch returns the critic made up 99.99% of the shared
+    # 0.5 global-clip norm (pre-pilot gradient-split diagnostic), shrinking the actor step ~50x; a fixed reward
+    # scale plays the role of CleanRL's reward normalisation. Chosen before any PPO learning outcome was seen.
+    queue_switch: {lr: 2.5e-4, anneal_lr: true, gae_lambda: 0.95, epochs: 4, minibatches: 4, clip: 0.2,
+                   clip_vloss: true, ent_coef: 0.01, vf_coef: 0.5, max_grad_norm: 0.5, norm_adv: true,
+                   return_scale: 10.0}
+    reacher:      {lr: 3.0e-4, anneal_lr: true, gae_lambda: 0.95, epochs: 10, minibatches: 32, clip: 0.2,
+                   clip_vloss: true, ent_coef: 0.0, vf_coef: 0.5, max_grad_norm: 0.5, norm_adv: true}
+    minigrid_doorkey: {lr: 2.5e-4, anneal_lr: true, gae_lambda: 0.95, epochs: 4, minibatches: 4, clip: 0.2,
+                   clip_vloss: true, ent_coef: 0.01, vf_coef: 0.5, max_grad_norm: 0.5, norm_adv: true}
+    minigrid_doorkey_5x5: {lr: 2.5e-4, anneal_lr: true, gae_lambda: 0.95, epochs: 4, minibatches: 4, clip: 0.2,
+                   clip_vloss: true, ent_coef: 0.01, vf_coef: 0.5, max_grad_norm: 0.5, norm_adv: true}
+
+pilot:
+  seeds: pilot
+  throughput_seconds: 600      # 10-15 minute throughput pilot across task x trainer x device
+  learning_gate:
+    queue_switch: {heuristic_vs_random_frac: 0.1, gate_episodes: 128, learner_gap_frac: 0.2, min_seeds: 2,
+                   methods: [pg, ppo], eval_episodes: 100}
+    reacher:      {random_improvement_frac: 0.2, min_seeds: 2, methods: [pg, ppo], eval_episodes: 100}
+    minigrid_doorkey: {success_rate: 0.7, min_seeds: 2, methods: [ppo, pg], eval_episodes: 100,
+                       env_order: [minigrid_doorkey, minigrid_doorkey_5x5]}
+  lag_selection: {method: tis, seeds: pilot}
+  tuning:                      # only if the fresh gate fails; identical grid for all matched actors
+    actor_lr: [1.0e-4, 3.0e-4, 1.0e-3]
+    budget_steps: 100000
+
+analysis:
+  primary: {block: primary_high_lag, contrast: [tis_sc, tis], paired_seeds: confirm10, metric: disc_auc}
+  secondary: {contrast: [sc, pg], lag: high}
+  meaningful_effect_frac_of_gap: 0.05
+  degradation_rule: {drop_frac: 0.2, consecutive_evals: 3}
+  multiple_comparison: holm
+  bootstrap_resamples: 20000
+
+phases:
+  core:
+    gpu_hours: 80.0
+    blocks:                    # executed in priority order; primary pair first
+      - {name: primary_high_lag,   priority: 0, tasks: [queue_switch, reacher], methods: [tis, tis_sc], lag: high, seeds: confirm10}
+      - {name: secondary_high_lag, priority: 1, tasks: [queue_switch, reacher], methods: [pg, sc],      lag: high, seeds: confirm10}
+      - {name: fresh_control,      priority: 2, tasks: [queue_switch, reacher], methods: [pg],          lag: 0,    seeds: confirm5}
+      - {name: medium_lag,         priority: 3, tasks: [queue_switch, reacher], methods: [pg, sc, tis, tis_sc], lag: medium, seeds: confirm5}
+      - {name: vtrace_reference,   priority: 4, tasks: [queue_switch, reacher], methods: [vtrace],      lag: [0, high], seeds: confirm5}
+      - {name: ppo_reference,      priority: 5, tasks: [queue_switch, reacher], methods: [ppo],         lag: 0,    seeds: confirm5}
+  distortion:
+    gpu_hours: 24.0
+    requires: [core]
+    blocks:
+      - {name: sampler_distortion, priority: 0, tasks: [queue_switch, reacher], methods: [tis, tis_sc], lag: 0,
+         distortion_kl: [0.01, 0.1], seeds: confirm5}
+  transfer:
+    gpu_hours: 24.0
+    requires: [core]
+    hypothesis: "SC helps more in sparse-reward tasks where the state-conditioned baseline is inaccurate."
+    blocks:
+      - {name: minigrid_high_lag,  priority: 0, tasks: [minigrid_doorkey], methods: [tis, tis_sc], lag: high, seeds: confirm10}
+      - {name: minigrid_ppo,       priority: 1, tasks: [minigrid_doorkey], methods: [ppo], lag: 0, seeds: confirm5}
+
+oracles:
+  bandit: {n_actions: [3, 8, 32], kls: [0.0, 0.001, 0.01, 0.1, 0.5], caps: [1.0, 2.0, 5.0, .inf],
+           offsets: [0.0, 1.0, -1.0, 10.0, -10.0], group_sizes: [1, 2, 8, 32], n_contexts: [1, 4]}
+  finite_mdp: {n_states: [4, 8], n_actions: 3, horizons: [1, 8, 32], selected_horizon: 128}
+  gaussian: {dims: [1, 2, 8], aux_k: [4, 16, 64]}
+  optimizers: [raw, sgd, adam_zero_state, adam_frozen_state, npg]
