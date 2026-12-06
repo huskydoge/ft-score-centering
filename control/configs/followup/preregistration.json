@@ -1,0 +1,605 @@
+{
+  "analysis": {
+    "bootstrap_resamples": 20000,
+    "ci_level": 0.95,
+    "equivalence": "CI inside [-delta, +delta]",
+    "meaningful_delta_frac": 0.05,
+    "multiple_comparison": "holm",
+    "primary_contrast": [
+      "tis_gae_sc",
+      "tis_gae"
+    ],
+    "primary_metric": "undisc_auc",
+    "secondary_contrast": [
+      "vtrace_sc",
+      "vtrace"
+    ],
+    "secondary_metrics": [
+      "disc_auc",
+      "final_return",
+      "return_at_10pct",
+      "return_at_50pct",
+      "det_final_return"
+    ]
+  },
+  "blocked_blocks": {
+    "main/hopper": "TIS SC mean mechanism not activated at the selected lag (pre-registered activation rule)",
+    "main/lunar": "TIS SC mean mechanism not activated at the selected lag (pre-registered activation rule)"
+  },
+  "budget": {
+    "blocks": {
+      "boundary_l16": 800000,
+      "fetch": 5000000,
+      "fresh_matched": 18000000,
+      "fresh_ppo": 9000000,
+      "frozenlake": 8000000,
+      "main": 60000000,
+      "pilot_lr": 7200000,
+      "pilot_profile": 1200000,
+      "pilot_stress": 3600000,
+      "reserve": 7200000,
+      "swimmer_fallback": 16200000,
+      "vtrace_sc": 30000000
+    },
+    "diag_clone_transitions": 1000000,
+    "eval_transitions": 30000000,
+    "forecast_reserve": 1.3,
+    "gpu_hours": 144.0,
+    "train_transitions": 150000000
+  },
+  "budget_used_at_freeze": {
+    "blocks": {
+      "fresh_matched": {
+        "cpu_seconds": 2840.692299807,
+        "eval": 1984252,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 18000000,
+        "overshoot": 36665,
+        "runs": 12,
+        "train": 18036665,
+        "wall_seconds": 2852.8478355407715
+      },
+      "fresh_ppo": {
+        "cpu_seconds": 3203.964584833,
+        "eval": 732100,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 9000000,
+        "overshoot": 15083,
+        "runs": 6,
+        "train": 9015083,
+        "wall_seconds": 3215.0189633369446
+      },
+      "frozenlake": {
+        "cpu_seconds": 27.180041521999996,
+        "eval": 26227,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 600000,
+        "overshoot": 1378,
+        "runs": 6,
+        "train": 601378,
+        "wall_seconds": 28.034164905548096
+      },
+      "pilot_lr": {
+        "cpu_seconds": 1201.1792812909998,
+        "eval": 308878,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 7200000,
+        "overshoot": 43963,
+        "runs": 24,
+        "train": 7243963,
+        "wall_seconds": 1206.4773137569427
+      },
+      "pilot_profile": {
+        "cpu_seconds": 222.01623330500001,
+        "eval": 391432,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 1200000,
+        "overshoot": 26990,
+        "runs": 8,
+        "train": 1226990,
+        "wall_seconds": 222.64816045761108
+      },
+      "pilot_stress": {
+        "cpu_seconds": 608.740601059,
+        "eval": 132173,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 3600000,
+        "overshoot": 21823,
+        "runs": 12,
+        "train": 3621823,
+        "wall_seconds": 611.6466794013977
+      }
+    },
+    "caps": {
+      "blocks": {
+        "boundary_l16": 800000,
+        "fetch": 5000000,
+        "fresh_matched": 18000000,
+        "fresh_ppo": 9000000,
+        "frozenlake": 8000000,
+        "main": 60000000,
+        "pilot_lr": 7200000,
+        "pilot_profile": 1200000,
+        "pilot_stress": 3600000,
+        "reserve": 7200000,
+        "swimmer_fallback": 16200000,
+        "vtrace_sc": 30000000
+      },
+      "diag_clone_transitions": 1000000,
+      "eval_transitions": 30000000,
+      "forecast_reserve": 1.3,
+      "gpu_hours": 144.0,
+      "train_transitions": 150000000
+    },
+    "eval_total": 3645298,
+    "extra": {
+      "dev": {
+        "cpu_seconds": 62.583291712999994,
+        "eval": 59017,
+        "train": 490787,
+        "wall_seconds": 63.70767378807068
+      },
+      "fresh_matched": {
+        "cpu_seconds": 0.5990842359999997,
+        "eval": 11219,
+        "train": 0,
+        "wall_seconds": 0.6145870685577393
+      },
+      "frozenlake": {
+        "cpu_seconds": 32.30471229553223,
+        "eval": 0,
+        "train": 1856365,
+        "wall_seconds": 32.30471229553223
+      },
+      "tests": {
+        "cpu_seconds": 0.0,
+        "eval": 0,
+        "train": 186000,
+        "wall_seconds": 0.0
+      }
+    },
+    "gpu_hours": 0.0,
+    "overshoot_total": 145902,
+    "train_total": 42279054
+  },
+  "code_hash": "17efb6ea7348b42c",
+  "endpoints": {
+    "delta": {
+      "hopper": 56.50957265626965,
+      "lunar": 17.988964478165354
+    },
+    "exploratory": "vtrace_sc - vtrace, 5 paired seeds (no p<.05 claims)",
+    "primary": "undiscounted stochastic-policy eval-return AUC over env steps / N",
+    "primary_contrast": "tis_gae_sc - tis_gae, 10 paired seeds per task; t CI95, bootstrap, exact sign-flip with Holm over the two tasks",
+    "secondary": [
+      "disc_auc",
+      "final_return",
+      "return_at_10pct",
+      "return_at_50pct",
+      "det_final_return"
+    ]
+  },
+  "fresh_gate": {
+    "tasks": {
+      "hopper": {
+        "J_random": 15.530130371003093,
+        "J_random_se": 1.2621988094239813,
+        "algos": {
+          "tis_gae": {
+            "auc": {
+              "100": 1357.0735807803333,
+              "101": 1270.7192616154841,
+              "102": 1392.5298398769341
+            },
+            "final": {
+              "100": 1648.7974601696365,
+              "101": 2263.9559956915673,
+              "102": 2683.808598723007
+            },
+            "n_pass": 3,
+            "numerical_failures": [],
+            "passed": true,
+            "status": {
+              "100": "complete",
+              "101": "complete",
+              "102": "complete"
+            }
+          },
+          "vtrace": {
+            "auc": {
+              "100": 1351.8585493818944,
+              "101": 1124.6686723367634,
+              "102": 1139.7630216058371
+            },
+            "final": {
+              "100": 1860.6835303275057,
+              "101": 1597.9485085396634,
+              "102": 1626.289564614606
+            },
+            "n_pass": 3,
+            "numerical_failures": [],
+            "passed": true,
+            "status": {
+              "100": "complete",
+              "101": "complete",
+              "102": "complete"
+            }
+          }
+        },
+        "delta_auc": 56.50957265626965,
+        "delta_rule": "0.05 * (median fresh PPO AUC - random AUC)",
+        "matched_threshold": 751.7129419332466,
+        "median_ppo_auc": 1145.7215834963959,
+        "median_ppo_final": 1855.9871592766117,
+        "ppo_abs_threshold": 1000.0,
+        "ppo_auc": {
+          "100": 1655.5806391973226,
+          "101": 1145.7215834963959,
+          "102": 836.820599530921
+        },
+        "ppo_final": {
+          "100": 2301.6657679075697,
+          "101": 1855.9871592766117,
+          "102": 988.8280267996837
+        },
+        "ppo_passed": true
+      },
+      "lunar": {
+        "J_random": -189.25150016351404,
+        "J_random_se": 11.045228338651842,
+        "algos": {
+          "tis_gae": {
+            "auc": {
+              "100": 51.119167716202675,
+              "101": 91.2040682675429,
+              "102": 61.70756427626597
+            },
+            "final": {
+              "100": 242.6135741326529,
+              "101": 227.3147297333374,
+              "102": 222.71002910737673
+            },
+            "n_pass": 3,
+            "numerical_failures": [],
+            "passed": true,
+            "status": {
+              "100": "complete",
+              "101": "complete",
+              "102": "complete"
+            }
+          },
+          "vtrace": {
+            "auc": {
+              "100": 38.679571085447925,
+              "101": 44.45530115350383,
+              "102": 41.776607334287554
+            },
+            "final": {
+              "100": 145.07405426771862,
+              "101": 141.8982281269574,
+              "102": 135.74439939450122
+            },
+            "n_pass": 3,
+            "numerical_failures": [],
+            "passed": true,
+            "status": {
+              "100": "complete",
+              "101": "complete",
+              "102": "complete"
+            }
+          }
+        },
+        "delta_auc": 17.988964478165354,
+        "delta_rule": "0.05 * (median fresh PPO AUC - random AUC)",
+        "matched_threshold": -30.884703329793155,
+        "median_ppo_auc": 170.52778939979308,
+        "median_ppo_final": 206.66549192078816,
+        "ppo_abs_threshold": 200.0,
+        "ppo_auc": {
+          "100": 170.52778939979308,
+          "101": 118.84961788760546,
+          "102": 181.50349087315223
+        },
+        "ppo_final": {
+          "100": 206.66549192078816,
+          "101": 174.15804155306185,
+          "102": 257.67390732435297
+        },
+        "ppo_passed": true
+      }
+    }
+  },
+  "frozen_unix": 1793337304.8194742,
+  "gaussian_k_rule_outcome": {
+    "hopper": {
+      "chosen_K": 1024,
+      "k_rule_satisfied": true,
+      "k_rule_status": "satisfied",
+      "lag": 4,
+      "median_ratio_by_K": {
+        "1024": 0.24069298176266468,
+        "16": 1.8503290280685418,
+        "256": 0.46748762489703427,
+        "64": 0.8949786132057813
+      },
+      "n_full_age_checkpoints": 4
+    }
+  },
+  "matrix_file": "configs/followup/experiment_matrix.yaml",
+  "matrix_sha256": "57e2901aecf5743dd7890a84d85e1a52b642a78d31f7de2267eb8d331cff22bc",
+  "pilot_files": {
+    "fresh_gate.json": "58b3d7c660b8d921aa4c20ef970f1baf2a682d52fb4e16f23c0bbae171686708",
+    "gaussian_k_check.json": "e6b263c8ac6988d63a1f8d717681cfbacf66719fb65bb8726e7acf00abe5e513",
+    "pilot_resolutions.json": "cb3b1143fe0bc71a4d078a53fb2503bb13d0626c1969bec044236416a132d91f",
+    "stress_gate.json": "c3c95dd67c7837d409a3ca9750975577cec0b9851bff8eb96805797cff606ab6"
+  },
+  "pilot_run_code_hashes": {
+    "fu.fresh_gate.hopper.ppo.L0.s100": "17efb6ea7348b42c",
+    "fu.fresh_gate.hopper.ppo.L0.s101": "17efb6ea7348b42c",
+    "fu.fresh_gate.hopper.ppo.L0.s102": "17efb6ea7348b42c",
+    "fu.fresh_gate.hopper.tis_gae.L0.s100": "17efb6ea7348b42c",
+    "fu.fresh_gate.hopper.tis_gae.L0.s101": "17efb6ea7348b42c",
+    "fu.fresh_gate.hopper.tis_gae.L0.s102": "17efb6ea7348b42c",
+    "fu.fresh_gate.hopper.vtrace.L0.s100": "17efb6ea7348b42c",
+    "fu.fresh_gate.hopper.vtrace.L0.s101": "17efb6ea7348b42c",
+    "fu.fresh_gate.hopper.vtrace.L0.s102": "17efb6ea7348b42c",
+    "fu.fresh_gate.lunar.ppo.L0.s100": "17efb6ea7348b42c",
+    "fu.fresh_gate.lunar.ppo.L0.s101": "17efb6ea7348b42c",
+    "fu.fresh_gate.lunar.ppo.L0.s102": "17efb6ea7348b42c",
+    "fu.fresh_gate.lunar.tis_gae.L0.s100": "17efb6ea7348b42c",
+    "fu.fresh_gate.lunar.tis_gae.L0.s101": "17efb6ea7348b42c",
+    "fu.fresh_gate.lunar.tis_gae.L0.s102": "17efb6ea7348b42c",
+    "fu.fresh_gate.lunar.vtrace.L0.s100": "17efb6ea7348b42c",
+    "fu.fresh_gate.lunar.vtrace.L0.s101": "17efb6ea7348b42c",
+    "fu.fresh_gate.lunar.vtrace.L0.s102": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.tis_gae.L0.lr0.0001.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.tis_gae.L0.lr0.0001.s1": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.tis_gae.L0.lr0.0003.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.tis_gae.L0.lr0.0003.s1": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.tis_gae.L0.lr0.001.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.tis_gae.L0.lr0.001.s1": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.vtrace.L0.lr0.0001.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.vtrace.L0.lr0.0001.s1": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.vtrace.L0.lr0.0003.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.vtrace.L0.lr0.0003.s1": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.vtrace.L0.lr0.001.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.hopper.vtrace.L0.lr0.001.s1": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.tis_gae.L0.lr0.0001.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.tis_gae.L0.lr0.0001.s1": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.tis_gae.L0.lr0.0003.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.tis_gae.L0.lr0.0003.s1": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.tis_gae.L0.lr0.001.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.tis_gae.L0.lr0.001.s1": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.vtrace.L0.lr0.0001.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.vtrace.L0.lr0.0001.s1": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.vtrace.L0.lr0.0003.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.vtrace.L0.lr0.0003.s1": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.vtrace.L0.lr0.001.s0": "17efb6ea7348b42c",
+    "fu.pilot_lr.lunar.vtrace.L0.lr0.001.s1": "17efb6ea7348b42c",
+    "fu.pilot_stress.hopper.tis_gae.L16.s0": "17efb6ea7348b42c",
+    "fu.pilot_stress.hopper.tis_gae.L16.s1": "17efb6ea7348b42c",
+    "fu.pilot_stress.hopper.tis_gae.L4.s0": "17efb6ea7348b42c",
+    "fu.pilot_stress.hopper.tis_gae.L4.s1": "17efb6ea7348b42c",
+    "fu.pilot_stress.hopper.tis_gae.L64.s0": "17efb6ea7348b42c",
+    "fu.pilot_stress.hopper.tis_gae.L64.s1": "17efb6ea7348b42c",
+    "fu.pilot_stress.lunar.tis_gae.L16.s0": "17efb6ea7348b42c",
+    "fu.pilot_stress.lunar.tis_gae.L16.s1": "17efb6ea7348b42c",
+    "fu.pilot_stress.lunar.tis_gae.L4.s0": "17efb6ea7348b42c",
+    "fu.pilot_stress.lunar.tis_gae.L4.s1": "17efb6ea7348b42c",
+    "fu.pilot_stress.lunar.tis_gae.L64.s0": "17efb6ea7348b42c",
+    "fu.pilot_stress.lunar.tis_gae.L64.s1": "17efb6ea7348b42c"
+  },
+  "resolutions": {
+    "actor_lr": {
+      "hopper": {
+        "tis_gae": 0.001,
+        "vtrace": 0.001
+      },
+      "lunar": {
+        "tis_gae": 0.001,
+        "vtrace": 0.001
+      }
+    },
+    "aux_k": 1024,
+    "eval_len": {
+      "hopper": 140.87225806451613,
+      "lunar": 219.97053763440863
+    },
+    "lag": {
+      "hopper": 4,
+      "lunar": 16
+    }
+  },
+  "run_manifest_sha256_of_content": "5859a0f4c13a0650e8097cead3e762e80a5944dcfb1c203bd28fc9f68f3921f9",
+  "scope": "main",
+  "seeds": {
+    "main10": [
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209
+    ],
+    "vtrace5": [
+      200,
+      201,
+      202,
+      203,
+      204
+    ]
+  },
+  "stress_gate": {
+    "tasks": {
+      "hopper": {
+        "activation_thresholds": {
+          "min_rel_correction": 0.01,
+          "min_tail_mass": 0.001,
+          "rule": "both must hold, else the TIS confirmatory block is replaced by frozen diagnostics and reported as inactive",
+          "statistic": "rel_center_grad_unbiased"
+        },
+        "fresh_gate_tis": true,
+        "kl_window": [
+          0.01,
+          0.1
+        ],
+        "mechanism_active": false,
+        "rows": {
+          "16": {
+            "auc_by_seed": {
+              "0": 51.956645821094476,
+              "1": 42.81149069472357
+            },
+            "calibrated": true,
+            "center_grad_norm_median": 0.1171139975173757,
+            "clip_fraction_median": 0.10792055515673606,
+            "ess_weight_frac_median": 0.6187115492246689,
+            "full_age_updates_by_seed": {
+              "0": 75,
+              "1": 76
+            },
+            "kl_q_p_median": 0.578745601559369,
+            "kl_q_p_p95_median": 0.9957833243572197,
+            "ratio_q99_median": 6.710228986838753,
+            "rel_center_grad_median": 0.20476498760752893,
+            "rel_center_grad_unbiased_median": 0.18198426564082454,
+            "tail_mass_median": 0.20834089228769212
+          },
+          "4": {
+            "auc_by_seed": {
+              "0": 179.668290879637,
+              "1": 193.25639031553126
+            },
+            "calibrated": true,
+            "center_grad_norm_median": 0.01821731105121778,
+            "clip_fraction_median": 0.006626773187419771,
+            "ess_weight_frac_median": 0.9433187950396317,
+            "full_age_updates_by_seed": {
+              "0": 85,
+              "1": 85
+            },
+            "kl_q_p_median": 0.03144731362486102,
+            "kl_q_p_p95_median": 0.09325588995852273,
+            "ratio_q99_median": 1.8702861368857424,
+            "rel_center_grad_median": 0.023136561402847575,
+            "rel_center_grad_unbiased_median": 0.0075597799851246945,
+            "tail_mass_median": 0.0024192610000075138
+          },
+          "64": {
+            "auc_by_seed": {
+              "0": 70.75324612345008,
+              "1": 71.86301737482613
+            },
+            "calibrated": true,
+            "center_grad_norm_median": 0.12525301205261027,
+            "clip_fraction_median": 0.09030841969012143,
+            "ess_weight_frac_median": 0.510730088389971,
+            "full_age_updates_by_seed": {
+              "0": 28,
+              "1": 28
+            },
+            "kl_q_p_median": 1.0835333726687533,
+            "kl_q_p_p95_median": 1.7545112516879922,
+            "ratio_q99_median": 8.633281366772012,
+            "rel_center_grad_median": 0.3095002405426257,
+            "rel_center_grad_unbiased_median": 0.28586496014195806,
+            "tail_mass_median": 0.31533881281564125
+          }
+        },
+        "selected_lag": 4
+      },
+      "lunar": {
+        "activation_thresholds": {
+          "min_rel_correction": 0.01,
+          "min_tail_mass": 0.001,
+          "rule": "both must hold, else the TIS confirmatory block is replaced by frozen diagnostics and reported as inactive",
+          "statistic": "rel_center_grad_unbiased"
+        },
+        "fresh_gate_tis": true,
+        "kl_window": [
+          0.01,
+          0.1
+        ],
+        "mechanism_active": false,
+        "rows": {
+          "16": {
+            "auc_by_seed": {
+              "0": -128.7980479630401,
+              "1": -133.1451068138695
+            },
+            "calibrated": true,
+            "center_grad_norm_median": 5.179714959705491e-18,
+            "clip_fraction_median": 0.0,
+            "ess_weight_frac_median": 0.9064527149820085,
+            "full_age_updates_by_seed": {
+              "0": 26,
+              "1": 26
+            },
+            "kl_q_p_median": 0.05357628094996404,
+            "kl_q_p_p95_median": 0.15015812066661915,
+            "ratio_q99_median": 1.7455156742137485,
+            "rel_center_grad_median": 2.940270996622267e-17,
+            "rel_center_grad_unbiased_median": 2.9402709966222677e-17,
+            "tail_mass_median": 0.0
+          },
+          "4": {
+            "auc_by_seed": {
+              "0": -126.05776524180314,
+              "1": -122.32710194435289
+            },
+            "calibrated": true,
+            "center_grad_norm_median": 5.067288421457353e-18,
+            "clip_fraction_median": 0.0,
+            "ess_weight_frac_median": 0.9964555450314984,
+            "full_age_updates_by_seed": {
+              "0": 38,
+              "1": 38
+            },
+            "kl_q_p_median": 0.0017871531560336102,
+            "kl_q_p_p95_median": 0.005284138733366312,
+            "ratio_q99_median": 1.1269847530632697,
+            "rel_center_grad_median": 3.19009018695476e-17,
+            "rel_center_grad_unbiased_median": 3.19009018695476e-17,
+            "tail_mass_median": 0.0
+          },
+          "64": {
+            "auc_by_seed": {
+              "0": -132.38780849083318,
+              "1": -138.7074258112457
+            },
+            "calibrated": false,
+            "center_grad_norm_median": "nan",
+            "clip_fraction_median": "nan",
+            "ess_weight_frac_median": "nan",
+            "full_age_updates_by_seed": {
+              "0": 0,
+              "1": 0
+            },
+            "kl_q_p_median": "nan",
+            "kl_q_p_p95_median": null,
+            "ratio_q99_median": null,
+            "rel_center_grad_median": "nan",
+            "rel_center_grad_unbiased_median": "nan",
+            "tail_mass_median": "nan"
+          }
+        },
+        "selected_lag": 16
+      }
+    }
+  },
+  "versions": {
+    "code_hash": "ec0490bb3a886577",
+    "git_commit": "32757c6097bf7a2300ebf9ba45854bfb990a4d44",
+    "git_dirty": "True",
+    "gymnasium": "1.2.1",
+    "mujoco": "3.16.0",
+    "numpy": "2.5.4",
+    "platform": "Linux-6.5.0-1024-oem-x86_64-with-glibc2.35",
+    "python": "3.12.14",
+    "torch": "2.8.0+cu128"
+  }
+}

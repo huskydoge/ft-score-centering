@@ -1,0 +1,72 @@
+# Mismatch probes for the nanochat FBT; the report's sampler-side appendix defines every setting and stage.
+seed: 0
+checkpoint: outputs/fbt_rl/nanochat/sft-k3
+output_dir: outputs/fbt_rl/nanochat/mismatch
+prompts: 16
+group: 8
+max_new_tokens: 256
+topk: 64
+micro: 16
+exact_micro: 8
+sketch_dim: 65536
+stale: {steps: 64, lags: [4, 16, 64], difficulty: 2-8x1-2}
+settings:
+  natural-fp32: {trainers: [[kpass, 1], [kpass, 2], [kpass, 3], [replay, 1]], reference: [exact, 1]}
+  natural-bf16: {sampler: {precision: bf16}, trainers: [[kpass, 2], [replay, 1]], reference: [exact, 1]}
+  stale-4: {stale: {lag: 4, lr: 2.0e-6}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  stale-16: {stale: {lag: 16, lr: 2.0e-6}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  stale-64: {stale: {lag: 64, lr: 2.0e-6}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  stale-64-lr2e-5: {stale: {lag: 64, lr: 2.0e-5}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  epochs-2: {inner_updates: 1, inner_lr: 2.0e-6, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  epochs-4: {inner_updates: 3, inner_lr: 2.0e-6, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  fp8-weights: {sampler: {weights: fp8}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  int8-weights: {sampler: {weights: int8}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  int8-weights-kv: {sampler: {weights: int8, kv_bits: 8}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  temperature-0.8: {sampler: {temperature: 0.8}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  temperature-1.2: {sampler: {temperature: 1.2}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  int8-channel: {sampler: {weights: int8, weight_scale: channel, quantized: blocks}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  fp8-channel: {sampler: {weights: fp8, weight_scale: channel, quantized: blocks}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  int8-channel-fusion: {sampler: {weights: int8, weight_scale: channel, quantized: blocks+fusion}, trainers: [[kpass, 2]],
+                        reference: [kpass, 2]}
+  w8a8-kv8: {sampler: {weights: int8, weight_scale: channel, quantized: blocks, act_bits: 8, kv_bits: 8}, trainers: [[kpass, 2]],
+             reference: [kpass, 2]}
+  w8a8-kv4: {sampler: {weights: int8, weight_scale: channel, quantized: blocks, act_bits: 8, kv_bits: 4}, trainers: [[kpass, 2]],
+             reference: [kpass, 2]}
+  topk-40: {sampler: {sample_topk: 40}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  state-8bit: {sampler: {state_bits: 8}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  noise-0.002: {sampler: {weight_noise: 0.002}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  noise-0.005: {sampler: {weight_noise: 0.005}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+  noise-0.01: {sampler: {weight_noise: 0.01}, trainers: [[kpass, 2]], reference: [kpass, 2]}
+stages:
+  smoke:
+    batches: 1
+    difficulties: [10x1]
+    settings: [natural-fp32, natural-bf16, stale-4, stale-16, stale-64, stale-64-lr2e-5, epochs-2, epochs-4, fp8-weights,
+               int8-weights, int8-weights-kv, temperature-0.8, temperature-1.2, topk-40, state-8bit]
+    advantages: {constant: [none, tis, sc], group: [none, tis, sc, sc+tis]}
+  control:
+    batches: 8
+    difficulties: [2-3x1-2]
+    settings: [noise-0.01]
+    advantages: {constant: [none, sc], group: [none, sc]}
+  natural:
+    batches: 32
+    difficulties: [2-3x1-2, 2-8x1-2, 10x1]
+    settings: [natural-fp32, natural-bf16]
+    advantages: {constant: [none, tis, sc], group: [none, tis, sc, sc+tis]}
+  added:
+    batches: 16
+    difficulties: [2-8x1-2, 10x1]
+    settings: [stale-4, stale-16, stale-64, stale-64-lr2e-5, epochs-2, epochs-4, fp8-weights, int8-weights, int8-weights-kv,
+               temperature-0.8, temperature-1.2, topk-40, state-8bit]
+    advantages: {constant: [none, tis, sc], group: [none, tis, sc, sc+tis]}
+  quant:
+    batches: 16
+    difficulties: [10x1]
+    settings: [int8-channel, fp8-channel, int8-channel-fusion, w8a8-kv8, w8a8-kv4]
+    advantages: {constant: [none, tis, sc], group: [none, tis, sc, sc+tis]}
+  ruler:
+    batches: 16
+    difficulties: [2-8x1-2, 10x1]
+    settings: [noise-0.002, noise-0.005, noise-0.01]
+    advantages: {constant: [none, tis, sc], group: [none, tis, sc, sc+tis]}

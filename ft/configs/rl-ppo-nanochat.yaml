@@ -1,0 +1,7 @@
+# PPO for the nanochat d20 FBT: a learned critic in place of GRPO's group baseline, with clipped epochs.
+base: rl-nanochat.yaml
+rl:
+  advantage: critic
+  epochs: 2
+  ppo: {clip: 0.2, gamma: 1.0, lam: 1.0, critic_lr: 0.001, critic_steps: 4}
+wandb: {group: nanochat-ppo}

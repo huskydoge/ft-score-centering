@@ -1,0 +1,137 @@
+{
+  "learner_device": "cpu",
+  "throughput": {
+    "queue_switch/mc/cpu": {
+      "checkpoint_seconds": 0.2716970443725586,
+      "cpu_seconds": 3.224122159,
+      "eval_seconds_per_point": 0.08087132193825462,
+      "final_eval_seconds": 0.20217830484563656,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 0,
+      "rounds": 40,
+      "train_steps_per_sec": 31751.930120825516,
+      "wall_seconds": 3.296489953994751
+    },
+    "queue_switch/mc/cuda": {
+      "checkpoint_seconds": 0.2880134582519531,
+      "cpu_seconds": 3.5594486859999996,
+      "eval_seconds_per_point": 0.07815525748512962,
+      "final_eval_seconds": 0.19538814371282404,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 25165824,
+      "rounds": 40,
+      "train_steps_per_sec": 28122.700019111468,
+      "wall_seconds": 3.630816698074341
+    },
+    "queue_switch/ppo/cpu": {
+      "checkpoint_seconds": 0.26790761947631836,
+      "cpu_seconds": 4.239723004,
+      "eval_seconds_per_point": 0.039631664752960205,
+      "final_eval_seconds": 0.19815832376480103,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 0,
+      "rounds": 40,
+      "train_steps_per_sec": 21961.729393256584,
+      "wall_seconds": 4.315086126327515
+    },
+    "queue_switch/ppo/cuda": {
+      "checkpoint_seconds": 0.31722521781921387,
+      "cpu_seconds": 5.633239032,
+      "eval_seconds_per_point": 0.04145902395248413,
+      "final_eval_seconds": 0.20729511976242065,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 25165824,
+      "rounds": 40,
+      "train_steps_per_sec": 16200.850187108043,
+      "wall_seconds": 5.7054221630096436
+    },
+    "queue_switch/vtrace/cpu": {
+      "checkpoint_seconds": 0.2799844741821289,
+      "cpu_seconds": 3.4909556719999997,
+      "eval_seconds_per_point": 0.08039062673395331,
+      "final_eval_seconds": 0.20097656683488324,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 0,
+      "rounds": 40,
+      "train_steps_per_sec": 28730.209048144872,
+      "wall_seconds": 3.5734870433807373
+    },
+    "queue_switch/vtrace/cuda": {
+      "checkpoint_seconds": 0.3057699203491211,
+      "cpu_seconds": 3.6255103880000004,
+      "eval_seconds_per_point": 0.07455704428932884,
+      "final_eval_seconds": 0.18639261072332208,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 25165824,
+      "rounds": 40,
+      "train_steps_per_sec": 27457.58734831685,
+      "wall_seconds": 3.6993441581726074
+    },
+    "reacher/mc/cpu": {
+      "checkpoint_seconds": 0.11278247833251953,
+      "cpu_seconds": 5.106852709,
+      "eval_seconds_per_point": 0.0927265774119984,
+      "final_eval_seconds": 0.231816443529996,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 0,
+      "rounds": 40,
+      "train_steps_per_sec": 17574.23018540747,
+      "wall_seconds": 5.174898386001587
+    },
+    "reacher/mc/cuda": {
+      "checkpoint_seconds": 0.15812182426452637,
+      "cpu_seconds": 5.4946082370000005,
+      "eval_seconds_per_point": 0.09523721174760298,
+      "final_eval_seconds": 0.23809302936900748,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 27262976,
+      "rounds": 40,
+      "train_steps_per_sec": 16446.446708444437,
+      "wall_seconds": 5.546199083328247
+    },
+    "reacher/ppo/cpu": {
+      "checkpoint_seconds": 0.10863137245178223,
+      "cpu_seconds": 25.853642024000003,
+      "eval_seconds_per_point": 0.044028788805007935,
+      "final_eval_seconds": 0.22014394402503967,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 0,
+      "rounds": 40,
+      "train_steps_per_sec": 3138.351589003161,
+      "wall_seconds": 25.951950788497925
+    },
+    "reacher/ppo/cuda": {
+      "checkpoint_seconds": 0.15937328338623047,
+      "cpu_seconds": 46.204205196,
+      "eval_seconds_per_point": 0.04344058036804199,
+      "final_eval_seconds": 0.21720290184020996,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 25165824,
+      "rounds": 40,
+      "train_steps_per_sec": 1743.9727168300233,
+      "wall_seconds": 46.37917518615723
+    },
+    "reacher/vtrace/cpu": {
+      "checkpoint_seconds": 0.1138160228729248,
+      "cpu_seconds": 4.683307813,
+      "eval_seconds_per_point": 0.08890425075184215,
+      "final_eval_seconds": 0.22226062687960538,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 0,
+      "rounds": 40,
+      "train_steps_per_sec": 19297.212993596186,
+      "wall_seconds": 4.7484657764434814
+    },
+    "reacher/vtrace/cuda": {
+      "checkpoint_seconds": 0.18326854705810547,
+      "cpu_seconds": 6.2632448279999995,
+      "eval_seconds_per_point": 0.09521055221557617,
+      "final_eval_seconds": 0.23802638053894043,
+      "measured_with_concurrent_workers": 2,
+      "peak_vram_bytes": 25165824,
+      "rounds": 40,
+      "train_steps_per_sec": 14173.182794449003,
+      "wall_seconds": 6.351389169692993
+    }
+  }
+}

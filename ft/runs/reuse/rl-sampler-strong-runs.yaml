@@ -1,0 +1,14 @@
+# Stronger-mismatch runs of rl-sampler-mismatch.yaml (the report's sampler-side appendix, "Stronger mismatch"):
+# W8A8 with an 8-bit KV cache (the probes' w8a8-kv8), and rollout reuse at lr 5e-6, the largest lr
+# whose 25-step calibration stayed stable for both reuse and on-policy (1e-5 collapses both).
+seeds: [0, 1]
+runs:
+  w8a8kv8-none: ["sampler={weights: int8, weight_scale: channel, quantized: blocks, act_bits: 8, kv_bits: 8}"]
+  w8a8kv8-tis: ["sampler={weights: int8, weight_scale: channel, quantized: blocks, act_bits: 8, kv_bits: 8}", method.tis=2.0]
+  w8a8kv8-sc: ["sampler={weights: int8, weight_scale: channel, quantized: blocks, act_bits: 8, kv_bits: 8}", method.center=true]
+  w8a8kv8-sctis: ["sampler={weights: int8, weight_scale: channel, quantized: blocks, act_bits: 8, kv_bits: 8}", method.center=true, method.tis=2.0]
+  onpolicy-lr5e-6-none: [rl.lr=5.0e-6]
+  reuse4-lr5e-6-none: [rl.epochs=4, rl.lr=5.0e-6]
+  reuse4-lr5e-6-tis: [rl.epochs=4, rl.lr=5.0e-6, method.tis=2.0]
+  reuse4-lr5e-6-sc: [rl.epochs=4, rl.lr=5.0e-6, method.center=true]
+  reuse4-lr5e-6-sctis: [rl.epochs=4, rl.lr=5.0e-6, method.center=true, method.tis=2.0]

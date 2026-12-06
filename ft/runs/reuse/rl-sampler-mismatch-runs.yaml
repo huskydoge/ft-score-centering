@@ -1,0 +1,13 @@
+# Runs of rl-sampler-mismatch.yaml: overrides per run, each repeated for every seed.
+# sampler_mismatch.sbatch workers claim them one run directory (name-sSEED) at a time.
+seeds: [0, 1]
+runs:
+  onpolicy-none: []
+  int8-none: ["sampler={weights: int8, weight_scale: channel, quantized: blocks}"]
+  int8-tis: ["sampler={weights: int8, weight_scale: channel, quantized: blocks}", method.tis=2.0]
+  int8-sc: ["sampler={weights: int8, weight_scale: channel, quantized: blocks}", method.center=true]
+  int8-sctis: ["sampler={weights: int8, weight_scale: channel, quantized: blocks}", method.center=true, method.tis=2.0]
+  reuse4-none: [rl.epochs=4]
+  reuse4-tis: [rl.epochs=4, method.tis=2.0]
+  reuse4-sc: [rl.epochs=4, method.center=true]
+  reuse4-sctis: [rl.epochs=4, method.center=true, method.tis=2.0]

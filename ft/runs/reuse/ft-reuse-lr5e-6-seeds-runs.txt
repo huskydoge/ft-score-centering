@@ -1,0 +1,13 @@
+# Seeds 2-4 of strong reuse (lr 5e-6) on sft-k3-cont: none, TIS, and token-gated SC and SC+TIS. Seeds 0-1 are in ft/runs/reuse/ft-reuse-fix-runs.txt / ft-reuse-token-runs.txt.
+reuse4-lr5e-6-none-s2 seed=2 rl.epochs=4 rl.lr=5.0e-6
+reuse4-lr5e-6-tis-s2 seed=2 rl.epochs=4 rl.lr=5.0e-6 method.tis=2.0
+reuse4-lr5e-6-sc-token-s2 seed=2 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token
+reuse4-lr5e-6-sctis-token-s2 seed=2 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token method.tis=2.0
+reuse4-lr5e-6-none-s3 seed=3 rl.epochs=4 rl.lr=5.0e-6
+reuse4-lr5e-6-tis-s3 seed=3 rl.epochs=4 rl.lr=5.0e-6 method.tis=2.0
+reuse4-lr5e-6-sc-token-s3 seed=3 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token
+reuse4-lr5e-6-sctis-token-s3 seed=3 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token method.tis=2.0
+reuse4-lr5e-6-none-s4 seed=4 rl.epochs=4 rl.lr=5.0e-6
+reuse4-lr5e-6-tis-s4 seed=4 rl.epochs=4 rl.lr=5.0e-6 method.tis=2.0
+reuse4-lr5e-6-sc-token-s4 seed=4 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token
+reuse4-lr5e-6-sctis-token-s4 seed=4 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token method.tis=2.0

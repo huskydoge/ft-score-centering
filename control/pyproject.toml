@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "score_centering_rl"
+version = "0.1.0"
+description = "Score centering (SC) for off-policy policy gradients in small non-language RL tasks"
+requires-python = ">=3.11,<3.13"
+# Exact resolved versions are pinned in requirements.lock (uv pip freeze).
+dependencies = [
+    "torch==2.8.0",
+    "numpy==2.5.4",
+    "gymnasium[mujoco]==1.2.1",
+    "mujoco==3.16.0",
+    "minigrid==3.2.0",
+    "box2d==2.3.10",                 # LunarLander-v3 (follow-up study)
+    "gymnasium-robotics==1.4.2",     # FetchReach-v4 (supplementary task; see followup/fetch_env.py)
+    "pettingzoo==1.27.0",            # gymnasium-robotics dependency
+    "pyyaml==6.0.3",
+    "scipy==1.18.1",
+    "matplotlib==3.11.2",
+    "pytest==9.1.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: longer statistical or integration tests"]

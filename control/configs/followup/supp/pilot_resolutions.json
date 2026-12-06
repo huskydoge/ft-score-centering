@@ -1,0 +1,25 @@
+{
+  "actor_lr": {
+    "fetch": {
+      "tis_gae": 0.001,
+      "vtrace": 0.001
+    },
+    "swimmer": {
+      "tis_gae": 0.001,
+      "vtrace": 0.001
+    }
+  },
+  "aux_k": 1024,
+  "eval_len": {
+    "fetch": 50.0,
+    "swimmer": 1000.0
+  },
+  "lag": {
+    "fetch": null,
+    "swimmer": 4
+  },
+  "tasks": [
+    "swimmer",
+    "fetch"
+  ]
+}

@@ -1,0 +1,741 @@
+{
+  "analysis": {
+    "bootstrap_resamples": 20000,
+    "ci_level": 0.95,
+    "equivalence": "CI inside [-delta, +delta]",
+    "meaningful_delta_frac": 0.05,
+    "multiple_comparison": "holm",
+    "primary_contrast": [
+      "tis_gae_sc",
+      "tis_gae"
+    ],
+    "primary_metric": "undisc_auc",
+    "secondary_contrast": [
+      "vtrace_sc",
+      "vtrace"
+    ],
+    "secondary_metrics": [
+      "disc_auc",
+      "final_return",
+      "return_at_10pct",
+      "return_at_50pct",
+      "det_final_return"
+    ]
+  },
+  "blocked_blocks": {
+    "supp_fetch/fetch": "no lag reached the pre-registered KL window",
+    "supp_main/swimmer": "fresh gate failed for tis_gae",
+    "supp_vtrace/swimmer": "fresh gate failed for vtrace"
+  },
+  "budget": {
+    "blocks": {
+      "boundary_l16": 800000,
+      "fetch": 15000000,
+      "fresh_matched": 18000000,
+      "fresh_ppo": 9000000,
+      "frozenlake": 9000000,
+      "main": 60000000,
+      "pilot_lr": 7200000,
+      "pilot_profile": 1200000,
+      "pilot_stress": 3600000,
+      "reserve": 20000000,
+      "supp_fetch": 7500000,
+      "supp_main": 30000000,
+      "supp_vtrace": 15000000,
+      "swimmer_fallback": 24300000,
+      "vtrace_sc": 30000000
+    },
+    "diag_clone_transitions": 4000000,
+    "eval_transitions": 100000000,
+    "forecast_reserve": 1.3,
+    "gpu_hours": 144.0,
+    "original_caps": {
+      "blocks": {
+        "boundary_l16": 800000,
+        "fetch": 10000000,
+        "fresh_matched": 18000000,
+        "fresh_ppo": 9000000,
+        "frozenlake": 8000000,
+        "main": 60000000,
+        "pilot_lr": 7200000,
+        "pilot_profile": 1200000,
+        "pilot_stress": 3600000,
+        "reserve": 7200000,
+        "supp_fetch": 5000000,
+        "supp_main": 20000000,
+        "supp_vtrace": 10000000,
+        "swimmer_fallback": 16200000,
+        "vtrace_sc": 30000000
+      },
+      "diag_clone_transitions": 1000000,
+      "eval_transitions": 30000000,
+      "forecast_reserve": 1.3,
+      "gpu_hours": 144.0,
+      "train_transitions": 150000000
+    },
+    "override": {
+      "date": "2026-11-02",
+      "file": "/ssd0/foke/score_centering/configs/followup/budget_override.json",
+      "user_instruction": "\u9884\u7b97\u65e0\u6240\u8c13"
+    },
+    "train_transitions": 300000000
+  },
+  "budget_used_at_freeze": {
+    "blocks": {
+      "boundary_l16": {
+        "cpu_seconds": 1097.06467598,
+        "eval": 13354,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 800000,
+        "overshoot": 3221,
+        "runs": 2,
+        "train": 803221,
+        "wall_seconds": 1097.9443299770355
+      },
+      "fetch": {
+        "cpu_seconds": 5802.680336067,
+        "eval": 274500,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 9000000,
+        "overshoot": 49050,
+        "runs": 27,
+        "train": 9049050,
+        "wall_seconds": 5801.004698514938
+      },
+      "fresh_matched": {
+        "cpu_seconds": 2840.692299807,
+        "eval": 1984252,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 18000000,
+        "overshoot": 36665,
+        "runs": 12,
+        "train": 18036665,
+        "wall_seconds": 2852.8478355407715
+      },
+      "fresh_ppo": {
+        "cpu_seconds": 3203.964584833,
+        "eval": 732100,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 9000000,
+        "overshoot": 15083,
+        "runs": 6,
+        "train": 9015083,
+        "wall_seconds": 3215.0189633369446
+      },
+      "frozenlake": {
+        "cpu_seconds": 294.07316644099984,
+        "eval": 290934,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 6600000,
+        "overshoot": 17573,
+        "runs": 66,
+        "train": 6617573,
+        "wall_seconds": 303.28138065338135
+      },
+      "main": {
+        "cpu_seconds": 41363.076328356,
+        "eval": 6495157,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 60000000,
+        "overshoot": 125471,
+        "runs": 40,
+        "train": 60125471,
+        "wall_seconds": 41377.491842508316
+      },
+      "pilot_lr": {
+        "cpu_seconds": 1201.1792812909998,
+        "eval": 308878,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 7200000,
+        "overshoot": 43963,
+        "runs": 24,
+        "train": 7243963,
+        "wall_seconds": 1206.4773137569427
+      },
+      "pilot_profile": {
+        "cpu_seconds": 222.01623330500001,
+        "eval": 391432,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 1200000,
+        "overshoot": 26990,
+        "runs": 8,
+        "train": 1226990,
+        "wall_seconds": 222.64816045761108
+      },
+      "pilot_stress": {
+        "cpu_seconds": 608.740601059,
+        "eval": 132173,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 3600000,
+        "overshoot": 21823,
+        "runs": 12,
+        "train": 3621823,
+        "wall_seconds": 611.6466794013977
+      },
+      "swimmer_fallback": {
+        "cpu_seconds": 2978.7985755769996,
+        "eval": 5490000,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 16200000,
+        "overshoot": 189000,
+        "runs": 27,
+        "train": 16389000,
+        "wall_seconds": 2981.383241891861
+      },
+      "vtrace_sc": {
+        "cpu_seconds": 25252.451778584993,
+        "eval": 3067786,
+        "gpu_reserved_seconds": 0.0,
+        "nominal_equiv": 30000000,
+        "overshoot": 63605,
+        "runs": 20,
+        "train": 30063605,
+        "wall_seconds": 25291.95844912529
+      }
+    },
+    "caps": {
+      "blocks": {
+        "boundary_l16": 800000,
+        "fetch": 15000000,
+        "fresh_matched": 18000000,
+        "fresh_ppo": 9000000,
+        "frozenlake": 9000000,
+        "main": 60000000,
+        "pilot_lr": 7200000,
+        "pilot_profile": 1200000,
+        "pilot_stress": 3600000,
+        "reserve": 20000000,
+        "supp_fetch": 7500000,
+        "supp_main": 30000000,
+        "supp_vtrace": 15000000,
+        "swimmer_fallback": 24300000,
+        "vtrace_sc": 30000000
+      },
+      "diag_clone_transitions": 4000000,
+      "eval_transitions": 100000000,
+      "forecast_reserve": 1.3,
+      "gpu_hours": 144.0,
+      "original_caps": {
+        "blocks": {
+          "boundary_l16": 800000,
+          "fetch": 10000000,
+          "fresh_matched": 18000000,
+          "fresh_ppo": 9000000,
+          "frozenlake": 8000000,
+          "main": 60000000,
+          "pilot_lr": 7200000,
+          "pilot_profile": 1200000,
+          "pilot_stress": 3600000,
+          "reserve": 7200000,
+          "supp_fetch": 5000000,
+          "supp_main": 20000000,
+          "supp_vtrace": 10000000,
+          "swimmer_fallback": 16200000,
+          "vtrace_sc": 30000000
+        },
+        "diag_clone_transitions": 1000000,
+        "eval_transitions": 30000000,
+        "forecast_reserve": 1.3,
+        "gpu_hours": 144.0,
+        "train_transitions": 150000000
+      },
+      "override": {
+        "date": "2026-11-02",
+        "file": "/ssd0/foke/score_centering/configs/followup/budget_override.json",
+        "user_instruction": "\u9884\u7b97\u65e0\u6240\u8c13"
+      },
+      "train_transitions": 300000000
+    },
+    "eval_total": 20197427,
+    "extra": {
+      "dev": {
+        "cpu_seconds": 62.583291712999994,
+        "eval": 59017,
+        "train": 492887,
+        "wall_seconds": 65.70767378807068
+      },
+      "diagnostics": {
+        "cpu_seconds": 191.12642955999996,
+        "eval": 423462,
+        "train": 0,
+        "wall_seconds": 98.91859364509583
+      },
+      "fresh_matched": {
+        "cpu_seconds": 9.178232172,
+        "eval": 116219,
+        "train": 0,
+        "wall_seconds": 9.097498893737793
+      },
+      "frozenlake": {
+        "cpu_seconds": 32.30471229553223,
+        "eval": 0,
+        "train": 1856365,
+        "wall_seconds": 32.30471229553223
+      },
+      "tests": {
+        "cpu_seconds": 25.349999999999994,
+        "eval": 418163,
+        "train": 3067046,
+        "wall_seconds": 190.4953510761261
+      }
+    },
+    "gpu_hours": 0.0,
+    "overshoot_total": 592444,
+    "train_total": 167608742
+  },
+  "code_hash": "a8f97f4131989cba",
+  "declaration": {
+    "activation_rule": "evaluated and reported; does not block (as for the main block after the user's override)",
+    "aux_k": "pilots use the default K = 16 like the original pilots; phase_freeze_supp writes K = 1024, inherited from the frozen K-rule outcome (configs/followup/gaussian_k_check.json: all Gaussian SC runs), before hashing the pilot files",
+    "blocked_if": "fresh gate failed for the block's base learner after at most one targeted fix, or no calibrated lag inside the KL window",
+    "declared": "2026-11-02, before any supplementary run",
+    "endpoints": {
+      "delta": "0.05 * (median fresh PPO AUC - random-policy AUC), per task",
+      "fetch_extra": "final success rate on the 100 final evaluation episodes",
+      "primary": "undiscounted stochastic-policy eval-return AUC over env steps / N, paired SC - off",
+      "secondary": [
+        "disc_auc",
+        "final_return",
+        "return_at_10pct",
+        "return_at_50pct",
+        "det_final_return"
+      ]
+    },
+    "labels": {
+      "supp_fetch": "exploratory, 5 pairs (FOLLOWUP 9)",
+      "supp_main": "supplementary replication on a third task (10 pairs); not part of the pre-registered primary family, no Holm correction with LunarLander / Hopper",
+      "supp_vtrace": "exploratory, 5 pairs"
+    },
+    "no_her": true,
+    "pipeline": "lr pilot (pilot.lr_selection) -> fresh gate (pilot.fresh_gate; Swimmer: ppo_abs 40 + the relative rule; FetchReach: success rate >= 0.8 on the 100 final evaluation episodes for PPO and for the matched learner on >= 2 of 3 seeds) -> stress pilot (pilot.stress: same lag candidates, KL window and calibration) -> freeze -> confirm",
+    "tasks": [
+      "swimmer",
+      "fetch"
+    ],
+    "user_instruction": [
+      "\u6ca1\u8dd1\u7684\u8dd1\u5b8c",
+      "\u9884\u7b97\u65e0\u6240\u8c13"
+    ]
+  },
+  "endpoints": {
+    "delta": "0.05 * (median fresh PPO AUC - random-policy AUC), per task",
+    "fetch_extra": "final success rate on the 100 final evaluation episodes",
+    "primary": "undiscounted stochastic-policy eval-return AUC over env steps / N, paired SC - off",
+    "secondary": [
+      "disc_auc",
+      "final_return",
+      "return_at_10pct",
+      "return_at_50pct",
+      "det_final_return"
+    ]
+  },
+  "fresh_gate": {
+    "tasks": {
+      "fetch": {
+        "J_random": -49.24,
+        "J_random_se": 0.22024779433422464,
+        "J_random_success": 0.0,
+        "algos": {
+          "tis_gae": {
+            "auc": {
+              "100": -19.8760425,
+              "101": -20.0868259375,
+              "102": -20.17196515625
+            },
+            "final": {
+              "100": -2.02,
+              "101": -2.03,
+              "102": -2.01
+            },
+            "n_pass": 3,
+            "numerical_failures": [],
+            "passed": true,
+            "status": {
+              "100": "complete",
+              "101": "complete",
+              "102": "complete"
+            },
+            "success_final": {
+              "100": 1.0,
+              "101": 1.0,
+              "102": 1.0
+            }
+          },
+          "vtrace": {
+            "auc": {
+              "100": -23.353025625,
+              "101": -23.612876875,
+              "102": -23.18760453125
+            },
+            "final": {
+              "100": -2.83,
+              "101": -3.03,
+              "102": -2.84
+            },
+            "n_pass": 3,
+            "numerical_failures": [],
+            "passed": true,
+            "status": {
+              "100": "complete",
+              "101": "complete",
+              "102": "complete"
+            },
+            "success_final": {
+              "100": 1.0,
+              "101": 1.0,
+              "102": 1.0
+            }
+          }
+        },
+        "delta_auc": 2.1498854375,
+        "delta_rule": "0.05 * (median fresh PPO AUC - random AUC)",
+        "matched_threshold": 0.8,
+        "median_ppo_auc": -6.24229125,
+        "median_ppo_final": -1.86,
+        "ppo_abs_threshold": null,
+        "ppo_auc": {
+          "100": -6.24229125,
+          "101": -6.24103046875,
+          "102": -6.8572596875
+        },
+        "ppo_final": {
+          "100": -1.85,
+          "101": -1.88,
+          "102": -1.86
+        },
+        "ppo_passed": true,
+        "ppo_success_final": {
+          "100": 1.0,
+          "101": 1.0,
+          "102": 1.0
+        },
+        "rule": "success_rate",
+        "success_threshold": 0.8
+      },
+      "swimmer": {
+        "J_random": 0.17635527677175386,
+        "J_random_se": 1.0200313124280087,
+        "algos": {
+          "tis_gae": {
+            "auc": {
+              "100": 27.841057714819048,
+              "101": 27.518678246205635,
+              "102": 26.630145296874336
+            },
+            "final": {
+              "100": 35.92565990906522,
+              "101": 34.9235676856058,
+              "102": 34.0635165082044
+            },
+            "n_pass": 0,
+            "numerical_failures": [],
+            "passed": false,
+            "status": {
+              "100": "complete",
+              "101": "complete",
+              "102": "complete"
+            }
+          },
+          "vtrace": {
+            "auc": {
+              "100": 22.654981241732226,
+              "101": 23.76163665402286,
+              "102": 23.74209116686644
+            },
+            "final": {
+              "100": 26.695591051168208,
+              "101": 29.60768007377509,
+              "102": 28.360168324188923
+            },
+            "n_pass": 0,
+            "numerical_failures": [],
+            "passed": false,
+            "status": {
+              "100": "complete",
+              "101": "complete",
+              "102": "complete"
+            }
+          }
+        },
+        "delta_auc": 2.868253524620018,
+        "delta_rule": "0.05 * (median fresh PPO AUC - random AUC)",
+        "matched_threshold": 42.405124448775986,
+        "median_ppo_auc": 57.54142576917211,
+        "median_ppo_final": 105.74827820678235,
+        "ppo_abs_threshold": 40.0,
+        "ppo_auc": {
+          "100": 80.2421318421669,
+          "101": 49.57046805410337,
+          "102": 57.54142576917211
+        },
+        "ppo_final": {
+          "100": 119.68323976841893,
+          "101": 93.0594367496158,
+          "102": 105.74827820678235
+        },
+        "ppo_passed": true
+      }
+    }
+  },
+  "frozen_unix": 1793668202.5781033,
+  "matrix_file": "configs/followup/supp/experiment_matrix.yaml",
+  "matrix_sha256": "b73c90e8111659549bc68e2fb052f791356225e9dc092131fdff221b08f70115",
+  "pilot_files": {
+    "fresh_gate.json": "6a603e55b565f2a015ef2b43c39e684c8ba39a3ef6a442feae8cac0a51c98eba",
+    "pilot_resolutions.json": "8d749bf1f803db03b471b88793e0df5101475e4700878de9e2b5a329120a58db",
+    "stress_gate.json": "6e86ab9ca10337575f61015d1ca1637ac5da20b5b7f6a82f405bfe98fe92ffcb"
+  },
+  "pilot_run_code_hashes": {
+    "fu.fresh_gate.fetch.ppo.L0.s100": "a8f97f4131989cba",
+    "fu.fresh_gate.fetch.ppo.L0.s101": "a8f97f4131989cba",
+    "fu.fresh_gate.fetch.ppo.L0.s102": "a8f97f4131989cba",
+    "fu.fresh_gate.fetch.tis_gae.L0.s100": "a8f97f4131989cba",
+    "fu.fresh_gate.fetch.tis_gae.L0.s101": "a8f97f4131989cba",
+    "fu.fresh_gate.fetch.tis_gae.L0.s102": "a8f97f4131989cba",
+    "fu.fresh_gate.fetch.vtrace.L0.s100": "a8f97f4131989cba",
+    "fu.fresh_gate.fetch.vtrace.L0.s101": "a8f97f4131989cba",
+    "fu.fresh_gate.fetch.vtrace.L0.s102": "a8f97f4131989cba",
+    "fu.fresh_gate.swimmer.ppo.L0.s100": "a8f97f4131989cba",
+    "fu.fresh_gate.swimmer.ppo.L0.s101": "a8f97f4131989cba",
+    "fu.fresh_gate.swimmer.ppo.L0.s102": "a8f97f4131989cba",
+    "fu.fresh_gate.swimmer.tis_gae.L0.s100": "a8f97f4131989cba",
+    "fu.fresh_gate.swimmer.tis_gae.L0.s101": "a8f97f4131989cba",
+    "fu.fresh_gate.swimmer.tis_gae.L0.s102": "a8f97f4131989cba",
+    "fu.fresh_gate.swimmer.vtrace.L0.s100": "a8f97f4131989cba",
+    "fu.fresh_gate.swimmer.vtrace.L0.s101": "a8f97f4131989cba",
+    "fu.fresh_gate.swimmer.vtrace.L0.s102": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.tis_gae.L0.lr0.0001.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.tis_gae.L0.lr0.0001.s1": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.tis_gae.L0.lr0.0003.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.tis_gae.L0.lr0.0003.s1": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.tis_gae.L0.lr0.001.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.tis_gae.L0.lr0.001.s1": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.vtrace.L0.lr0.0001.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.vtrace.L0.lr0.0001.s1": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.vtrace.L0.lr0.0003.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.vtrace.L0.lr0.0003.s1": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.vtrace.L0.lr0.001.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.fetch.vtrace.L0.lr0.001.s1": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.tis_gae.L0.lr0.0001.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.tis_gae.L0.lr0.0001.s1": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.tis_gae.L0.lr0.0003.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.tis_gae.L0.lr0.0003.s1": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.tis_gae.L0.lr0.001.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.tis_gae.L0.lr0.001.s1": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.vtrace.L0.lr0.0001.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.vtrace.L0.lr0.0001.s1": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.vtrace.L0.lr0.0003.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.vtrace.L0.lr0.0003.s1": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.vtrace.L0.lr0.001.s0": "a8f97f4131989cba",
+    "fu.pilot_lr.swimmer.vtrace.L0.lr0.001.s1": "a8f97f4131989cba",
+    "fu.pilot_stress.fetch.tis_gae.L16.s0": "a8f97f4131989cba",
+    "fu.pilot_stress.fetch.tis_gae.L16.s1": "a8f97f4131989cba",
+    "fu.pilot_stress.fetch.tis_gae.L4.s0": "a8f97f4131989cba",
+    "fu.pilot_stress.fetch.tis_gae.L4.s1": "a8f97f4131989cba",
+    "fu.pilot_stress.fetch.tis_gae.L64.s0": "a8f97f4131989cba",
+    "fu.pilot_stress.fetch.tis_gae.L64.s1": "a8f97f4131989cba",
+    "fu.pilot_stress.swimmer.tis_gae.L16.s0": "a8f97f4131989cba",
+    "fu.pilot_stress.swimmer.tis_gae.L16.s1": "a8f97f4131989cba",
+    "fu.pilot_stress.swimmer.tis_gae.L4.s0": "a8f97f4131989cba",
+    "fu.pilot_stress.swimmer.tis_gae.L4.s1": "a8f97f4131989cba",
+    "fu.pilot_stress.swimmer.tis_gae.L64.s0": "a8f97f4131989cba",
+    "fu.pilot_stress.swimmer.tis_gae.L64.s1": "a8f97f4131989cba"
+  },
+  "resolutions": {
+    "actor_lr": {
+      "fetch": {
+        "tis_gae": 0.001,
+        "vtrace": 0.001
+      },
+      "swimmer": {
+        "tis_gae": 0.001,
+        "vtrace": 0.001
+      }
+    },
+    "aux_k": 1024,
+    "eval_len": {
+      "fetch": 50.0,
+      "swimmer": 1000.0
+    },
+    "lag": {
+      "fetch": null,
+      "swimmer": 4
+    },
+    "tasks": [
+      "swimmer",
+      "fetch"
+    ]
+  },
+  "run_manifest_sha256_of_content": "ebd5a176129bc0972b052925f1882273aa985392d0ec04cdafaf765ec58bafc6",
+  "scope": "supp",
+  "stress_gate": {
+    "tasks": {
+      "fetch": {
+        "activation_thresholds": {
+          "min_rel_correction": 0.01,
+          "min_tail_mass": 0.001,
+          "rule": "both must hold, else the TIS confirmatory block is replaced by frozen diagnostics and reported as inactive",
+          "statistic": "rel_center_grad_unbiased"
+        },
+        "fresh_gate_tis": true,
+        "kl_window": [
+          0.01,
+          0.1
+        ],
+        "mechanism_active": null,
+        "rows": {
+          "16": {
+            "auc_by_seed": {
+              "0": -43.92528478174603,
+              "1": -41.244986527777776
+            },
+            "calibrated": true,
+            "center_grad_norm_median": 0.032760507244406045,
+            "clip_fraction_median": 0.03654761904761905,
+            "ess_weight_frac_median": 0.8530087009433844,
+            "full_age_updates_by_seed": {
+              "0": 39,
+              "1": 39
+            },
+            "kl_q_p_median": 0.11040796218736379,
+            "kl_q_p_p95_median": 0.2553940352527529,
+            "ratio_q99_median": 2.7610914303186673,
+            "rel_center_grad_median": 0.07592581594608686,
+            "rel_center_grad_unbiased_median": 0.05126081935334833,
+            "tail_mass_median": 0.02298497440723929
+          },
+          "4": {
+            "auc_by_seed": {
+              "0": -40.55799371031746,
+              "1": -39.68454631944445
+            },
+            "calibrated": true,
+            "center_grad_norm_median": 0.007378159038280161,
+            "clip_fraction_median": 0.0,
+            "ess_weight_frac_median": 0.9826618252166097,
+            "full_age_updates_by_seed": {
+              "0": 51,
+              "1": 51
+            },
+            "kl_q_p_median": 0.00858144530869263,
+            "kl_q_p_p95_median": 0.01914972406264413,
+            "ratio_q99_median": 1.3733516324134443,
+            "rel_center_grad_median": 0.01632974486999917,
+            "rel_center_grad_unbiased_median": -0.0033557240645423845,
+            "tail_mass_median": 2.680602157657996e-06
+          },
+          "64": {
+            "auc_by_seed": {
+              "0": -45.946942797619045,
+              "1": -41.35411503968254
+            },
+            "calibrated": false,
+            "center_grad_norm_median": "nan",
+            "clip_fraction_median": "nan",
+            "ess_weight_frac_median": "nan",
+            "full_age_updates_by_seed": {
+              "0": 0,
+              "1": 0
+            },
+            "kl_q_p_median": "nan",
+            "kl_q_p_p95_median": null,
+            "ratio_q99_median": null,
+            "rel_center_grad_median": "nan",
+            "rel_center_grad_unbiased_median": "nan",
+            "tail_mass_median": "nan"
+          }
+        },
+        "selected_lag": null
+      },
+      "swimmer": {
+        "activation_thresholds": {
+          "min_rel_correction": 0.01,
+          "min_tail_mass": 0.001,
+          "rule": "both must hold, else the TIS confirmatory block is replaced by frozen diagnostics and reported as inactive",
+          "statistic": "rel_center_grad_unbiased"
+        },
+        "fresh_gate_tis": false,
+        "kl_window": [
+          0.01,
+          0.1
+        ],
+        "mechanism_active": false,
+        "rows": {
+          "16": {
+            "auc_by_seed": {
+              "0": 19.520512836322734,
+              "1": 20.93282921869845
+            },
+            "calibrated": true,
+            "center_grad_norm_median": 0.1442429097613044,
+            "clip_fraction_median": 0.11625,
+            "ess_weight_frac_median": 0.5733045706481714,
+            "full_age_updates_by_seed": {
+              "0": 32,
+              "1": 32
+            },
+            "kl_q_p_median": 0.7133876645395525,
+            "kl_q_p_p95_median": 0.9199858275927936,
+            "ratio_q99_median": 7.698176808471371,
+            "rel_center_grad_median": 0.5123027398837692,
+            "rel_center_grad_unbiased_median": 0.5101368828808046,
+            "tail_mass_median": 0.2621554014611849
+          },
+          "4": {
+            "auc_by_seed": {
+              "0": 18.88442768206972,
+              "1": 19.123159919844618
+            },
+            "calibrated": true,
+            "center_grad_norm_median": 0.0074217655267812795,
+            "clip_fraction_median": 0.0005,
+            "ess_weight_frac_median": 0.9632085552117189,
+            "full_age_updates_by_seed": {
+              "0": 44,
+              "1": 44
+            },
+            "kl_q_p_median": 0.01876426333971712,
+            "kl_q_p_p95_median": 0.02707672025941812,
+            "ratio_q99_median": 1.550624590088584,
+            "rel_center_grad_median": 0.026386385857215675,
+            "rel_center_grad_unbiased_median": 0.004591630678412225,
+            "tail_mass_median": 6.775355247531106e-05
+          },
+          "64": {
+            "auc_by_seed": {
+              "0": 18.209932049918717,
+              "1": 19.939140759000676
+            },
+            "calibrated": false,
+            "center_grad_norm_median": "nan",
+            "clip_fraction_median": "nan",
+            "ess_weight_frac_median": "nan",
+            "full_age_updates_by_seed": {
+              "0": 0,
+              "1": 0
+            },
+            "kl_q_p_median": "nan",
+            "kl_q_p_p95_median": null,
+            "ratio_q99_median": null,
+            "rel_center_grad_median": "nan",
+            "rel_center_grad_unbiased_median": "nan",
+            "tail_mass_median": "nan"
+          }
+        },
+        "selected_lag": 4
+      }
+    }
+  },
+  "versions": {
+    "code_hash": "e0e573e8ec9972a1",
+    "git_commit": "44005678a10a44733f7c51e923bfb372f5e2f49d",
+    "git_dirty": "True",
+    "gymnasium": "1.2.1",
+    "gymnasium_robotics": "1.4.2",
+    "mujoco": "3.16.0",
+    "numpy": "2.5.4",
+    "platform": "Linux-6.5.0-1024-oem-x86_64-with-glibc2.35",
+    "python": "3.12.14",
+    "torch": "2.8.0+cu128"
+  }
+}

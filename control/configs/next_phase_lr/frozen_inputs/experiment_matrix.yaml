@@ -1,0 +1,144 @@
+# NP conditional lr follow-up (configs/next_phase_lr/LR_DESIGN.md). GENERATED ONCE by `scripts/next_phase/run_lr.py
+# init` (sc_rl.next_phase.lr_followup.build_matrix) from configs/next_phase/experiment_matrix.yaml: defaults, tasks,
+# methods, resources and the eval-seed bases are unchanged, so every run resolves to the Stage 1 np_B (1, N) recipe
+# with actor_lr as the only varied factor. Budget blocks: pilot_stress, np_lr, reserve. Seeds lr_pilot / np_lr added.
+# The next_phase section is dropped; the follow-up is described under `lr_followup:`. Do not edit (frozen input).
+schema_version: 1
+study: score_centering_next_phase_lr
+budget:
+  train_transitions: 1120000000
+  eval_transitions: 200000000
+  gpu_hours: 144.0
+  forecast_reserve: 1.3
+  blocks: {pilot_stress: 170000000, np_lr: 850000000, reserve: 100000000}
+resources: {max_concurrent_jobs: 32, learner_device: cpu, env_slots: 4, eval_slots: 20, omp_num_threads: 1}
+seeds:
+  pilot: [0, 1, 2]
+  main10: [200, 201, 202, 203, 204, 205, 206, 207, 208, 209]
+  np_A: {start: 300, n: 80}
+  np_B_primary: {start: 300, n: 200}
+  np_B: {start: 300, n: 100}
+  np_C: {start: 300, n: 30}
+  np_V: {start: 300, n: 40}
+  eval_env_seed_base: 700000000
+  tuning_eval_offset: 500000
+  random_policy_seed_offset: 900000
+  lr_pilot: {start: 0, n: 10}
+  np_lr: {start: 500, n: 200}
+defaults:
+  gamma: 0.99
+  gae_lambda: 0.95
+  actor_hidden: [64, 64]
+  critic_hidden: [128, 128]
+  actor_lr: 0.001
+  critic_lr: 0.001
+  critic_epochs: 4
+  critic_minibatch: 256
+  actor_max_grad_norm: 0.5
+  critic_max_grad_norm: 1.0
+  tis_cap: 2.0
+  aux_k: 16
+  adv_norm_eps: 1.0e-08
+  batch_target_transitions: 4096
+  calibration: {transitions: 20000, max_epochs: 20, val_frac: 0.2, sigma_floor: 0.01, target: mc_return}
+  obs_norm: {clip: 10.0, eps: 1.0e-08}
+  checkpoint_every_rounds: 10
+  diag_fractions: [0.1, 0.5, 0.9]
+  per_sample_every_rounds: 10
+  per_sample_n: 256
+  baseline: critic
+tasks:
+  lunar:
+    env_id: LunarLander-v3
+    action: discrete
+    horizon: 1000
+    nominal_steps: 1000000
+    pilot_steps: 1000000
+    entropy_coef: 0.001
+    eval: {episodes: 20, final_episodes: 100, det_final_episodes: 20}
+  hopper:
+    env_id: Hopper-v5
+    action: continuous
+    horizon: 1000
+    nominal_steps: 2000000
+    pilot_steps: 2000000
+    entropy_coef: 0.0
+    log_std_init: -0.5
+    log_std_range: [-5.0, 2.0]
+    eval: {episodes: 20, final_episodes: 100, det_final_episodes: 20}
+methods:
+  tis_gae: {algo: tis_gae, sc: false}
+  tis_gae_sc: {algo: tis_gae, sc: true}
+  vtrace: {algo: vtrace, sc: false, rho_bar: 1.0, c_bar: 1.0, lambda: 1.0, pg_rho_bar: 1.0}
+  vtrace_sc: {algo: vtrace, sc: true, rho_bar: 1.0, c_bar: 1.0, lambda: 1.0, pg_rho_bar: 1.0}
+frozenlake:
+  env_id: FrozenLake-v1
+  map_name: 4x4
+  is_slippery: true
+  horizon: 100
+  gamma: 1.0
+  groups: 8
+  group_size: 8
+  actor: tabular_16x4
+  actor_lr: 0.01
+  entropy_coef: 0.001
+  actor_max_grad_norm: 1.0
+  tis_cap: 2.0
+  nominal_steps: 100000
+  baselines: [group_loo, oracle_state]
+  stale_lag: 16
+  eval: {every_frac: 0.1, sampled_episodes: 50}
+  gate: {frac_of_gap: 0.5, min_seeds: 2}
+pilot:
+  pilot_eval: {episodes: 10, final_episodes: 20, det_final_episodes: 5}
+analysis:
+  primary_metric: undisc_auc
+  secondary_metrics: [disc_auc, final_return, return_at_50pct, det_final_return, unstable]
+  ci_level: 0.95
+  bootstrap_resamples: 20000
+  signflip: {flips: 1000000, seed: 12345, two_sided: true}
+  multiple_comparison: holm
+lr_followup:
+  design: LR_DESIGN.md
+  trigger: 'NP Stage 1 F1 hopper.tis_gae.L4.c1.N (results/next_phase/analysis/interim_F1_0333.json): n = 200, mean d = +95.95,
+    95 % t-CI [66.1, 125.8], Holm p = 2e-6'
+  training_code_hash: b3cf11b98b07e996
+  task: hopper
+  algo: tis_gae
+  methods: {'off': tis_gae, 'on': tis_gae_sc}
+  lag: 4
+  tis_cap: 1.0
+  critic_level: N
+  critic_overrides: {}
+  aux_k: 16
+  lr_grid: [0.0005, 0.001, 0.002, 0.004]
+  stage1_lr: 0.001
+  pilot: {block: pilot_stress, budget_block: pilot_stress, seeds: lr_pilot, eval: pilot.pilot_eval, length: full nominal (tasks.hopper.nominal_steps)}
+  confirm: {block: np_lr, budget_block: np_lr, seeds: np_lr, eval: tasks.hopper.eval (confirmatory eval seeds)}
+  reference: {J_random: 15.530130371003093, delta: 56.50957265626965}
+  selection: {rule: 'per arm: lr* is the lr with the highest mean undiscounted AUC over the pilot seeds; any lr whose mean
+      is within one seed-SE (the SE of the best lr''s mean) of the best counts as tied (mean >= best mean - SE(best)); among
+      tied lrs the smallest is chosen; a failed or non-finite pilot run counts as AUC = J_random for this rule, and the count
+      is reported', per_arm: true, failure_value: J_random}
+  analysis:
+    endpoint: undisc_auc
+    effect: per seed d = AUC(SC-on, lr*_on) - AUC(SC-off, lr*_off), complete pairs only
+    signflip: {flips: 1000000, seed: 12345, two_sided: true}
+    alpha: 0.05
+    ci_level: 0.95
+    bootstrap: {resamples: 20000, seed: 0}
+    equivalence_margin: 56.50957265626965
+    large_effect_margin: 113.0191453125393
+    large_effect_role: F1's Hopper large-effect exclusion (CI within +-large); reported always, part of the reading only when
+      lr*_off = lr*_on = stage1_lr (replication of F1)
+    family: single test in its own family
+    secondary: [disc_auc, final_return, return_at_50pct, det_final_return, unstable]
+  readings: ['d > 0 with p < alpha: SC''s Hopper benefit survives per-arm lr tuning', '95 % paired-t CI within +-delta: the
+      benefit is equivalent to what lr tuning gives SC-off (SC is not needed when lr is tuned)', 'd < 0 with p < alpha: harm
+      after tuning', 'otherwise: inconclusive', 'lr*_off = lr*_on = 1e-3: L1 is a replication of F1 on new seeds and is read
+      as such, i.e. also with F1''s Hopper large-effect rule (configs/next_phase/DESIGN.md section 5): large effect excluded
+      iff the 95 % paired-t CI lies within +-large = +-2 delta = +-113.0', the pilot selection table is reported in full;
+      its per-lr curves are descriptive only]
+  stage1_reference: {matrix: configs/next_phase/experiment_matrix.yaml, resolutions: configs/next_phase/pilot_resolutions.json,
+    manifest: configs/next_phase/run_manifest.json, results: results/next_phase, cell: hopper.tis_gae.L4.c1.N}
+  source_matrix: {path: configs/next_phase/experiment_matrix.yaml, sha256: 45c28a6e5f1c91a0c2e5366104923c049603c77cb572eb99ca507378487a6284}

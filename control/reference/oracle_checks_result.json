@@ -1,0 +1,46 @@
+{
+  "note": "Numerical checks of mathematical identities; not RL training results.",
+  "numpy_version": "2.5.4",
+  "three_action_counterexample": {
+    "g_true": [
+      -0.0148,
+      -0.24,
+      0.2548
+    ],
+    "g_sc": [
+      -0.25479999999999997,
+      0.24,
+      0.014799999999999997
+    ],
+    "closed_form_error": 5.551115123125783e-17,
+    "dot": -0.05005792,
+    "cosine": -0.40783014268619205,
+    "J_before": 1.48,
+    "J_after_sc_step_0.001": 1.4799499409582655,
+    "J_change": -5.0059041734495935e-05,
+    "npg_inner_product": 0.26959999999999995,
+    "var_q_r": 0.2696,
+    "npg_identity_error": 5.551115123125783e-17
+  },
+  "exact_is_center_max_abs": 1.6046192152785466e-17,
+  "weighted_center_minus_wrong_product_norm": 0.0312144289487759,
+  "conditional_baseline_identity_error": 5.551115123125783e-17,
+  "sc_equals_covariance_error": 1.1102230246251565e-16,
+  "acer_identity_error": 1.1384122811097797e-18,
+  "gaussian_center_fd_error": 7.46822603758801e-10,
+  "group_mean_redundancy_error": 2.7755575615628914e-17,
+  "checks": {
+    "counterexample_dot": true,
+    "counterexample_cosine": true,
+    "counterexample_return_decreases": true,
+    "npg_identity": true,
+    "exact_is_center_zero": true,
+    "weighted_center_differs_from_product": true,
+    "conditional_baseline_identity": true,
+    "sc_equals_covariance": true,
+    "acer_identity": true,
+    "gaussian_center_fd": true,
+    "group_mean_redundancy": true
+  },
+  "all_passed": true
+}

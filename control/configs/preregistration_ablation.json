@@ -1,0 +1,549 @@
+{
+  "block": "critic_scale",
+  "change": {
+    "return_scale": 20.0
+  },
+  "confound": "return_scale also shrinks the raw actor gradient 20x, so the 0.5 grad-norm clip is inactive; Adam's update is scale invariant otherwise",
+  "core_plan_hash": "145c70492fd60485c0462d5aa43fc43c6bf1023bd72370b41e20778a37c125a7",
+  "core_preregistration_sha256": "d23daf3a7ba944060ef5d5fd84a11899be8b44eadf0749f30ad8d10fc173a5e3",
+  "created_unix": 1792717510.9746172,
+  "lag": 16,
+  "methods": [
+    "tis",
+    "tis_sc",
+    "pg",
+    "sc"
+  ],
+  "metric": "discounted AUC to the frozen endpoint (same eval seeds as core)",
+  "predictions": [
+    "early critic explained variance higher and |mean advantage| smaller than core",
+    "stale PG no longer collapses (late entropy > 0.1) and SC - PG shrinks vs core",
+    "TIS SC - TIS stays near zero"
+  ],
+  "questions": [
+    "paired SC - PG and TIS SC - TIS discounted AUC within the ablation",
+    "descriptive comparison with the same seeds in core blocks (return_scale 1)"
+  ],
+  "runs": [
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "194af6e110984d4abe236ebd10d5c35a6da201458997cad75392030890c41359",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.tis.L16.rs20.s100",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.tis.L16.rs20.s100",
+        "seed": 100,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "7d5b946d7d7632418df50016cb8754365629eec0314d6a27ae12826c9da6551c",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.tis_sc.L16.rs20.s100",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.tis_sc.L16.rs20.s100",
+        "seed": 100,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "e01906977b3c602bf45a2edad1d2228ab8db704e7a579d329d5f0e001a55aa94",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.pg.L16.rs20.s100",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "pg",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.pg.L16.rs20.s100",
+        "seed": 100,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "535a2b9c41629bfda1cb6105ebb8e25cec4913688b8a3cdce74e9ee801db9b2f",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.sc.L16.rs20.s100",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "sc",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.sc.L16.rs20.s100",
+        "seed": 100,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "1e5e4608c372eb6d843a51490911f619e5882204376adb01bafdd4b64de4fc4d",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.tis.L16.rs20.s101",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.tis.L16.rs20.s101",
+        "seed": 101,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "fbe44243c442c9bc6dc5291b333fd46d4bcf21a76e977623b0eb26751eebdff3",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.tis_sc.L16.rs20.s101",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.tis_sc.L16.rs20.s101",
+        "seed": 101,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "32d3a1b58fb6da12de59b1f937624988d13327a792aa0875d63cb355914678dd",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.pg.L16.rs20.s101",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "pg",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.pg.L16.rs20.s101",
+        "seed": 101,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "d69b549534280aff817064d2551a66ae94c0dcc005810660dcda9cef0ec06aee",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.sc.L16.rs20.s101",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "sc",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.sc.L16.rs20.s101",
+        "seed": 101,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "5a4677e60b18bcaa81cd964ee10d8dfd7d3a474f2c9515c92bdbc2266a107b95",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.tis.L16.rs20.s102",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.tis.L16.rs20.s102",
+        "seed": 102,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "a3968f3d8378ec27fda74c11592ccb5612b244e84dc87a443381b8334042da9c",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.tis_sc.L16.rs20.s102",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.tis_sc.L16.rs20.s102",
+        "seed": 102,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "a1c5aa5adcd7ed760dd988623b6ccb4aaf424db873a730315c5e611055e2054c",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.pg.L16.rs20.s102",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "pg",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.pg.L16.rs20.s102",
+        "seed": 102,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "49892414ceafa9b58831475162ca185ce06b99d093f68cc138798268a4f6ba82",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.sc.L16.rs20.s102",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "sc",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.sc.L16.rs20.s102",
+        "seed": 102,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "7ebf71d4adac57a13e31ba3dc007ae7f4b6ee9b3c93f9d83384a95a05a8d6c3b",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.tis.L16.rs20.s103",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.tis.L16.rs20.s103",
+        "seed": 103,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "cf85759f9f0e9a473fd22a12448ad79733dd6051eec868f110a3b6866c54cb4f",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.tis_sc.L16.rs20.s103",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.tis_sc.L16.rs20.s103",
+        "seed": 103,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "afa79d1195a3389208617021b01dce548b7e597d7b6edcefccc3fb4308e8caf0",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.pg.L16.rs20.s103",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "pg",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.pg.L16.rs20.s103",
+        "seed": 103,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "74f298bdd7198afadb5c86d903fdba6c7b9dacd24f1a59d373cb2353d475f899",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.sc.L16.rs20.s103",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "sc",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.sc.L16.rs20.s103",
+        "seed": 103,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "6052bc42216de55387adfe2f0bb90b3118cba73e96834b1062ee806f0fa9bdca",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.tis.L16.rs20.s104",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.tis.L16.rs20.s104",
+        "seed": 104,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "a4046390a55a61d392c75c508793841d13dc3d5564f587173bc6fd1b56c6e94b",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.tis_sc.L16.rs20.s104",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.tis_sc.L16.rs20.s104",
+        "seed": 104,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "a82df0e85c1b76db01e1ecec1a0ca116553679d420538c9a7e9424c95f88addf",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.pg.L16.rs20.s104",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "pg",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.pg.L16.rs20.s104",
+        "seed": 104,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    },
+    {
+      "auc_endpoint": 499712,
+      "config_hash": "2af3a33db7b38803d4be94e4596f0326887953b7c2f783870677ac388c1f5cb9",
+      "expected_eval_transitions": 138240,
+      "nominal_steps": 499712,
+      "priority": 0,
+      "run_id": "ablation.critic_scale.queue_switch.sc.L16.rs20.s104",
+      "skip_reason": null,
+      "spec": {
+        "block": "critic_scale",
+        "device": "cpu",
+        "distortion_kl": null,
+        "lag": 16,
+        "method": "sc",
+        "nominal_steps": null,
+        "overrides": {
+          "return_scale": 20.0
+        },
+        "phase": "ablation",
+        "run_id": "ablation.critic_scale.queue_switch.sc.L16.rs20.s104",
+        "seed": 104,
+        "task": "queue_switch"
+      },
+      "trainer": "mc"
+    }
+  ],
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "status": "exploratory (5 seeds)",
+  "task": "queue_switch",
+  "versions": {
+    "code_hash": "0b75c19635dd6ba0",
+    "git_commit": "d6e3f191f9f2f8ebe915d43dc4e87fc774d235d4",
+    "git_dirty": "True",
+    "gymnasium": "1.2.1",
+    "mujoco": "3.16.0",
+    "numpy": "2.5.4",
+    "platform": "Linux-6.5.0-1024-oem-x86_64-with-glibc2.35",
+    "python": "3.12.14",
+    "torch": "2.8.0+cu128"
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "actor_lr": {
+    "queue_switch": {
+      "actor_lr": 0.003
+    },
+    "reacher": {
+      "actor_lr": 0.003
+    }
+  },
+  "anchors": {
+    "queue_switch": {
+      "degradation_scale": 14.720041600641107,
+      "fresh_pg_auc": -22.616153797948694,
+      "gap_ok": true,
+      "meaningful_effect": 0.7360020800320554,
+      "random_auc": -37.3361953985898,
+      "random_to_fresh_gap": 14.720041600641107
+    },
+    "reacher": {
+      "degradation_scale": 14.186718200120097,
+      "fresh_pg_auc": -19.581928128868086,
+      "gap_ok": true,
+      "meaningful_effect": 0.7093359100060049,
+      "random_auc": -33.76864632898818,
+      "random_to_fresh_gap": 14.186718200120097
+    }
+  },
+  "budget": {
+    "eval_transitions": 30000000,
+    "forecast_reserve": 1.3,
+    "gpu_hours": 144.0,
+    "phase_gpu_hours": {
+      "core": 80.0,
+      "distortion": 24.0,
+      "pilot": 16.0,
+      "pilot_transfer": 4.0,
+      "transfer": 20.0
+    },
+    "phase_train_transitions": {
+      "core": 80000000,
+      "distortion": 20000000,
+      "pilot": 25000000,
+      "pilot_transfer": 10000000,
+      "transfer": 15000000
+    },
+    "train_transitions": 150000000
+  },
+  "created_unix": 1792713410.8596435,
+  "degradation_rule": {
+    "consecutive_evals": 3,
+    "drop_frac": 0.2
+  },
+  "evaluation_seeds": {
+    "confirmatory_base": 900000000,
+    "pilot_offset": "pilot/dev runs use +500000 within each task window (held out from confirmatory evaluation seeds)"
+  },
+  "experiment_plan_sha256": "9d9ccf8b0f7942adbb5a68da4ff363cbc4af63c8839ff6690d7e2b7adfdfef90",
+  "exploratory": [
+    "fresh PG control (5 seeds)",
+    "medium lag L=4 four actors (5 seeds)",
+    "V-trace L in {0, high} (5 seeds, native reference)",
+    "fresh PPO (5 seeds, native reference)",
+    "sampler distortion KL in {0.01, 0.1} (5 seeds)"
+  ],
+  "forecast": {
+    "budget": {
+      "eval_transitions": 30000000,
+      "forecast_reserve": 1.3,
+      "gpu_hours": 144.0,
+      "phase_gpu_hours": {
+        "core": 80.0,
+        "distortion": 24.0,
+        "pilot": 16.0,
+        "pilot_transfer": 4.0,
+        "transfer": 20.0
+      },
+      "phase_train_transitions": {
+        "core": 80000000,
+        "distortion": 20000000,
+        "pilot": 25000000,
+        "pilot_transfer": 10000000,
+        "transfer": 15000000
+      },
+      "train_transitions": 150000000
+    },
+    "core": {
+      "eval_transitions": 12354400,
+      "forecast_cpu_hours": 1.6017082273154106,
+      "forecast_device_hours": 0.0,
+      "forecast_seconds": 5766.149618335478,
+      "missing_throughput": [],
+      "reserve": 1.3,
+      "train_transitions": 79976960
+    },
+    "distortion": {
+      "eval_transitions": 3344800,
+      "forecast_cpu_hours": 0.33951327195793685,
+      "forecast_device_hours": 0.0,
+      "forecast_seconds": 1222.2477790485727,
+      "missing_throughput": [],
+      "reserve": 1.3,
+      "train_transitions": 19994240
+    },
+    "used_so_far": {
+      "cpu_seconds": 1488.1317288399998,
+      "eval_transitions": 2611264,
+      "gpu_hours": 0.02666666666666667,
+      "gpu_reserved_seconds": 71.31237983703613,
+      "process_wall_seconds": 1370.3261404037476,
+      "train_transitions": 20145440,
+      "wall_seconds": 1595.3396246433258
+    }
+  },
+  "hyperparameters": {
+    "actor_lr": 0.0003,
+    "actor_max_grad_norm": 0.5,
+    "adv_normalization": false,
+    "aux_k": 16,
+    "checkpoint_every_rounds": 25,
+    "critic_epochs": 2,
+    "critic_lr": 0.001,
+    "critic_max_grad_norm": null,
+    "critic_minibatch": 256,
+    "entropy_coef": 0.0,
+    "log_every_rounds": 1,
+    "return_scale": 1.0,
+    "sampler_kl_penalty": 0.0,
+    "tis_cap": 2.0
+  },
+  "kl_gate": {
+    "queue_switch": true,
+    "reacher": true
+  },
+  "lags": {
+    "queue_switch": 16,
+    "reacher": 16
+  },
+  "learner_device": "cpu",
+  "medium_lag": 4,
+  "methods": {
+    "is": {
+      "oracle_only": true,
+      "sc": false,
+      "trainer": "mc",
+      "weight": "is"
+    },
+    "pg": {
+      "sc": false,
+      "trainer": "mc",
+      "weight": "none"
+    },
+    "ppo": {
+      "minigrid_doorkey": {
+        "anneal_lr": true,
+        "clip": 0.2,
+        "clip_vloss": true,
+        "ent_coef": 0.01,
+        "epochs": 4,
+        "gae_lambda": 0.95,
+        "lr": 0.00025,
+        "max_grad_norm": 0.5,
+        "minibatches": 4,
+        "norm_adv": true,
+        "vf_coef": 0.5
+      },
+      "minigrid_doorkey_5x5": {
+        "anneal_lr": true,
+        "clip": 0.2,
+        "clip_vloss": true,
+        "ent_coef": 0.01,
+        "epochs": 4,
+        "gae_lambda": 0.95,
+        "lr": 0.00025,
+        "max_grad_norm": 0.5,
+        "minibatches": 4,
+        "norm_adv": true,
+        "vf_coef": 0.5
+      },
+      "native": true,
+      "queue_switch": {
+        "anneal_lr": true,
+        "clip": 0.2,
+        "clip_vloss": true,
+        "ent_coef": 0.01,
+        "epochs": 4,
+        "gae_lambda": 0.95,
+        "lr": 0.00025,
+        "max_grad_norm": 0.5,
+        "minibatches": 4,
+        "norm_adv": true,
+        "return_scale": 10.0,
+        "vf_coef": 0.5
+      },
+      "reacher": {
+        "anneal_lr": true,
+        "clip": 0.2,
+        "clip_vloss": true,
+        "ent_coef": 0.0,
+        "epochs": 10,
+        "gae_lambda": 0.95,
+        "lr": 0.0003,
+        "max_grad_norm": 0.5,
+        "minibatches": 32,
+        "norm_adv": true,
+        "vf_coef": 0.5
+      },
+      "trainer": "ppo"
+    },
+    "sc": {
+      "sc": true,
+      "trainer": "mc",
+      "weight": "none"
+    },
+    "tis": {
+      "sc": false,
+      "trainer": "mc",
+      "weight": "tis"
+    },
+    "tis_sc": {
+      "sc": true,
+      "trainer": "mc",
+      "weight": "tis"
+    },
+    "vtrace": {
+      "c_bar": 1.0,
+      "entropy_coef": 0.0,
+      "lambda": 1.0,
+      "rho_bar": 1.0,
+      "trainer": "vtrace"
+    }
+  },
+  "pilot_files": {
+    "anchors.json": "56b679745c8b880b025ed7e673ea67c1485b28fd9ec46f020819168f8179c9aa",
+    "pilot_gate.json": "72f4ca7e08d107400e656985d25577b9705778b9dbd17fb9717378241a747038",
+    "pilot_resolutions.json": "bb35e430191b5241f342b154387c53803e3abf496c1d40e829d8d62941f72567",
+    "pilot_throughput.json": "c0e3bb7a53ca584c595dac1182c4705a2c30e60dd49387df57cce2b8287e00e7"
+  },
+  "pilot_gate": {
+    "tasks": {
+      "queue_switch": {
+        "kl_gate_passed": true,
+        "passed": true,
+        "reason": "",
+        "threshold": -30.461773175803152
+      },
+      "reacher": {
+        "kl_gate_passed": true,
+        "passed": true,
+        "reason": "",
+        "threshold": -27.014917063190545
+      }
+    }
+  },
+  "plan_hash": "145c70492fd60485c0462d5aa43fc43c6bf1023bd72370b41e20778a37c125a7",
+  "primary": {
+    "contrast": "TIS SC minus TIS at the task-resolved high lag",
+    "endpoints": {
+      "queue_switch": 499712,
+      "reacher": 500000
+    },
+    "evidence_levels": [
+      "interval excludes zero",
+      "point estimate exceeds meaningful effect",
+      "interval lower bound exceeds meaningful effect"
+    ],
+    "metric": "discounted evaluation-return AUC: trapezoid on actual eval steps (step 0, every crossed 50k threshold, final batch), linear interpolation to the frozen endpoint, divided by the endpoint; 20 learner episodes on fixed eval seeds",
+    "paired": true,
+    "requires_all_10_pairs_complete": true,
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "statistics": "mean paired difference; 95% Student-t interval (bootstrap percentile reported as secondary); exact two-sided sign-flip test; Holm across the two tasks",
+    "tasks": [
+      "queue_switch",
+      "reacher"
+    ]
+  },
+  "secondary": {
+    "contrast": "SC minus PG at high lag",
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ]
+  },
+  "secondary_metrics": [
+    "undiscounted AUC",
+    "mean of last five evaluations",
+    "final 100-episode evaluation",
+    "sampler (behavior) evaluation",
+    "failure rate",
+    "degradation events"
+  ],
+  "stopping_rules": [
+    "each run trains to its nominal complete-batch budget",
+    "NaN/Inf -> numerical_failure (terminal, AUC missing, no replacement seed)",
+    "budget exhaustion -> budget_censored (AUC missing)",
+    "no changes to reward, environment, baseline, SC coefficient, clip cap, eval window or seeds after confirmatory runs start; bug fixes require a version bump and a rerun list"
+  ],
+  "versions": {
+    "code_hash": "0b75c19635dd6ba0",
+    "git_commit": "8ddf97cbd7531c05be0bf30401855794548155c9",
+    "git_dirty": "True",
+    "gymnasium": "1.2.1",
+    "mujoco": "3.16.0",
+    "numpy": "2.5.4",
+    "platform": "Linux-6.5.0-1024-oem-x86_64-with-glibc2.35",
+    "python": "3.12.14",
+    "torch": "2.8.0+cu128"
+  }
+}

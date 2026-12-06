@@ -1,0 +1,265 @@
+{
+  "analysis": {
+    "bootstrap_resamples": 20000,
+    "ci_level": 0.95,
+    "equivalence": "CI inside [-delta, +delta]",
+    "meaningful_delta_frac": 0.05,
+    "multiple_comparison": "holm",
+    "primary_contrast": [
+      "tis_gae_sc",
+      "tis_gae"
+    ],
+    "primary_metric": "undisc_auc",
+    "secondary_contrast": [
+      "vtrace_sc",
+      "vtrace"
+    ],
+    "secondary_metrics": [
+      "disc_auc",
+      "final_return",
+      "return_at_10pct",
+      "return_at_50pct",
+      "det_final_return"
+    ]
+  },
+  "base_preregistration_sha256": "24a06139f38497ce565ce247b2d791ae06c4e290e0971089b589659ef011e2d5",
+  "budget": {
+    "caps": {
+      "blocks": {
+        "boundary_l16": 800000,
+        "fetch": 5000000,
+        "fresh_matched": 18000000,
+        "fresh_ppo": 9000000,
+        "frozenlake": 8000000,
+        "main": 60000000,
+        "pilot_lr": 7200000,
+        "pilot_profile": 1200000,
+        "pilot_stress": 3600000,
+        "reserve": 7200000,
+        "swimmer_fallback": 16200000,
+        "vtrace_sc": 30000000
+      },
+      "diag_clone_transitions": 1000000,
+      "eval_transitions": 30000000,
+      "forecast_reserve": 1.3,
+      "gpu_hours": 144.0,
+      "train_transitions": 150000000
+    },
+    "note": "no cap or block allocation changed; the executor censors whatever does not fit",
+    "used_at_addendum_freeze": {
+      "blocks": {
+        "boundary_l16": {
+          "cpu_seconds": 1097.06467598,
+          "eval": 13354,
+          "gpu_reserved_seconds": 0.0,
+          "nominal_equiv": 800000,
+          "overshoot": 3221,
+          "runs": 2,
+          "train": 803221,
+          "wall_seconds": 1097.9443299770355
+        },
+        "fresh_matched": {
+          "cpu_seconds": 2840.692299807,
+          "eval": 1984252,
+          "gpu_reserved_seconds": 0.0,
+          "nominal_equiv": 18000000,
+          "overshoot": 36665,
+          "runs": 12,
+          "train": 18036665,
+          "wall_seconds": 2852.8478355407715
+        },
+        "fresh_ppo": {
+          "cpu_seconds": 3203.964584833,
+          "eval": 732100,
+          "gpu_reserved_seconds": 0.0,
+          "nominal_equiv": 9000000,
+          "overshoot": 15083,
+          "runs": 6,
+          "train": 9015083,
+          "wall_seconds": 3215.0189633369446
+        },
+        "frozenlake": {
+          "cpu_seconds": 27.180041521999996,
+          "eval": 26227,
+          "gpu_reserved_seconds": 0.0,
+          "nominal_equiv": 600000,
+          "overshoot": 1378,
+          "runs": 6,
+          "train": 601378,
+          "wall_seconds": 28.034164905548096
+        },
+        "pilot_lr": {
+          "cpu_seconds": 1201.1792812909998,
+          "eval": 308878,
+          "gpu_reserved_seconds": 0.0,
+          "nominal_equiv": 7200000,
+          "overshoot": 43963,
+          "runs": 24,
+          "train": 7243963,
+          "wall_seconds": 1206.4773137569427
+        },
+        "pilot_profile": {
+          "cpu_seconds": 222.01623330500001,
+          "eval": 391432,
+          "gpu_reserved_seconds": 0.0,
+          "nominal_equiv": 1200000,
+          "overshoot": 26990,
+          "runs": 8,
+          "train": 1226990,
+          "wall_seconds": 222.64816045761108
+        },
+        "pilot_stress": {
+          "cpu_seconds": 608.740601059,
+          "eval": 132173,
+          "gpu_reserved_seconds": 0.0,
+          "nominal_equiv": 3600000,
+          "overshoot": 21823,
+          "runs": 12,
+          "train": 3621823,
+          "wall_seconds": 611.6466794013977
+        },
+        "vtrace_sc": {
+          "cpu_seconds": 25252.451778584993,
+          "eval": 3067786,
+          "gpu_reserved_seconds": 0.0,
+          "nominal_equiv": 30000000,
+          "overshoot": 63605,
+          "runs": 20,
+          "train": 30063605,
+          "wall_seconds": 25291.95844912529
+        }
+      },
+      "caps": {
+        "blocks": {
+          "boundary_l16": 800000,
+          "fetch": 5000000,
+          "fresh_matched": 18000000,
+          "fresh_ppo": 9000000,
+          "frozenlake": 8000000,
+          "main": 60000000,
+          "pilot_lr": 7200000,
+          "pilot_profile": 1200000,
+          "pilot_stress": 3600000,
+          "reserve": 7200000,
+          "swimmer_fallback": 16200000,
+          "vtrace_sc": 30000000
+        },
+        "diag_clone_transitions": 1000000,
+        "eval_transitions": 30000000,
+        "forecast_reserve": 1.3,
+        "gpu_hours": 144.0,
+        "train_transitions": 150000000
+      },
+      "eval_total": 7136077,
+      "extra": {
+        "dev": {
+          "cpu_seconds": 62.583291712999994,
+          "eval": 59017,
+          "train": 490787,
+          "wall_seconds": 63.70767378807068
+        },
+        "diagnostics": {
+          "cpu_seconds": 4.8004065890000005,
+          "eval": 18267,
+          "train": 0,
+          "wall_seconds": 4.8344316482543945
+        },
+        "fresh_matched": {
+          "cpu_seconds": 0.5990842359999997,
+          "eval": 11219,
+          "train": 0,
+          "wall_seconds": 0.6145870685577393
+        },
+        "frozenlake": {
+          "cpu_seconds": 32.30471229553223,
+          "eval": 0,
+          "train": 1856365,
+          "wall_seconds": 32.30471229553223
+        },
+        "tests": {
+          "cpu_seconds": 25.349999999999994,
+          "eval": 391372,
+          "train": 2859360,
+          "wall_seconds": 158.9953510761261
+        }
+      },
+      "gpu_hours": 0.0,
+      "overshoot_total": 212728,
+      "train_total": 75819240
+    }
+  },
+  "code_hash": "17efb6ea7348b42c",
+  "endpoints": {
+    "frozenlake": {
+      "paired_contrast": "tis_sc - tis at lag 16, per baseline",
+      "primary": "exact success-probability AUC over env steps / N",
+      "secondary": "final exact success; fresh vs stale"
+    },
+    "main": {
+      "delta": {
+        "hopper": 56.50957265626965,
+        "lunar": 17.988964478165354
+      },
+      "exploratory": "vtrace_sc - vtrace, 5 paired seeds (no p<.05 claims)",
+      "primary": "undiscounted stochastic-policy eval-return AUC over env steps / N",
+      "primary_contrast": "tis_gae_sc - tis_gae, 10 paired seeds per task; t CI95, bootstrap, exact sign-flip with Holm over the two tasks",
+      "secondary": [
+        "disc_auc",
+        "final_return",
+        "return_at_10pct",
+        "return_at_50pct",
+        "det_final_return"
+      ]
+    }
+  },
+  "frozen_unix": 1793642553.5160985,
+  "matrix_file": "configs/followup/experiment_matrix.yaml",
+  "matrix_sha256": "57e2901aecf5743dd7890a84d85e1a52b642a78d31f7de2267eb8d331cff22bc",
+  "not_in_this_addendum": {
+    "fetch_reach": "FOLLOWUP 10.9: considered only after the main work, if the remaining budget covers it",
+    "swimmer_fallback": "pre-declared substitute used only if Hopper failed its fresh gate; Hopper passed"
+  },
+  "overrides": {
+    "frozenlake": {
+      "action": "run fl_stale (tis vs tis_sc, lag 16) and fl_fresh (tis, lag 0) for both baselines, seeds frozenlake10, unchanged config (no retuning)",
+      "label": "exploratory: the learner did not pass the learnability gate",
+      "rule_outcome_kept": {
+        "group_loo": false,
+        "oracle_state": false
+      }
+    },
+    "main": {
+      "action": "run the TIS+GAE +/- SC block at the frozen selected lags, seeds main10, frozen resolutions and endpoints, exactly as main_confirm_runs would have planned it",
+      "label": "confirmatory design run after a user override of the activation block. The decision to run followed the SC-off mechanism trends and the exploratory Hopper L16 boundary result, not any SC result at the selected lags; reported with that caveat",
+      "rule_outcome_kept": {
+        "main/hopper": "TIS SC mean mechanism not activated at the selected lag (pre-registered activation rule)",
+        "main/lunar": "TIS SC mean mechanism not activated at the selected lag (pre-registered activation rule)"
+      }
+    }
+  },
+  "pilot_files": {
+    "fresh_gate.json": "58b3d7c660b8d921aa4c20ef970f1baf2a682d52fb4e16f23c0bbae171686708",
+    "gaussian_k_check.json": "e6b263c8ac6988d63a1f8d717681cfbacf66719fb65bb8726e7acf00abe5e513",
+    "pilot_resolutions.json": "cb3b1143fe0bc71a4d078a53fb2503bb13d0626c1969bec044236416a132d91f",
+    "stress_gate.json": "c3c95dd67c7837d409a3ca9750975577cec0b9851bff8eb96805797cff606ab6"
+  },
+  "run_manifest_sha256_of_content": "a27dad8652b11623d3541fe84b1e83675e66668e94e927546e56ac41d7020dba",
+  "scope": "addendum",
+  "still_blocked": {},
+  "user_instruction": {
+    "context": "reply to the follow-up report, which listed the TIS main block (blocked by the activation rule), the FrozenLake fresh/stale matrix (gate failed), FetchReach (optional) and the Swimmer fallback (not triggered) as not run, and asked whether to open a new phase",
+    "date": "2026-11-02",
+    "text": "\u6ca1\u8dd1\u7684\u8dd1\u5b8c"
+  },
+  "versions": {
+    "code_hash": "ec0490bb3a886577",
+    "git_commit": "66947b662c99a9f37a00984a51b4ca1a4a396c0c",
+    "git_dirty": "True",
+    "gymnasium": "1.2.1",
+    "mujoco": "3.16.0",
+    "numpy": "2.5.4",
+    "platform": "Linux-6.5.0-1024-oem-x86_64-with-glibc2.35",
+    "python": "3.12.14",
+    "torch": "2.8.0+cu128"
+  }
+}

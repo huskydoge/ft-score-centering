@@ -1,0 +1,22 @@
+# Block 5 on Zhiyun's own start checkpoint sft-k3 (46.9%), with token-gated PPO centering for SC and SC+TIS, to compare line by line with her table.
+# Submit with CHECKPOINT=outputs/fbt_rl/nanochat/sft-k3 and OUT=outputs/fbt_rl/nanochat/ft-reuse-fix-k3-token.
+reuse4-none-s0 seed=0 rl.epochs=4
+reuse4-tis-s0 seed=0 rl.epochs=4 method.tis=2.0
+reuse4-sc-token-s0 seed=0 rl.epochs=4 method.center=true method.center_gate=token
+reuse4-sctis-token-s0 seed=0 rl.epochs=4 method.center=true method.tis=2.0 method.center_gate=token
+reuse4-none-s1 seed=1 rl.epochs=4
+reuse4-tis-s1 seed=1 rl.epochs=4 method.tis=2.0
+reuse4-sc-token-s1 seed=1 rl.epochs=4 method.center=true method.center_gate=token
+reuse4-sctis-token-s1 seed=1 rl.epochs=4 method.center=true method.tis=2.0 method.center_gate=token
+reuse4-lr5e-6-none-s0 seed=0 rl.epochs=4 rl.lr=5.0e-6
+reuse4-lr5e-6-tis-s0 seed=0 rl.epochs=4 rl.lr=5.0e-6 method.tis=2.0
+reuse4-lr5e-6-sc-token-s0 seed=0 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token
+reuse4-lr5e-6-sctis-token-s0 seed=0 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.tis=2.0 method.center_gate=token
+reuse4-lr5e-6-none-s1 seed=1 rl.epochs=4 rl.lr=5.0e-6
+reuse4-lr5e-6-tis-s1 seed=1 rl.epochs=4 rl.lr=5.0e-6 method.tis=2.0
+reuse4-lr5e-6-sc-token-s1 seed=1 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token
+reuse4-lr5e-6-sctis-token-s1 seed=1 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.tis=2.0 method.center_gate=token
+onpolicy-none-s0 seed=0 
+onpolicy-none-s1 seed=1 
+onpolicy-lr5e-6-none-s0 seed=0 rl.lr=5.0e-6
+onpolicy-lr5e-6-none-s1 seed=1 rl.lr=5.0e-6

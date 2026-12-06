@@ -1,0 +1,26 @@
+# Convert nanochat mid-d20 into an FBT by K-pass SFT on Reasoning Gym chain_sum.
+seed: 0
+base_model: outputs/fbt_rl/hf/mid-d20
+output_dir: outputs/fbt_rl/nanochat/sft-k3
+name: sft-nanochat-k3
+terms: [2, 8]
+digits: [1, 4]
+train:
+  steps: 2000
+  batch: 32
+  passes: 3
+  micro_batch: 8
+  jitter: 0.02
+  lr: 0.00002
+  fusion_lr: 0.0003
+  warmup: 100
+  grad_clip: 1.0
+  log_every: 20
+eval:
+  every: 250
+  mismatch_count: 128
+  sets:
+    t4d2: {terms: [4, 4], digits: [2, 2], count: 256}
+    t6d3: {terms: [6, 6], digits: [3, 3], count: 256}
+    t8d4: {terms: [8, 8], digits: [4, 4], count: 256}
+wandb: {mode: disabled, project: drl703-fbt-rl, group: nanochat-sft}  # mode: online logs to W&B

@@ -1,0 +1,15 @@
+# Extend the K=3 SFT to 2-16 terms, so the length probe and RL can go past 8 terms without extrapolating.
+base: sft-nanochat.yaml
+seed: 2
+base_model: outputs/fbt_rl/nanochat/sft-k3-cont
+output_dir: outputs/fbt_rl/nanochat/sft-k3-long
+name: sft-nanochat-k3-long
+terms: [2, 16]
+digits: [1, 2]
+train: {steps: 8000, micro_batch: 4}
+eval:
+  every: 1000
+  sets:
+    t8d2: {terms: [8, 8], digits: [2, 2], count: 256}
+    t12d2: {terms: [12, 12], digits: [2, 2], count: 256}
+    t16d1: {terms: [16, 16], digits: [1, 1], count: 256}

@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Drift, Reweighting, or Score Error?</title>
+<meta name="description" content="We split the policy-gradient error of Feedback Transformer RL into drift, reweighting and score error, and show which correction removes each.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']],
+      macros: {
+        // Copy the paper's own macros from commands.tex that the page uses.
+        E: '\\mathbb{E}'
+      }
+    },
+    svg: { fontCache: 'global' }
+  };
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
+<style>
+  :root {
+    --bg: #fcfcfd;
+    --ink: #1f1f1f;
+    --muted: #5e5e5e;
+    --faint: #8a8a8a;
+    --line: #dddddd;
+    --link: #1a1a80;
+    --bank: #3a3a3a;
+    --bank-edge: #9a9a9a;
+    --bank-off: #d4d4d4;
+    --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' preserveAspectRatio='xMidYMid slice'%3E%3Cfilter id='b' x='-5%' y='-5%' width='110%' height='110%'%3E%3CfeGaussianBlur stdDeviation='2.2'/%3E%3C/filter%3E%3Cg fill='none' stroke='rgba(40,40,110,0.065)' stroke-width='1' filter='url(%23b)'%3E%3Cellipse cx='1210' cy='210' rx='10' ry='6' transform='rotate(-21 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='25' ry='14' transform='rotate(-19 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='43' ry='25' transform='rotate(-16 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='62' ry='36' transform='rotate(-14 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='84' ry='49' transform='rotate(-11 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='106' ry='62' transform='rotate(-8 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='130' ry='76' transform='rotate(-6 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='156' ry='90' transform='rotate(-3 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='182' ry='105' transform='rotate(-1 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='209' ry='121' transform='rotate(2 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='237' ry='137' transform='rotate(5 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='266' ry='154' transform='rotate(7 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='295' ry='171' transform='rotate(10 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='326' ry='189' transform='rotate(12 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='357' ry='207' transform='rotate(15 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='389' ry='225' transform='rotate(18 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='421' ry='244' transform='rotate(20 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='454' ry='263' transform='rotate(23 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='487' ry='283' transform='rotate(25 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='522' ry='303' transform='rotate(28 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='556' ry='323' transform='rotate(31 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='592' ry='343' transform='rotate(33 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='627' ry='364' transform='rotate(36 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='664' ry='385' transform='rotate(38 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='700' ry='406' transform='rotate(41 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='738' ry='428' transform='rotate(44 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='775' ry='450' transform='rotate(46 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='813' ry='472' transform='rotate(49 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='852' ry='494' transform='rotate(51 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='891' ry='517' transform='rotate(54 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='930' ry='540' transform='rotate(57 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='970' ry='563' transform='rotate(59 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1010' ry='586' transform='rotate(62 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1051' ry='610' transform='rotate(64 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1092' ry='633' transform='rotate(67 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1133' ry='657' transform='rotate(70 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1175' ry='681' transform='rotate(72 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1217' ry='706' transform='rotate(75 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1260' ry='731' transform='rotate(77 1210 210)'/%3E%3Cellipse cx='260' cy='900' rx='12' ry='7' transform='rotate(28 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='30' ry='18' transform='rotate(26 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='50' ry='31' transform='rotate(23 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='73' ry='45' transform='rotate(21 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='97' ry='60' transform='rotate(19 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='123' ry='76' transform='rotate(17 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='151' ry='93' transform='rotate(15 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='179' ry='111' transform='rotate(12 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='209' ry='129' transform='rotate(10 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='239' ry='148' transform='rotate(8 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='271' ry='168' transform='rotate(6 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='303' ry='188' transform='rotate(4 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='337' ry='209' transform='rotate(1 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='371' ry='230' transform='rotate(-1 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='406' ry='251' transform='rotate(-3 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='441' ry='273' transform='rotate(-5 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='477' ry='296' transform='rotate(-7 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='514' ry='319' transform='rotate(-10 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='552' ry='342' transform='rotate(-12 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='590' ry='366' transform='rotate(-14 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='628' ry='389' transform='rotate(-16 260 900)' opacity='0.7'/%3E%3C/g%3E%3C/svg%3E");
+    --glow-a: rgba(120, 110, 190, 0.10);
+    --glow-b: rgba(110, 140, 190, 0.08);
+    --glow-c: rgba(150, 130, 230, 0.16);
+    --glass: rgba(255, 255, 255, 0.46);
+    --glass-2: rgba(255, 255, 255, 0.16);
+    --glass-edge: rgba(30, 30, 80, 0.09);
+    --grain: 0.13;
+    --font: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+    --read: 680px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg: #151518;
+      --ink: #e6e6e6;
+      --muted: #a3a3a3;
+      --faint: #7c7c84;
+      --line: #35353a;
+      --link: #a9b1ff;
+      --bank: #d6d6d6;
+      --bank-edge: #7a7a7a;
+      --bank-off: #444444;
+      --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' preserveAspectRatio='xMidYMid slice'%3E%3Cfilter id='b' x='-5%' y='-5%' width='110%' height='110%'%3E%3CfeGaussianBlur stdDeviation='2.2'/%3E%3C/filter%3E%3Cg fill='none' stroke='rgba(190,190,255,0.045)' stroke-width='1' filter='url(%23b)'%3E%3Cellipse cx='1210' cy='210' rx='10' ry='6' transform='rotate(-21 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='25' ry='14' transform='rotate(-19 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='43' ry='25' transform='rotate(-16 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='62' ry='36' transform='rotate(-14 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='84' ry='49' transform='rotate(-11 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='106' ry='62' transform='rotate(-8 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='130' ry='76' transform='rotate(-6 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='156' ry='90' transform='rotate(-3 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='182' ry='105' transform='rotate(-1 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='209' ry='121' transform='rotate(2 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='237' ry='137' transform='rotate(5 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='266' ry='154' transform='rotate(7 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='295' ry='171' transform='rotate(10 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='326' ry='189' transform='rotate(12 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='357' ry='207' transform='rotate(15 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='389' ry='225' transform='rotate(18 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='421' ry='244' transform='rotate(20 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='454' ry='263' transform='rotate(23 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='487' ry='283' transform='rotate(25 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='522' ry='303' transform='rotate(28 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='556' ry='323' transform='rotate(31 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='592' ry='343' transform='rotate(33 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='627' ry='364' transform='rotate(36 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='664' ry='385' transform='rotate(38 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='700' ry='406' transform='rotate(41 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='738' ry='428' transform='rotate(44 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='775' ry='450' transform='rotate(46 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='813' ry='472' transform='rotate(49 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='852' ry='494' transform='rotate(51 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='891' ry='517' transform='rotate(54 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='930' ry='540' transform='rotate(57 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='970' ry='563' transform='rotate(59 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1010' ry='586' transform='rotate(62 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1051' ry='610' transform='rotate(64 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1092' ry='633' transform='rotate(67 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1133' ry='657' transform='rotate(70 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1175' ry='681' transform='rotate(72 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1217' ry='706' transform='rotate(75 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1260' ry='731' transform='rotate(77 1210 210)'/%3E%3Cellipse cx='260' cy='900' rx='12' ry='7' transform='rotate(28 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='30' ry='18' transform='rotate(26 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='50' ry='31' transform='rotate(23 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='73' ry='45' transform='rotate(21 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='97' ry='60' transform='rotate(19 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='123' ry='76' transform='rotate(17 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='151' ry='93' transform='rotate(15 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='179' ry='111' transform='rotate(12 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='209' ry='129' transform='rotate(10 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='239' ry='148' transform='rotate(8 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='271' ry='168' transform='rotate(6 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='303' ry='188' transform='rotate(4 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='337' ry='209' transform='rotate(1 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='371' ry='230' transform='rotate(-1 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='406' ry='251' transform='rotate(-3 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='441' ry='273' transform='rotate(-5 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='477' ry='296' transform='rotate(-7 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='514' ry='319' transform='rotate(-10 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='552' ry='342' transform='rotate(-12 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='590' ry='366' transform='rotate(-14 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='628' ry='389' transform='rotate(-16 260 900)' opacity='0.7'/%3E%3C/g%3E%3C/svg%3E");
+      --glow-a: rgba(120, 110, 200, 0.10);
+      --glow-b: rgba(90, 120, 190, 0.07);
+      --glow-c: rgba(120, 100, 220, 0.14);
+      --glass: rgba(48, 48, 62, 0.42);
+      --glass-2: rgba(48, 48, 62, 0.16);
+      --glass-edge: rgba(255, 255, 255, 0.08);
+      --grain: 0.09;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #151518;
+    --ink: #e6e6e6;
+    --muted: #a3a3a3;
+    --faint: #7c7c84;
+    --line: #35353a;
+    --link: #a9b1ff;
+    --bank: #d6d6d6;
+    --bank-edge: #7a7a7a;
+    --bank-off: #444444;
+    --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' preserveAspectRatio='xMidYMid slice'%3E%3Cfilter id='b' x='-5%' y='-5%' width='110%' height='110%'%3E%3CfeGaussianBlur stdDeviation='2.2'/%3E%3C/filter%3E%3Cg fill='none' stroke='rgba(190,190,255,0.045)' stroke-width='1' filter='url(%23b)'%3E%3Cellipse cx='1210' cy='210' rx='10' ry='6' transform='rotate(-21 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='25' ry='14' transform='rotate(-19 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='43' ry='25' transform='rotate(-16 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='62' ry='36' transform='rotate(-14 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='84' ry='49' transform='rotate(-11 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='106' ry='62' transform='rotate(-8 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='130' ry='76' transform='rotate(-6 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='156' ry='90' transform='rotate(-3 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='182' ry='105' transform='rotate(-1 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='209' ry='121' transform='rotate(2 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='237' ry='137' transform='rotate(5 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='266' ry='154' transform='rotate(7 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='295' ry='171' transform='rotate(10 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='326' ry='189' transform='rotate(12 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='357' ry='207' transform='rotate(15 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='389' ry='225' transform='rotate(18 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='421' ry='244' transform='rotate(20 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='454' ry='263' transform='rotate(23 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='487' ry='283' transform='rotate(25 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='522' ry='303' transform='rotate(28 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='556' ry='323' transform='rotate(31 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='592' ry='343' transform='rotate(33 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='627' ry='364' transform='rotate(36 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='664' ry='385' transform='rotate(38 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='700' ry='406' transform='rotate(41 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='738' ry='428' transform='rotate(44 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='775' ry='450' transform='rotate(46 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='813' ry='472' transform='rotate(49 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='852' ry='494' transform='rotate(51 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='891' ry='517' transform='rotate(54 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='930' ry='540' transform='rotate(57 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='970' ry='563' transform='rotate(59 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1010' ry='586' transform='rotate(62 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1051' ry='610' transform='rotate(64 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1092' ry='633' transform='rotate(67 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1133' ry='657' transform='rotate(70 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1175' ry='681' transform='rotate(72 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1217' ry='706' transform='rotate(75 1210 210)'/%3E%3Cellipse cx='1210' cy='210' rx='1260' ry='731' transform='rotate(77 1210 210)'/%3E%3Cellipse cx='260' cy='900' rx='12' ry='7' transform='rotate(28 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='30' ry='18' transform='rotate(26 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='50' ry='31' transform='rotate(23 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='73' ry='45' transform='rotate(21 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='97' ry='60' transform='rotate(19 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='123' ry='76' transform='rotate(17 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='151' ry='93' transform='rotate(15 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='179' ry='111' transform='rotate(12 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='209' ry='129' transform='rotate(10 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='239' ry='148' transform='rotate(8 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='271' ry='168' transform='rotate(6 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='303' ry='188' transform='rotate(4 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='337' ry='209' transform='rotate(1 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='371' ry='230' transform='rotate(-1 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='406' ry='251' transform='rotate(-3 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='441' ry='273' transform='rotate(-5 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='477' ry='296' transform='rotate(-7 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='514' ry='319' transform='rotate(-10 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='552' ry='342' transform='rotate(-12 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='590' ry='366' transform='rotate(-14 260 900)' opacity='0.7'/%3E%3Cellipse cx='260' cy='900' rx='628' ry='389' transform='rotate(-16 260 900)' opacity='0.7'/%3E%3C/g%3E%3C/svg%3E");
+    --glow-a: rgba(120, 110, 200, 0.10);
+    --glow-b: rgba(90, 120, 190, 0.07);
+    --glow-c: rgba(120, 100, 220, 0.14);
+    --glass: rgba(48, 48, 62, 0.42);
+    --glass-2: rgba(48, 48, 62, 0.16);
+    --glass-edge: rgba(255, 255, 255, 0.08);
+    --grain: 0.09;
+  }
+
+  * { box-sizing: border-box; }
+  html { scrollbar-gutter: stable both-edges; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background:
+      var(--texture) center / cover repeat fixed,
+      radial-gradient(40vw 32vw at 80% 14%, var(--glow-a), transparent 70%) fixed,
+      radial-gradient(36vw 30vw at 10% 88%, var(--glow-b), transparent 70%) fixed,
+      radial-gradient(18vw 24vw at 12% 30%, var(--glow-c), transparent 70%) fixed,
+      var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 18px;
+    line-height: 1.65;
+    padding-inline: 20px;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 2px; }
+  a:focus-visible, button:focus-visible, input:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 2px;
+  }
+
+
+  main, header, footer { position: relative; }
+  .read { max-width: var(--read); margin-inline: auto; }
+
+  header.head { max-width: 860px; }
+  header {
+    text-align: center;
+    padding-block: 72px 8px;
+  }
+  h1 {
+    font-weight: 600;
+    font-size: clamp(30px, 4.6vw, 42px);
+    line-height: 1.2;
+    margin: 0;
+    text-wrap: balance;
+  }
+  .series { color: var(--muted); font-style: italic; margin: 0 0 14px; font-size: 17px; }
+  .authors { margin: 24px 0 0; font-size: 18.5px; line-height: 1.7; text-wrap: balance; }
+  .authors span { white-space: nowrap; }
+  .authors a { color: inherit; }
+  .authors sup, .affils sup { font-size: 0.68em; margin-left: 1px; }
+  .affils { margin: 6px 0 0; font-size: 15px; color: var(--muted); }
+  .affils span { white-space: nowrap; margin-inline: 5px; }
+  .links { margin: 16px 0 0; font-size: 17px; color: var(--muted); }
+  .links a, .links span { margin-inline: 4px; white-space: nowrap; }
+
+  section { padding-block: 44px 0; }
+  h2 {
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 1.3;
+    margin: 0 0 16px;
+    text-wrap: balance;
+  }
+  h3 {
+    font-weight: 600;
+    font-size: 19px;
+    line-height: 1.4;
+    margin: 32px 0 8px;
+    text-wrap: balance;
+  }
+  [id] { scroll-margin-top: 24px; }
+  p { margin: 0 0 16px; }
+  main p, .table-cap, figcaption { text-align: justify; hyphens: auto; }
+  .run { font-weight: 600; }
+  .cite { color: var(--link); }
+
+  figure { margin: 28px auto 12px; max-width: var(--read); }
+  figure img { background: #ffffff; border-radius: 2px; }
+  figcaption {
+    font-size: 15.5px;
+    line-height: 1.55;
+    color: var(--muted);
+    margin-top: 12px;
+  }
+  figcaption b { color: var(--ink); font-weight: 600; }
+
+  .display-math { overflow-x: auto; overflow-y: hidden; margin: 16px 0 18px; font-size: 16.5px; }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin-top: 12px;
+    border-top: 1.5px solid var(--ink);
+    border-bottom: 1.5px solid var(--ink);
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 14.5px;
+    font-variant-numeric: tabular-nums lining-nums;
+    min-width: 560px;
+    line-height: 1.4;
+  }
+  th, td { padding: 4px 7px; text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; padding-left: 2px; }
+  thead th { font-weight: 400; border-bottom: 1px solid var(--ink); padding-block: 7px; white-space: normal; vertical-align: bottom; line-height: 1.3; }
+  tr.group td { font-style: italic; text-align: left; padding-top: 10px; color: var(--muted); }
+  td b { font-weight: 600; }
+  .table-cap { font-size: 15.5px; line-height: 1.55; color: var(--muted); margin-top: 10px; }
+  .table-cap b { color: var(--ink); font-weight: 600; }
+
+  /* References */
+  .refs { list-style: none; padding: 0; margin: 0; font-size: 15.5px; line-height: 1.5; }
+  .refs li { padding-left: 1.6em; text-indent: -1.6em; margin-bottom: 9px; }
+  .refs .t { color: var(--ink); }
+  .refs .v { color: var(--muted); font-style: italic; }
+  .refs li:target { background: var(--glow-a); }
+
+  .bib pre {
+    margin: 0;
+    padding: 16px 18px;
+    overflow-x: auto;
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.55;
+    border: 1px solid var(--line);
+    background: var(--bg);
+  }
+  .bib-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .bib button {
+    font-family: var(--font);
+    font-size: 15px;
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--link);
+    cursor: pointer;
+  }
+
+  footer { color: var(--muted); font-size: 15px; padding-block: 48px 48px; text-align: center; }
+
+  /* Floating contents */
+  .toc {
+    position: fixed;
+    top: calc(72px + env(safe-area-inset-top, 0px));
+    left: max(32px, calc(50% - 340px - 140px - 212px));
+    width: 212px;
+    padding: 16px 18px 14px;
+    background: linear-gradient(145deg, var(--glass), var(--glass-2));
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    backdrop-filter: blur(22px) saturate(180%);
+    border: 1px solid var(--glass-edge);
+    border-radius: 12px;
+    font-size: 14.5px;
+    line-height: 1.35;
+    display: none;
+    z-index: 2;
+  }
+  .toc::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: var(--grain);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.55 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .toc > * { position: relative; }
+  .toc-title { margin: 0 0 10px; color: var(--faint); font-size: 13px; font-style: italic; }
+  .toc ol { list-style: none; margin: 0; padding: 0; }
+  .toc ol ol { padding-left: 8px; margin-top: 2px; }
+  .toc li { margin: 0; }
+  .toc a {
+    display: block;
+    padding: 4px 0 4px 10px;
+    border-left: 1.5px solid transparent;
+    color: var(--faint);
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+  .toc ol ol a { font-size: 13.5px; padding-block: 3px; }
+  .toc a:hover { color: var(--ink); text-decoration: none; }
+  .toc a.active { color: var(--ink); border-left-color: var(--ink); }
+  .toc a.within { color: var(--ink); }
+  @media (min-width: 1320px) { .toc { display: block; } }
+  @media (prefers-reduced-motion: reduce) { .toc a { transition: none; } }
+
+  @media (max-width: 640px) {
+    body { font-size: 17px; }
+    header { padding-block: 44px 0; }
+    main p, .table-cap, figcaption { text-align: left; }
+    .kv-row { grid-template-columns: 1fr 36px; }
+    .kv-row .banks { grid-column: 1 / -1; grid-row: 2; }
+  }
+
+  .video-slot { position: relative; aspect-ratio: 16 / 9; background: #f0f0f2; border: 1px solid var(--line); border-radius: 2px; }
+  .video-slot video { position: absolute; inset: 0; width: 100%; height: 100%; display: none; background: #000; }
+  .video-slot.ready video { display: block; }
+  .video-slot .soon { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--muted); font-style: italic; margin: 0; }
+  .video-slot.ready .soon { display: none; }
+  figure.narrow { max-width: 420px; }
+  @media (prefers-color-scheme: dark) { .video-slot { background: #1d1d22; } }
+
+</style>
+</head>
+<body>
+
+<nav class="toc" aria-label="Contents">
+  <p class="toc-title">Contents</p>
+  <ol>
+    <li><a href="#abstract">Abstract</a></li>
+    <li><a href="#video">Video</a></li>
+    <li><a href="#problem">Problem</a></li>
+    <li><a href="#split">Three errors</a></li>
+    <li><a href="#results">Results</a>
+      <ol>
+        <li><a href="#res-ft">Drift or score error?</a></li>
+        <li><a href="#res-lag">Lag and noise</a></li>
+        <li><a href="#res-control">Control</a></li>
+        <li><a href="#res-compute">Reward per compute</a></li>
+      </ol>
+    </li>
+    <li><a href="#references">References</a></li>
+    <li><a href="#bibtex">BibTeX</a></li>
+  </ol>
+</nav>
+
+<header class="read head">
+  <p class="series">CMU 10-703 Deep Reinforcement Learning, Fall 2026</p>
+  <h1>Drift, Reweighting, or Score Error?<br>Diagnosing Policy-Gradient Corrections for Feedback Transformers</h1>
+  <p class="authors">
+    <span><a href="https://huskydoge.github.io/">Benhao Huang</a>*,</span>
+    <span>Tianjie Zhang*,</span>
+    <span>Zhiyun Zhang*</span>
+  </p>
+  <p class="affils">
+    <span>Carnegie Mellon University</span>
+    <span>*Equal contribution</span>
+  </p>
+  <p class="links">
+    <span>Paper (soon)</span> ·
+    <a href="https://github.com/huskydoge/ft-score-centering">Code</a> ·
+    <a href="https://huggingface.co/huskydoge/fbt-sft-ckpts">Models</a> ·
+    <a href="#video">Video</a> ·
+    <a href="#bibtex">BibTeX</a>
+  </p>
+</header>
+
+<main>
+<section class="read" id="abstract">
+  <h2>Abstract</h2>
+  <p>A Feedback Transformer samples one position at a time but trains with \(K\) parallel passes. In reinforcement learning, its gradient therefore uses a policy that differs from the sampling policy. We split the resulting gradient error into three parts and measure each against the exact gradient. Drift pulls the trainer toward the sampler, and score centering removes it. Reweighting error comes from data that another policy drew, and truncated importance sampling corrects it. Score error comes from the inexact \(K\)-pass score, and only a larger \(K\) or replayed sampler states remove it.</p>
+  <p>With one pass, drift is a quarter to over half of the error. Score centering thus prevents collapse but leaves the rest. With a synchronous sampler, replay with one pass matches exact training at a tenth of its cost per step. A stale or noisy sampler mostly adds reweighting error. Score centering therefore helps most under a weak baseline, where drift is largest.</p>
+</section>
+
+<section class="read" id="video">
+  <h2>Video</h2>
+  <div class="video-slot" id="video-slot">
+    <video id="talk" controls preload="metadata" playsinline poster="static/video_poster.jpg">
+      <source src="static/video.mp4" type="video/mp4">
+    </video>
+    <p class="soon">The three-minute video will appear here.</p>
+  </div>
+</section>
+
+<section id="problem">
+  <div class="read">
+    <h2>Problem</h2>
+    <p>A Feedback Transformer (FT) (<a class="cite" href="#ref-wang2026">Wang et al., 2026</a>) feeds its top-layer state back into the next position. Its exact policy \(\pi_\theta\) is therefore a recursion over positions, which cannot run in parallel. Training approximates it with \(K\) parallel passes, giving a policy \(\pi_\theta^{(K)}\) that approaches \(\pi_\theta\) as \(K\) grows. In RL the sampler runs the exact recursion, while the gradient goes through \(\pi_\theta^{(K)}\).</p>
+    <p>Two corrections target such a mismatch. Truncated importance sampling (TIS) (<a class="cite" href="#ref-yao2025">Yao et al., 2025</a>) reweights each token by a clipped likelihood ratio. Score centering (SC) (<a class="cite" href="#ref-marek2026">Marek &amp; Ryabinin, 2026</a>) subtracts the mean score under the sampler. Both assume that the trainer computes the exact score of its own policy, which an FT trainer does not.</p>
+  </div>
+  <figure>
+    <img src="static/method.png" alt="Three ways to score a sampled response: the exact recursion with T sequential steps, K parallel passes, and replay of the sampler's stored states." width="2187" height="385" loading="lazy">
+    <figcaption><b>A \(K\)-pass trainer scores a response under \(\pi^{(K)}_\theta\), while the sampler used the exact \(\pi_\theta\).</b> Replay removes the difference. Dark states are exact, and white ones come from a parallel pass.</figcaption>
+  </figure>
+</section>
+
+<section id="split">
+  <div class="read">
+    <h2>Three errors, three corrections</h2>
+    <p>We measure every gradient against the exact gradient \(g^\star\), which an exact sampler makes available by storing its states. The error of the uncorrected gradient splits into three terms:</p>
+    <div class="display-math">\[ g^{\mathrm{none}}-g^\star=\underbrace{\big(g^{\mathrm{none}}-g^{\mathrm{SC}}\big)}_{\text{drift}}+\underbrace{\big(g^{\mathrm{SC}}-g^{\mathrm{IS}}\big)}_{\text{reweighting}}+\underbrace{\big(g^{\mathrm{IS}}-g^\star\big)}_{\text{score}}. \]</div>
+    <p><span class="run">Drift</span> pulls the trainer toward the sampler, and SC removes it. <span class="run">Reweighting error</span> comes from data that another policy drew, and TIS corrects it. <span class="run">Score error</span> comes from the inexact \(K\)-pass score; only a larger \(K\) or replay, which runs the trainer on the sampler's stored states, removes it.</p>
+  </div>
+  <figure class="narrow">
+    <img src="static/triangle.png" alt="Triangle of three policies: the sampler, the K-pass trainer and the exact policy; each edge is one error term with its own correction." width="1166" height="620" loading="lazy">
+    <figcaption><b>Each error term is an edge between two policies, and each edge has its own correction.</b></figcaption>
+  </figure>
+</section>
+
+<section id="results">
+  <div class="read">
+    <h2>Results</h2>
+    <p>We convert the 0.5B-parameter nanochat mid-d20 model (<a class="cite" href="#ref-karpathy2025">Karpathy, 2025</a>) into an FT and train it with GRPO on the Reasoning Gym <i>chain_sum</i> task (<a class="cite" href="#ref-stojanovski2025">Stojanovski et al., 2025</a>). Cosine compares a gradient with \(g^\star\); the paper gives every setting, seed count and appendix study.</p>
+    <h3 id="res-ft">Drift or score error?</h3>
+    <p>With the sampler on the trainer's current weights, the \(K\)-pass error is the only mismatch. Uncorrected \(K{=}1\) training collapses under the batch baseline; SC and TIS both restore the reward, and SC reaches the higher cosine. Replay with \(K{=}1\) matches exact RL at a tenth of its time per step. Without stored states, SC is the best cheap fix.</p>
+  </div>
+  <figure>
+    <img src="static/ksweep.png" alt="Gradient cosine and final reward against K for uncorrected, SC, TIS, replay and exact training, under group and batch baselines." width="2200" height="980" loading="lazy">
+    <figcaption><b>Uncorrected \(K{=}1\) fails, SC repairs most of the gradient, and replay matches exact RL at a tenth of its cost.</b> Each point averages 5 seeds; cost is the median step time relative to SC at \(K{=}1\).</figcaption>
+  </figure>
+  <figure>
+    <img src="static/error.png" alt="Stacked bars of drift, reweighting and score shares of the gradient error across K, sampler lag and sampler noise." width="2200" height="848" loading="lazy">
+    <figcaption><b>SC removes only the drift share of the gradient error, and under sampler lag or noise, reweighting dominates.</b> Each bar splits the squared error of the uncorrected gradient; lag counts the updates by which the sampler trails the trainer.</figcaption>
+  </figure>
+
+  <div class="read">
+    <h3 id="res-lag">Lag and noise</h3>
+    <p>With replay the score is exact, so SC can only help where the importance weight is not the exact ratio, that is, under clipping. In final reward, TIS+SC exceeds TIS by more than two paired standard errors wherever the clip \(c\le 2\), and the gap closes at \(c{=}5\).</p>
+  </div>
+  <figure>
+    <img src="static/clip.png" alt="Final reward against the TIS clip c for TIS and TIS+SC at sampler lag 8 and 32, under group and batch baselines, plus the drift share along each TIS run." width="2200" height="780" loading="lazy">
+    <figcaption><b>With replay, SC adds to TIS only under the batch baseline, where drift is large, and most for small \(c\).</b> Solid lines are lag 8 and dashed lines lag 32; mean over 3 seeds, \(\pm2\) SE.</figcaption>
+  </figure>
+
+  <div class="read">
+    <h3 id="res-control">Score centering in control</h3>
+    <p>Control has an exact score, so only drift and reweighting remain. A delayed actor collects the data, and paired runs compare the area under the learning curve (AUC) with and without SC. SC helps with a weak critic and under V-trace (<a class="cite" href="#ref-espeholt2018">Espeholt et al., 2018</a>), where clipping leaves drift.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Setting</th><th>Pairs</th><th>\(\Delta\)AUC &uarr;</th><th>95% CI</th></tr>
+        </thead>
+        <tbody>
+          <tr class="group"><td colspan="4">LunarLander</td></tr>
+          <tr><td>TIS+GAE</td><td>80</td><td>&minus;2.5</td><td>[&minus;6.0, 1.0]</td></tr>
+          <tr><td>weak critic</td><td>80</td><td><b>+20.0</b></td><td>[14.6, 25.4]</td></tr>
+          <tr class="group"><td colspan="4">Hopper</td></tr>
+          <tr><td>TIS+GAE</td><td>200</td><td><b>+96.0</b></td><td>[66.1, 125.8]</td></tr>
+          <tr><td>V-trace</td><td>40</td><td><b>+163.4</b></td><td>[107.6, 219.2]</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-cap"><b>\(\Delta\)AUC from SC, with paired-\(t\) 95% confidence intervals.</b> Fitted critic and clip \(c{=}1\) unless marked weak; the paper adds a learning-rate study.</p>
+
+    <h3 id="res-compute">Reward per compute</h3>
+    <p>Exact RL needs about the FLOPs of \(K{=}1\), yet runs one forward pass per response token in sequence, so an exact step takes about 14 steps of \(K{=}1\) trainer time. Given the trainer time of one \(K{=}1\) run, exact RL completes 41 steps and trails the corrected runs.</p>
+  </div>
+  <figure class="narrow">
+    <img src="static/compute.png" alt="Reward against trainer time for corrected K-pass, replay and exact runs." width="1100" height="940" loading="lazy">
+    <figcaption><b>Given the trainer time of one \(K{=}1\) run, exact RL trails the corrected runs in reward.</b> Mean of 5 seeds, \(\pm2\) SE.</figcaption>
+  </figure>
+</section>
+
+<section class="read" id="references">
+  <h2>References</h2>
+  <ol class="refs">
+    <li id="ref-espeholt2018">Lasse Espeholt, Hubert Soyer, Remi Munos, et al. 2018. <a class="t" href="https://arxiv.org/abs/1802.01561">IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Learner Architectures</a>. <span class="v">ICML</span>.</li>
+    <li id="ref-karpathy2025">Andrej Karpathy. 2025. <a class="t" href="https://github.com/karpathy/nanochat">nanochat</a>. <span class="v">GitHub</span>.</li>
+    <li id="ref-marek2026">Martin Marek, Max Ryabinin. 2026. <a class="t" href="https://arxiv.org/abs/2609.20807">Score Centering Stabilizes Off-policy Reinforcement Learning</a>. <span class="v">arXiv:2609.20807</span>.</li>
+    <li id="ref-stojanovski2025">Zafir Stojanovski, et al. 2025. <a class="t" href="https://arxiv.org/abs/2505.24760">Reasoning Gym: Reasoning Environments for Reinforcement Learning with Verifiable Rewards</a>. <span class="v">arXiv:2505.24760</span>.</li>
+    <li id="ref-wang2026">Xi Wang, Ziyang Cai, Zheng Zhan, et al. 2026. <a class="t" href="https://arxiv.org/abs/2608.08888">Full-bandwidth Transformer</a>. <span class="v">arXiv:2608.08888</span>.</li>
+    <li id="ref-yao2025">Feng Yao, Liyuan Liu, Dinghuai Zhang, et al. 2025. Your Efficient RL Framework Secretly Brings You Off-Policy RL Training. <span class="v">Blog post</span>.</li>
+  </ol>
+</section>
+
+<section class="read bib" id="bibtex">
+  <div class="bib-head">
+    <h2>BibTeX</h2>
+    <button type="button" id="copy-bib">Copy</button>
+  </div>
+  <pre id="bib-text">@misc{huang2026drift,
+  title  = {Drift, Reweighting, or Score Error? Diagnosing Policy-Gradient Corrections for Feedback Transformers},
+  author = {Huang, Benhao and Zhang, Tianjie and Zhang, Zhiyun},
+  year   = {2026},
+  note   = {CMU 10-703 course project}
+}</pre>
+</section>
+</main>
+
+<footer class="read">
+  CMU 10-703 Deep Reinforcement Learning, Fall 2026 · <a href="https://github.com/huskydoge/ft-score-centering">Code on GitHub</a>
+</footer>
+
+<script>
+  (function () {
+    var slot = document.getElementById('video-slot');
+    var v = document.getElementById('talk');
+    v.addEventListener('loadedmetadata', function () { slot.classList.add('ready'); });
+    if (v.readyState >= 1) slot.classList.add('ready');
+  })();
+</script>
+<script>
+  (function () {
+    // Contents: highlight the section currently in view
+    var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+    var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+    var ticking = false;
+
+    function updateToc() {
+      ticking = false;
+      var line = window.innerHeight * 0.35;
+      var current = 0;
+      for (var i = 0; i < targets.length; i++) {
+        if (targets[i] && targets[i].getBoundingClientRect().top <= line) current = i;
+      }
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        current = targets.length - 1;
+      }
+      links.forEach(function (a, i) {
+        a.classList.toggle('active', i === current);
+        a.classList.remove('within');
+      });
+      var parentList = links[current].closest('ol ol');
+      if (parentList) {
+        parentList.parentElement.querySelector(':scope > a').classList.add('within');
+      }
+    }
+
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(updateToc); }
+    }, { passive: true });
+    window.addEventListener('resize', updateToc);
+    updateToc();
+
+    // BibTeX copy
+    var copyBtn = document.getElementById('copy-bib');
+    var bibText = document.getElementById('bib-text');
+    copyBtn.addEventListener('click', function () {
+      function selectFallback() {
+        var range = document.createRange();
+        range.selectNodeContents(bibText);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        copyBtn.textContent = 'Selected';
+      }
+      try {
+        navigator.clipboard.writeText(bibText.textContent).then(function () {
+          copyBtn.textContent = 'Copied';
+          setTimeout(function () { copyBtn.textContent = 'Copy'; }, 1600);
+        }, selectFallback);
+      } catch (e) {
+        selectFallback();
+      }
+    });
+  })();
+</script>
+</body>
+</html>

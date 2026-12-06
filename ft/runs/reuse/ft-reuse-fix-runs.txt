@@ -1,0 +1,22 @@
+# Zhiyun's reuse runs (rl.epochs=4, PPO clip path) rerun on M2 after the PPO + SC fix, with on-policy and
+# none/TIS references on the same hardware: name overrides..., for ft/slurm/sampler-mismatch-ft.sbatch.
+reuse4-none-s0 seed=0 rl.epochs=4
+reuse4-tis-s0 seed=0 rl.epochs=4 method.tis=2.0
+reuse4-sc-s0 seed=0 rl.epochs=4 method.center=true
+reuse4-sctis-s0 seed=0 rl.epochs=4 method.center=true method.tis=2.0
+reuse4-none-s1 seed=1 rl.epochs=4
+reuse4-tis-s1 seed=1 rl.epochs=4 method.tis=2.0
+reuse4-sc-s1 seed=1 rl.epochs=4 method.center=true
+reuse4-sctis-s1 seed=1 rl.epochs=4 method.center=true method.tis=2.0
+reuse4-lr5e-6-none-s0 seed=0 rl.epochs=4 rl.lr=5.0e-6
+reuse4-lr5e-6-tis-s0 seed=0 rl.epochs=4 rl.lr=5.0e-6 method.tis=2.0
+reuse4-lr5e-6-sc-s0 seed=0 rl.epochs=4 rl.lr=5.0e-6 method.center=true
+reuse4-lr5e-6-sctis-s0 seed=0 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.tis=2.0
+reuse4-lr5e-6-none-s1 seed=1 rl.epochs=4 rl.lr=5.0e-6
+reuse4-lr5e-6-tis-s1 seed=1 rl.epochs=4 rl.lr=5.0e-6 method.tis=2.0
+reuse4-lr5e-6-sc-s1 seed=1 rl.epochs=4 rl.lr=5.0e-6 method.center=true
+reuse4-lr5e-6-sctis-s1 seed=1 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.tis=2.0
+onpolicy-none-s0 seed=0 
+onpolicy-none-s1 seed=1 
+onpolicy-lr5e-6-none-s0 seed=0 rl.lr=5.0e-6
+onpolicy-lr5e-6-none-s1 seed=1 rl.lr=5.0e-6

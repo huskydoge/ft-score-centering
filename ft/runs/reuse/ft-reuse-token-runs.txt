@@ -1,0 +1,9 @@
+# Reuse4 SC and SC+TIS with token-gated PPO centering (method.center_gate=token), lr 2e-6 and 5e-6; compare with entry gating in ft/runs/reuse/ft-reuse-fix-runs.txt.
+reuse4-sc-token-s0 seed=0 rl.epochs=4 method.center=true method.center_gate=token
+reuse4-sctis-token-s0 seed=0 rl.epochs=4 method.center=true method.center_gate=token method.tis=2.0
+reuse4-lr5e-6-sc-token-s0 seed=0 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token
+reuse4-lr5e-6-sctis-token-s0 seed=0 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token method.tis=2.0
+reuse4-sc-token-s1 seed=1 rl.epochs=4 method.center=true method.center_gate=token
+reuse4-sctis-token-s1 seed=1 rl.epochs=4 method.center=true method.center_gate=token method.tis=2.0
+reuse4-lr5e-6-sc-token-s1 seed=1 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token
+reuse4-lr5e-6-sctis-token-s1 seed=1 rl.epochs=4 rl.lr=5.0e-6 method.center=true method.center_gate=token method.tis=2.0

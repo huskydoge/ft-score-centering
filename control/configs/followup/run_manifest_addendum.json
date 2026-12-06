@@ -1,0 +1,2428 @@
+{
+  "max_overshoot_total": 707800,
+  "n_runs": 100,
+  "nominal_total": 66000000,
+  "runs": [
+    {
+      "budget_block": "main",
+      "config_hash": "7f9bbc5d55f6fa33b51b894c0634b2a32ea8a8a211f6be2ea1cbd6d13f5b376f",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae.L4.s200",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae.L4.s200",
+        "seed": 200,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "1e50892f19cf7936c95d615087d3960d248835679ba7a5e53bb390ed3e76ffb8",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae_sc.L4.s200",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae_sc.L4.s200",
+        "seed": 200,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "00bf349c7673fe5316a6d94b8ddf2629c7718397f6cbdb5f093fe6e0a5920aab",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae.L16.s200",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae.L16.s200",
+        "seed": 200,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "3321ee19751b53ddd32e0adbf6243abb557a98934b8152c5c10ec2fb57de1d5a",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae_sc.L16.s200",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae_sc.L16.s200",
+        "seed": 200,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "b4ecc93119c00eabcab8af4b4efba99bfd8bb7f210be2e279c3d4d8db6ef8c07",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae.L4.s201",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae.L4.s201",
+        "seed": 201,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "9658b223c80c0b0dad5ecd98c5b184225b07df49d09d3746a45769a78d213d27",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae_sc.L4.s201",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae_sc.L4.s201",
+        "seed": 201,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "4876f148d0200d29e658dc705700bda8a1159073190b6ac2ac573dbdf77a7bb4",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae.L16.s201",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae.L16.s201",
+        "seed": 201,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "ede1a2e1731da52defee468f791a6f6462131d2803af8c28daf2deadfbc36549",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae_sc.L16.s201",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae_sc.L16.s201",
+        "seed": 201,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "085b4ed1cedd50108bd7d06ee9954f2045850e0746c12de9b980fd273a123970",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae.L4.s202",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae.L4.s202",
+        "seed": 202,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "ef00088c8f7d9595cbfeea2fbafccf6d00339e73fc06f71bac4706658f761eda",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae_sc.L4.s202",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae_sc.L4.s202",
+        "seed": 202,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "9c580e15852bf09ea1ea7f77016c42e19b5c67f0524d28b9881eefc19eeb5173",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae.L16.s202",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae.L16.s202",
+        "seed": 202,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "1a6fca073680d498dd6b7eaee5497f0d41a03c0621159ff484b435b9d96b7bdc",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae_sc.L16.s202",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae_sc.L16.s202",
+        "seed": 202,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "61c3d37103d885111493483c1d8b3e6f8df293e41ef7f55208a8533ddf0e03a5",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae.L4.s203",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae.L4.s203",
+        "seed": 203,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "d1d4797f7ffd0bdaa5ede0717b5a4b44c01bb9e2feb511bbc5e307733ed0082a",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae_sc.L4.s203",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae_sc.L4.s203",
+        "seed": 203,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "07dc07e5211414ea0226c9bf9e731873b900c159c0e5e28fe11227ee9f4decac",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae.L16.s203",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae.L16.s203",
+        "seed": 203,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "49d924b19044ca6f133b24d9bdccdc5c133744f5d2ca89f7e30eb1e5ffc5eec9",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae_sc.L16.s203",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae_sc.L16.s203",
+        "seed": 203,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "cc1f25dbc3f2dcff97ba9863c7b8905c1e334c0defa7de2b4ad737b8264e073a",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae.L4.s204",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae.L4.s204",
+        "seed": 204,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "c35d388e036b022c10a4b0a1d14b2d6508a313280f5c20ca757a56f4386ac6fa",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae_sc.L4.s204",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae_sc.L4.s204",
+        "seed": 204,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "d8fa5a41e448e00b10dec5b09e33c02dab626a4efa4ab7bfc54efd0c713fd738",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae.L16.s204",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae.L16.s204",
+        "seed": 204,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "294ca5a9e4161a143b87a6b2c82cbcf5a95b46b75dce99c6fd9a27c1fe7cb8e9",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae_sc.L16.s204",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae_sc.L16.s204",
+        "seed": 204,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "4979089b3eea04ace6ff8242fbc9c38d05de317c78dd92a5ea02c5c801359f27",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae.L4.s205",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae.L4.s205",
+        "seed": 205,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "39a534ae542698cbf7c5a346979b75f6afc37637988a9d8b940f90d614750755",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae_sc.L4.s205",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae_sc.L4.s205",
+        "seed": 205,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "fe335a50fa311a4c0218b5f5c5a06db4cb244065eca521d5622e148a7f0c13d8",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae.L16.s205",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae.L16.s205",
+        "seed": 205,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "61f1432ba5fa59398b8f4607d57d6e229e3bda9877d78cc13b7136cbadeb165f",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae_sc.L16.s205",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae_sc.L16.s205",
+        "seed": 205,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "94bb528c4f06fc6013833440202ffab25839e43c5235cab6068548c4a113d8d9",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae.L4.s206",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae.L4.s206",
+        "seed": 206,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "96fde8e541d956dec8cd36de04e795ca639978c438c582fcc267333f79a5cf31",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae_sc.L4.s206",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae_sc.L4.s206",
+        "seed": 206,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "8e7146fa3c30cd1944ae53b3ad467a727803437208b50d18e94c2637bd73db8c",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae.L16.s206",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae.L16.s206",
+        "seed": 206,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "1e0ba888344384ce2aee2e500c062cab25a3dc397a55c888171ac3ac5442da53",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae_sc.L16.s206",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae_sc.L16.s206",
+        "seed": 206,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "54068504d789679ea297abbd06b97908aba2d775630056d66b33ee20d86042e0",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae.L4.s207",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae.L4.s207",
+        "seed": 207,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "742b21ad0f9c7191ab8b1ce3b2cf7da080a471c6185b6e8bb7879c01df8e8fe7",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae_sc.L4.s207",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae_sc.L4.s207",
+        "seed": 207,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "260858ad376253d87510862af6b9b96758d57dc77b616476732bb18ae6ec49ca",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae.L16.s207",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae.L16.s207",
+        "seed": 207,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "49cbd8385e179ad82a947e9b8f3313e6fdaf9a65605dd1ce18eb5e1dbd8de4ee",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae_sc.L16.s207",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae_sc.L16.s207",
+        "seed": 207,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "f1bb6ceeaec94b69a27939ae65c24b934cd0d712d8d98f90228056fbb6d0f7c0",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae.L4.s208",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae.L4.s208",
+        "seed": 208,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "61118be63004ccb2264e46eb639befdc8bab136a2f070b6b825df18513674c6c",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae_sc.L4.s208",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae_sc.L4.s208",
+        "seed": 208,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "96edd53eaa5c31fdac8260be99586770192b6daa2ca1dd422d8fbe20d030018f",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae.L16.s208",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae.L16.s208",
+        "seed": 208,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "a982ebc41c5606d478e094d4e2aa533c5af6f7e493ac871e6ef165b8c62a6306",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae_sc.L16.s208",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae_sc.L16.s208",
+        "seed": 208,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "d3246847cddeadae79e8e50a746cc4032640f209e2fe45e1d5ba43cf385e9a9f",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae.L4.s209",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae.L4.s209",
+        "seed": 209,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "20dd49931298d2e284a0746a5437d2fb4cc8b870777e11b0e19e1efc438266f0",
+      "expected_eval_transitions": 47896,
+      "max_batch": 8095,
+      "nominal_steps": 2000000,
+      "priority": 0,
+      "run_id": "fu.main.hopper.tis_gae_sc.L4.s209",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 4,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.hopper.tis_gae_sc.L4.s209",
+        "seed": 209,
+        "task": "hopper"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "4981f2f267316b7178bc0577e331e7c81299cb04de9b0a152910b041ea1edda3",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae.L16.s209",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae.L16.s209",
+        "seed": 209,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "main",
+      "config_hash": "a2b9a7244d4460cc9f04c4fe2114e4c917e96667a7d406eb031322d8c22593a8",
+      "expected_eval_transitions": 74789,
+      "max_batch": 8095,
+      "nominal_steps": 1000000,
+      "priority": 0,
+      "run_id": "fu.main.lunar.tis_gae_sc.L16.s209",
+      "skip_reason": null,
+      "spec": {
+        "block": "main",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_gae_sc",
+        "nominal_steps": null,
+        "overrides": {},
+        "phase": "main",
+        "run_id": "fu.main.lunar.tis_gae_sc.L16.s209",
+        "seed": 209,
+        "task": "lunar"
+      },
+      "worst_eval_transitions": 340000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "1ea17dbe872ac685bb532ca22478d52459980bc02d28271950177c059691a6ea",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s200",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s200",
+        "seed": 200,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "09db8122e19fa4987a5f62b3d2e37cdfd2c07837e6e09f335a74ff10a8de8d32",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s200",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s200",
+        "seed": 200,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "59a6bd9c198d61d2da4658b49080e0e4b1a5ae7534f2eb7ab6d763dc632228d9",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s200",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s200",
+        "seed": 200,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "e2f59878a1f1360952e58eccd1fb72a0c3aa91e0f9cf04caa3b5de49379335a2",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s200",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s200",
+        "seed": 200,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "9736abc8a73065fa0654a82117fc4a2271fd0bfa6ae9d89d0b73bc2b50cb1d42",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s201",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s201",
+        "seed": 201,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "8d69b42a2476a964411dae28f5ee513f564bb65f094ec11f2f812acb8e541458",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s201",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s201",
+        "seed": 201,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "efb1f56d1f66bdb84f562af98e5fe1f754ad4efabeeb81ce56f18f006ebdcafd",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s201",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s201",
+        "seed": 201,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "7ae5b189bcf71b48a9bb9fc41afeecd0f211a19f9ac2efda956742e4ffc037a6",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s201",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s201",
+        "seed": 201,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "15d406967326bde6d59160aab0d5537b37b33cbbf951c44b61002dbdcdbc5fa0",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s202",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s202",
+        "seed": 202,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "294716cdb823c745cf31e061df63262f05630c1170c44d0e27553911f6a8e08f",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s202",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s202",
+        "seed": 202,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "4718ac3e5da3a60c052d1465af49f639d7e6be660dca9f4d4fd1cc616158bc07",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s202",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s202",
+        "seed": 202,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "c3147002bce061b7fa546439b0fbe9d8c7b025f352267da52d6410f4a9db3efa",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s202",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s202",
+        "seed": 202,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "fa4a0d6d27d060c0d3b58013ba378fc6b5ac160f870b5d366481af8618b1c548",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s203",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s203",
+        "seed": 203,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "dd57a3be20408ca7118c75d303da5d6371cb30768678cd28aaf3dac93b0c3d77",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s203",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s203",
+        "seed": 203,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "37106ece29a7bee754eba910350467a5b3ae849c5e117011e63b74236430c312",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s203",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s203",
+        "seed": 203,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "596c41da0ebd8013446e703f72e448daeaa03ba971547c8496ef37018c34cd32",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s203",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s203",
+        "seed": 203,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "ba877855c236c8b6126400d3a20565480cf0c787e0ee1783f08553879916d206",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s204",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s204",
+        "seed": 204,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "ef680aedac65135068613065dd1777592c70ab025bdaaa0cb27d53fd9710e7b6",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s204",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s204",
+        "seed": 204,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "49afb02072ab29c6e4d1821fab1c0266f45820232d25444b00e342f614fc429a",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s204",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s204",
+        "seed": 204,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "a0b7411a369d8521bef8ccb4e6c0ae6b982ddc6b23c5ada4230bb6c273526e28",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s204",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s204",
+        "seed": 204,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "04e72a912239ab7b7f0e74e97ad7b4465370f77e94fe49875bead0ce59823aa5",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s205",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s205",
+        "seed": 205,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "740228220d8e85dbc390ef9011e8a02eb3c34ed882f79fd484d2f17114056883",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s205",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s205",
+        "seed": 205,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "c6bd8188f47ce29ceacd8deb09596cc16dbd847c29b9b4b0eb198739387b78e8",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s205",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s205",
+        "seed": 205,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "044e71585e265b6fea1803fd1f6aeffc1d73457e1bf74bd4b025ff1ceaf9bd81",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s205",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s205",
+        "seed": 205,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "9b5a8d7046e8c1ffe2f79948a65f2cc42f32f4dcd1510bb3f920d43683820b04",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s206",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s206",
+        "seed": 206,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "4d494cc8f699d597441daeb646c8f6f91f9c53c62af279c13ca85d00da5e0457",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s206",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s206",
+        "seed": 206,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "ecfa2e8c2624527c770b9424b94c2e1db24f4f5f0578437486c1bd5b983fca12",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s206",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s206",
+        "seed": 206,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "78b16ad70d3107d65df3c7388eef6f807b8f66a1ca2b48528d6fd0e740e9cbdd",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s206",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s206",
+        "seed": 206,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "6a38fd06b913f995972914ec424fbc78cd25e058ce7a03c73612e5f9f2dd99f8",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s207",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s207",
+        "seed": 207,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "98708354ddacb3426594711d5e2e2782d85e85c7775a61ed44ef6c55039f7a2e",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s207",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s207",
+        "seed": 207,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "bbbdb7801b9bc01e6642e12e1e6de75e8843abc6b20765ffd44034d189ffc85c",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s207",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s207",
+        "seed": 207,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "93203a3275555d7cc4a90429da35bcfd8dd876a01e85d1b61582620691d72838",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s207",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s207",
+        "seed": 207,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "7890a65f20aff8a8186cdfd6f930ae2db2ec52cd115fe9c8b746b7bf16f8a50b",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s208",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s208",
+        "seed": 208,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "3a5421d24d91804e24a5a51ed4323585d7c2bd487abe2ac32adc8adeba1dc897",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s208",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s208",
+        "seed": 208,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "1be7658ce4e41f8f13e8be7e1e704c1aab35ad9886075b81daf3c53542e7320a",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s208",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s208",
+        "seed": 208,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "69cefdf20acb13fbc88049e6c7af8852cd03325107a0bdf7cc9941983daf62f1",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s208",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s208",
+        "seed": 208,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "edd84e084b9e2e9026350461efa361a03bd1985379e93a387ffadf7297c250ec",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s209",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.group_loo.s209",
+        "seed": 209,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "28d2f177614fe1b98ab3caaa3f56a2c4bb957794eaa464c0b1a8f7a74914d698",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s209",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.group_loo.s209",
+        "seed": 209,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "f652957da1f7ed174c8632ab04e915289d5e27273fbccb5ab0509960c1665efc",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s209",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis.L16.oracle_state.s209",
+        "seed": 209,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "86dde03701ef20af51c23362c2fea6e5943a6f8a7d2795766846b21f52e13f99",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 0,
+      "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s209",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_stale",
+        "device": "cpu",
+        "lag": 16,
+        "method": "tis_sc",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_stale.frozenlake.tis_sc.L16.oracle_state.s209",
+        "seed": 209,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "321723e241a8c14771274f502bbbab8a01892348ce42b4b2cb0ae248003ca04d",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s200",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s200",
+        "seed": 200,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "55c888b4f5784ce16b555283f1ee86bc9798681034dbf53d30dafdc71fa7c147",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s200",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s200",
+        "seed": 200,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "33a514c6b9db99cc6806373c239b70a9fccdd701d96823899293600cd420ad5b",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s201",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s201",
+        "seed": 201,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "e641111c4f173081f1f5e294748aa45c66c1e562d6f12b07e3aef25a0e211684",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s201",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s201",
+        "seed": 201,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "48e345d11fab13aa264d763649c4f79cc1f7a03254ac60ecc7635cd93a362c00",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s202",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s202",
+        "seed": 202,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "694a85ef9182704ffccca7836f2ef7755dbbf8db6efde5043072e486146b26c1",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s202",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s202",
+        "seed": 202,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "b5faa1ebf5f03c445f0a9dba05c398726e69ad5fa668372d2a40464011ec21db",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s203",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s203",
+        "seed": 203,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "2c280c502a65cb250c7a4048f77a6e18307c652e94923124cca06d17d78de05e",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s203",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s203",
+        "seed": 203,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "b48a263997811325af7584f5a62755537fcbc9c99ba0282970e20269cba96d47",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s204",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s204",
+        "seed": 204,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "6adcb7e72f409515f1911f0fbebd072d3492bdea19fce632d4764ed8e8da9253",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s204",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s204",
+        "seed": 204,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "42df2e2658ba266094b38102758388540d175e6d0dbcec7a36a624a7b47a7083",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s205",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s205",
+        "seed": 205,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "8a5f79d82aa268e3cd77862f3e20f5638f2aac1bb3be959fdaa256da963e0d6d",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s205",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s205",
+        "seed": 205,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "925c51d8d7129f3da718be66e0f9aa706f46d905806b9851c91911c20aa35c0a",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s206",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s206",
+        "seed": 206,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "eb78f130808b41bb3d1a1dc431f9f4120e7a123b73d1efac59bc0646c993c99f",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s206",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s206",
+        "seed": 206,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "ae4becf8b92bfafdf68572b5dc5925e963364de70ca91264aac6e4e2755e8498",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s207",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s207",
+        "seed": 207,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "c84dfd73b6e341f68b625c8df170c3f01ac0f92d79ac30aea31e1013e6a5123d",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s207",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s207",
+        "seed": 207,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "cc8ddda5c0bc9290c2b85308525c205ed6626650cc97da4c655966af51d5958b",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s208",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s208",
+        "seed": 208,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "86fedc6c9cdee607205c734411dfdef500657d01e61f5c9ea6748d8f0066296a",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s208",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s208",
+        "seed": 208,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "0a352dfcea6e7abbca83d69cfa119b364ccf6472f824a7f1b855a30479949d9a",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s209",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "group_loo"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.group_loo.s209",
+        "seed": 209,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    },
+    {
+      "budget_block": "frozenlake",
+      "config_hash": "24489918ec6e74e452166d95fe7caddee7abafb6be0076a7850f9a629e2eedf8",
+      "expected_eval_transitions": 24000,
+      "max_batch": 6400,
+      "nominal_steps": 100000,
+      "priority": 1,
+      "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s209",
+      "skip_reason": null,
+      "spec": {
+        "block": "fl_fresh",
+        "device": "cpu",
+        "lag": 0,
+        "method": "tis",
+        "nominal_steps": null,
+        "overrides": {
+          "baseline": "oracle_state"
+        },
+        "phase": "frozenlake",
+        "run_id": "fu.fl_fresh.frozenlake.tis.L0.oracle_state.s209",
+        "seed": 209,
+        "task": "frozenlake"
+      },
+      "worst_eval_transitions": 24000
+    }
+  ],
+  "scope": "addendum"
+}

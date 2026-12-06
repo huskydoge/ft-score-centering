@@ -1,0 +1,2736 @@
+{
+  "analysis_libs_sha256": {
+    "src/sc_rl/analysis.py": "5964cff26172b16b37e307a9b53740ed51d369fa61460a23e6a040e48416a1dc",
+    "src/sc_rl/followup/analysis.py": "725307532229ef38fba63ae306df92ae12bff414af7da375a95e2370eb9318a2",
+    "src/sc_rl/next_phase/stats.py": "a5f344d170f844973a11e042d037da8e63d3425584887fd0c71fe0ea15dc7584"
+  },
+  "analysis_sha256": "34eb50f472b183ed983b4cffc6d056ac65f7868f54063606bfb307c21ec66279",
+  "code_hash": "b3cf11b98b07e996",
+  "design_sha256": "a013ac426cc6d20abaee3aed33f841af0458b55159e23c5cd1a62220a4e22e1d",
+  "matrix_sha256": "58c86c8efa189421c62e28df3a8a478a10c6e202134bec93e2664948c36ff4bc",
+  "resolutions_sha256": "6943d08c0c8de51251e7b4700f5d5170931384b0b9909e1a3ea6631932fc0943",
+  "runs": [
+    {
+      "config_hash": "65309433e9ac60824af6dbd38f92ea4221e1cb2b49675ed6645dd5accdd99c62",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1000",
+      "seed": 1000,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "9d791d0db53f6f953a0dd289759fe3cce45074713a83a35a37faeba097652a80",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1000",
+      "seed": 1000,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "adaa3ca463d367216eedbebf5285491dffd4d784febcbd0ed2bbc9287d43706f",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1000",
+      "seed": 1000,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f9289d701dde3a0be3b7aaa3736e4aa0817ede09ed6d022aa2f857c8e6e4bfcd",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1000",
+      "seed": 1000,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "77ad56d70c6e409e6d449f19a1b5f2fd52f7d08c04a89d760fc320ee01d7797b",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1001",
+      "seed": 1001,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "9ac98de9666647b3118fd14aa4080fb5050121c3f439a492967f43ea7fe74c6f",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1001",
+      "seed": 1001,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "307456b65ffdfba5db0b4bb66081850b08e888249e63296f39cfa76156323de9",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1001",
+      "seed": 1001,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "c86af95da09ce9f5e9982f624cee899fb0510402c7aa5a17bc475f35bcb4dec5",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1001",
+      "seed": 1001,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "05d4f038b399163f202f9499e2e3054888408d2a858afd270951e07d8ede5a4e",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1002",
+      "seed": 1002,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "3b2234f73526131dab9ef6279e69ee50ac04ab742bcfad755c77eaf6a5801c41",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1002",
+      "seed": 1002,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "5077e6370f45b01c603aa202070c1a32d7ed89828301dfdce32b6943fd3a5f65",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1002",
+      "seed": 1002,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "e87ac6ffb01e3da99bf69cdb417e255768aecfdc6c69adf437723fc4c4afb31d",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1002",
+      "seed": 1002,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "e296a49627a2810b4e4f7c1edb81137cc70f3e6045e808affa438e954b295fb2",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1003",
+      "seed": 1003,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "816615e495d6736bddf6e83f3d00d45b7685974f716ecd3e5a3893b4f1ddc850",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1003",
+      "seed": 1003,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "989b8fac0818060bfa85b3d6d9974c09e52305e43ab6c904ae0a312d5e2cc17f",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1003",
+      "seed": 1003,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "d4606097d359ca17c84122262f7e0cedfd9a334ae1ff12b232c82864bec5db54",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1003",
+      "seed": 1003,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "d28cae5121fbe1abcc24e3e53620e4cfcd5da82d39116ddf68ce9845c71b021c",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1004",
+      "seed": 1004,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "de11cd3f810c24da26e9fd33bd7ef2d6a6a508d775763578192ea049c45923d7",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1004",
+      "seed": 1004,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "630def00e17cbdbcbd3abbe29f05526e9c2bff642a8b833ddf54f2c23f878dae",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1004",
+      "seed": 1004,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "0811e0768895bc3113060994b71674f2afe8fadc919542dc4f6a162007cb0b94",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1004",
+      "seed": 1004,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "5427769a6a27b036b7586dec87bac82cd7e21be4e26df0c86d1cf977daf7e869",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1005",
+      "seed": 1005,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "4fe5df9714b5fb1b49f6cf30e10ca020ffd65905e7633b7ed49d821065ddd987",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1005",
+      "seed": 1005,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "d532774cfc022697ac0e9a0fd82696e34d8c93f83446f6ccca123dd3dc9bcb59",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1005",
+      "seed": 1005,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f5ebc5daae68bba5e8d932120eb795d1a5b0d829b83cceb35c3e1ca33d1eeaf8",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1005",
+      "seed": 1005,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "ff7833f2aa8657f3227b3c2ec627c172e9c74b7992c41cf4c3a8ca82e7cb66d4",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1006",
+      "seed": 1006,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f0d3ef81fa82269939f46f209850d70252217bf17ee9aebc7d554138e1659b7a",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1006",
+      "seed": 1006,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "3431e5d53e97901a0c206eafad820e6c75b2a8b1d5046fcc5dd89f52cca3e278",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1006",
+      "seed": 1006,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "97f7aa0c3f2c7101200be680a615fd8d70f698590ef6acefa8c703420bb48c8b",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1006",
+      "seed": 1006,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "ea51b2b21d4b2dffcc4eff3ca5f86a4b2a96e5d0d99040cb086d48ae23b89d12",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1007",
+      "seed": 1007,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "ecc62d7e3fa84b3a8f11060e9be530b462f1b3ca177333fd6090c51e54d81a92",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1007",
+      "seed": 1007,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "551645d67d270df79dd19fd65b7e8c451c7a3093a3711b267e72719d41d1817f",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1007",
+      "seed": 1007,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "d4cc506bbc5cc782f76ff52c6cfe69737d67e2ce9ef1557587cfab20f85d9868",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1007",
+      "seed": 1007,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "96a7428f5d599d43a4be5f53eb4bac950abcc927dff6b0bd82bfe3660d162ce0",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1008",
+      "seed": 1008,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "1350fc0de6dbb23a91db84a77a00dba1e73d35557019ef1087345a658b35bc63",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1008",
+      "seed": 1008,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "c661325e337433c3597f8ccce7479efa6fcbfc5152cc3b22e4025154e03f557e",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1008",
+      "seed": 1008,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "b58d1eab884563d623946962d3a0c83f0993ce7f96a0b21bf2371a6697154df7",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1008",
+      "seed": 1008,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "64c59ebf6b7f3fe2e11b51ea3eb9668a4c30a289c28ec59c8b93b66f0782b46d",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1009",
+      "seed": 1009,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "217bf786a318995e9d0456984815d9cbe9ace76d54efd27c72a63e9e8b6ddfdc",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1009",
+      "seed": 1009,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f4d8bf8705361c86cf9e9902ac79c328b0980016649aa1add6ac7920e51facf1",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1009",
+      "seed": 1009,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f21deb063140331b0516dfdb9b0f34b8503f975680dddbc9b619adbc2fded8c6",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1009",
+      "seed": 1009,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "e423d82064f0327bd111f258d2a6e882b53996c46bbe34428a0c346f317fa5b7",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1010",
+      "seed": 1010,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "a58c4dfb4694b18f0d68201427e71f531cf682b16abfa242889314260b987572",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1010",
+      "seed": 1010,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "651a65613e80a0d7f529476322dc021c0e641b565c1b193cff8b86a83266eb67",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1010",
+      "seed": 1010,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "c5efb85487c18547a0cba9568ee35a5d572f53f8bb0b11ac4c304c6837ba1f5f",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1010",
+      "seed": 1010,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "e89d5885ce195a1454780243b6076b534ade227e480e6182e579e30dabefb2f7",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1011",
+      "seed": 1011,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "235cfa8ed865ec44e0d538efec2462a8226e69bb4323e27dcd41de5c6fbeae89",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1011",
+      "seed": 1011,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "6754a4dcbd7a5f231e1dbe0a55463dc1bfd7182bedebaa6f150d7012897f6db6",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1011",
+      "seed": 1011,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "9869c6dc7ecbc473664e74c76502308836ae039ab629fac32f5b7ed4ced93cc9",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1011",
+      "seed": 1011,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "df4042c289bca1e384e55ba3fd549278a8294f8497981373a79f6b1b286ba68d",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1012",
+      "seed": 1012,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "bab555b0d6d8749d5281e9aa38c8ce4ecdd682dc2c77020f84154214b628c7e0",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1012",
+      "seed": 1012,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "81c1e9a72a6edc4d4f7dbf4474ba60899583f65153444b66b18bdbb30deeee46",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1012",
+      "seed": 1012,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "e192735dad525ae8c817dad77cc8d762e43f95855de220f68949857af630b5ae",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1012",
+      "seed": 1012,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "566d64015c7c16ace15d3cdcbddf981b37beea5f390c89b4f86406f8d6904fba",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1013",
+      "seed": 1013,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "e574edddb857a39831d84b195d588cca07624fedbc92eb76f4724d75e60105dc",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1013",
+      "seed": 1013,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "97a58c9c88012f4cafa22a11fce20b7836ae5311d46ebf2cd25dc890dc9b898d",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1013",
+      "seed": 1013,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "badb45afa1f3f9a1c594739e216ba95c7cef6e39f0e16cab14c063c9d91cfbbc",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1013",
+      "seed": 1013,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "3bddcb6afc0c16997a5dba420b163a4093dbeb30591f096613a5b633576546ba",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1014",
+      "seed": 1014,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "c72dafeb58c1bbef69ae4219849d6dbf6e990d5c4ca6d94b90949cedd4e5de68",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1014",
+      "seed": 1014,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "1beb1776b17a545bf147be0a3f0d5539cf8f26ca186802ae2452e73557d43875",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1014",
+      "seed": 1014,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "1cbb894230f96fdd7d9133c91628f29b8a6fc87bc3eaa33fbd834d01bf730cc9",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1014",
+      "seed": 1014,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "3f02fb4e9ee877b6ada674daca3df4043f1b3edfe0d11537cb458908d9cb5d5b",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1015",
+      "seed": 1015,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "ff19dcde9f7f177988f888bd4571855fb952e3f232aab1452ae30aa30965dd32",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1015",
+      "seed": 1015,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "8b15d8228134b7afb18065254b8e9b50a21a8510da11aaec867cda1eaf038a6c",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1015",
+      "seed": 1015,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "7111cb9a4603733e32bc592dd6b62b613bccc41bc2ebf9573b80342b12f44bf1",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1015",
+      "seed": 1015,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "0f97de533274afb2ca8ef9e2e6660616f92a2d91986d408b71a927d90df0d823",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1016",
+      "seed": 1016,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "d50a447245ca586d5df356eed6e2cdf60f9607107e6236505feb6167b62258b0",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1016",
+      "seed": 1016,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "a650f9fdddc811fc37b4ae42da41d9acbf68273b0116e74dc08072c08934a551",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1016",
+      "seed": 1016,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "107d58f949f878964206e40fb65d1054ccdaff54d9999d1cca192fab47e4aeb8",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1016",
+      "seed": 1016,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "9a0c29a393ced597b26b9cf16968e6b295225ab192600054b64283cebca31853",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1017",
+      "seed": 1017,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "0acc62109be592724ebc0611094a4d158aa1c8e1deb3d248b095dafae40c7bba",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1017",
+      "seed": 1017,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "49e2d596904679c1fb1072a0c14ad4e2472624e08eafcd61ee08787cdc2a54a4",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1017",
+      "seed": 1017,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f0fa3124dda1e5a2d9f3d26f00ca0f1d7dde9e770ea22c9f118ef9954e2d1ff3",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1017",
+      "seed": 1017,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "0fdad95da606fc2c111400bc65560d2a7b31f0eae811b277f61ac3aacabca1fa",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1018",
+      "seed": 1018,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "084d2223c0c19e44758809e6be169386dfa248e90a5b624b8f1d7f947a3a5891",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1018",
+      "seed": 1018,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "92f11612ab0fc842bf749f9c5d17b44c9b21d9c9ed3b45d741a9c8d79058a6e7",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1018",
+      "seed": 1018,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "d5767ba4984ce5b3d2ec3af7b308f4730c06f1f0ee52b7dd6abdfcd450a4b97a",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1018",
+      "seed": 1018,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "93fb094af6b2640b290e2a4c821586b553389d4add7f36899c5e51ae5d9e5fee",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1019",
+      "seed": 1019,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "7fcc495c060471a70a05cc118125b60e5e33a038d5a4a65c91cdc3cf82882b79",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1019",
+      "seed": 1019,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "a79600797f08d0fe61b13504c3c85dea6e562d9f16221a92759d042c8d914113",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1019",
+      "seed": 1019,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "49b6a33e4e8815b12fc062be9052bd7d1ec70995442c838eaedf7de8ec9b2828",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1019",
+      "seed": 1019,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "dfdc92eaeb40ec5148b561cfe4ec055878c72fa2353eda5facb86621b0c6813b",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1020",
+      "seed": 1020,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "1615d4efb2684a934ed514f80b311a7a0972fee48eb2867eb389b1b8278ca1eb",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1020",
+      "seed": 1020,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "8102ccd8d56417aa5cb8c890a69d1dd35aaaae0b019830f7092c4574f5692fd1",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1020",
+      "seed": 1020,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "3c1a98990ddd0578f5dde7ef5efd646b4eda3f70c0a5143466dde791cb9e2d64",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1020",
+      "seed": 1020,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "0d5e9b89236907c3c439cbdd18018c0c51f825540e91004f7d72f289438fb2b3",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1021",
+      "seed": 1021,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "068ef30420c77603951d0bfcca58996aa2c266d6353855848e592227fc060e8c",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1021",
+      "seed": 1021,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "32219bb2f1fcfb70424b7efc409fd1babcf0e2a717f4fc9dbbbe9c79eb5d1671",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1021",
+      "seed": 1021,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "4823bb477ffed169710f44868b53fcc97e85d5924d5b1c2426805545e32b6392",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1021",
+      "seed": 1021,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f6aed1788b4522039f59fc3e6895011c850c11386b662f043ec7bdcdd5c52464",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1022",
+      "seed": 1022,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "fa2283c109a850ac82512e55a3ab710c6388b20d8e5a4f5d150a5e9b92854748",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1022",
+      "seed": 1022,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "2cd3ab83687a396dda506419759f00c1b49144b0acce3208d6ca3122ec0922f1",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1022",
+      "seed": 1022,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f643965f209323d5ec3fba8592eaa38a2a79f7bcab329167064c11daa4230c7b",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1022",
+      "seed": 1022,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "b784b5c089794c829c719cc1bd8b67e161eee0194afcaf3ccecb20357ba17a09",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1023",
+      "seed": 1023,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "8e64a7113b4b5ef962fe29f8b4d641b67e9369f855835ea665586978defe1931",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1023",
+      "seed": 1023,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "fc85f4400099fc9d95a3f1d44eefd2b04eb6e3325e092f89ff091109ffe400e6",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1023",
+      "seed": 1023,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "1194abfc11bff63e7f90725eb1f9747d64fb3ebb462611b129af7bcafa4adb22",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1023",
+      "seed": 1023,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "9d25cdfbbb9c63cef0e12f592d665609519215b3a34a491ac3f8dc74d8c78aee",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1024",
+      "seed": 1024,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "ce433c4e2930690740f8b65698fa92a99e657dd09224939964a4e66c7365b5d2",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1024",
+      "seed": 1024,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "b76584bb94936f0217fca0ed0bb44204a5f697a82f2f428374e76ae311e50c10",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1024",
+      "seed": 1024,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "4dbf8e391574426fd254bf71b85e3df1fd6aefdf05e6f76bb4acabd6100db0be",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1024",
+      "seed": 1024,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "03c0a5b6b640e850944c751aebb29490f3b52945cc20a82b177aca28716944b8",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1025",
+      "seed": 1025,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "9b0fdb9029d33118d5e7cb23722e1e63ac9e8579f7b63df5e271733f5cdaf127",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1025",
+      "seed": 1025,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "471a62044e3feae85b0dff0dba2ea967b1e48f141fcc2fb4bf1d021edd36d93a",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1025",
+      "seed": 1025,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "1258a5912b04723d9b04cc369476db81c0caccc75e431d6802e34d0c52e0c8cd",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1025",
+      "seed": 1025,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "1495b764f66db4f7ad9af5f2ffe6d01518b5ffcd88fc837764f560fc495f126f",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1026",
+      "seed": 1026,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "2ff88794edbd5f7327bb1fbc051736ad2c69095afa7dd80d56ca06e17e0b5d53",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1026",
+      "seed": 1026,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "5307b8fd5c78302eff8b6101a91da2225ddf2a721ca025ea678e54778bd2aa5b",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1026",
+      "seed": 1026,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f31065066b8a9e3edc0e4342116526f4094cc08af7c332cc03bc07464055cb9e",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1026",
+      "seed": 1026,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "258f80733c1a8f7298e7baabed5e2c5ab39c7f6443ead81af2fc69359518a38d",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1027",
+      "seed": 1027,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "b5c1b695e8bada565ae5eb0afbab49811c2f74393fad086db15e9a535b39bc15",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1027",
+      "seed": 1027,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "8d0c7583ba9a6908db21e2b4a75959f08e242ad89b3b430863483d7ee426dd8d",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1027",
+      "seed": 1027,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "984a2fd2f9b6de4779b68b1a800540a8bb84609a699558c3d3011f823466bdde",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1027",
+      "seed": 1027,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "04e0d7c9c078a9ad29172527ce25d5ea0ff5fbb87312846a8e5ed030c3a633cd",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1028",
+      "seed": 1028,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "7d6bb776b85c71377dcb8f398554b5b8ab7cdd99e6e1784dcd8b10a5a8249f8f",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1028",
+      "seed": 1028,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "d84d66293ffcf22a2ca8feebeff0e1e39c1a892dd864d8a203bb85f2be5f020b",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1028",
+      "seed": 1028,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "a47cf7902a00f50a6f21ecdb0786895a7440a43ae3874f08825da3fed891805e",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1028",
+      "seed": 1028,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "42bf940063db75bcd67ab53a4dae95e6b60ab2be2564d0d827465f707e6291e0",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1029",
+      "seed": 1029,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "6ac0731a797ccb2fd7e58d6defb238d7c28fdd5ebdb5ddba03107fe8388233a8",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1029",
+      "seed": 1029,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "62b017ee1cab1093d525506a5dbf45d65342fba2f32ca1fde61a168642c86a32",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1029",
+      "seed": 1029,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "e3fbbf29222dfb08aed68ba1e0aaf73f5ca64296e683a030371d63a2412be79b",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1029",
+      "seed": 1029,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "d18381f8ce1bec6c3416bf407ef7e22962a86a8bbffc3a9ce35fea880a8dc995",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1030",
+      "seed": 1030,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "5bb91b8de5935ef540d75f8c4bac39974f8da684821d78985381eb81fa96b806",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1030",
+      "seed": 1030,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "ec0ce0381207386a5909808e62d7269841a75b5658dc961f2e09a31f9508f24f",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1030",
+      "seed": 1030,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "0cc0d77e0a82602f84481b8274635df83e0efbbcb2ab2fa9b290d2fc0c00fb3b",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1030",
+      "seed": 1030,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f1cfbc3c8e72cc19dacc508d1ea5914eaf1c2632321ac88c24f5abb6e9ce46a3",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1031",
+      "seed": 1031,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "4ab8d719f8c1200d1c943f1a72048e8ae8214edd3d180fde5df1624fadac14e9",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1031",
+      "seed": 1031,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f338f2eb6b45b85aa7513edb5dec2c4b472c2be6d5a4765de7c12d638d5edeef",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1031",
+      "seed": 1031,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "7f0c743fb65ec77b7527ecbd414f717144777b5cdb6e157c0f560f70cea82017",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1031",
+      "seed": 1031,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "717a8984610947c2e3f41634535ff6a68eacf32b9f4d34aabd314cd0eacc6b4d",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1032",
+      "seed": 1032,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "8da0361363de6a451d3447cd63608e8b5a0132ad116ef82f46fce9a26d6063a2",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1032",
+      "seed": 1032,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "b59ca39c54ebd5f34579a0f34fafeecf0168cc2911ce51a4568199284813c177",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1032",
+      "seed": 1032,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "6962d3e108145a85acc52b7186e94e969cc2a382f1da031195a7dccf1d3a2b85",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1032",
+      "seed": 1032,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "9a37d33d723637546c4dc02c6f3fb64e239c2fa62ac40d5c31fd1fbf739f6b08",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1033",
+      "seed": 1033,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "7102ac7cd290e281323399f39bb5edf4696b9b5b415601f33bfe25a4fabd8240",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1033",
+      "seed": 1033,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "4ddcc3f5b260f3af14dde1fd2eeab28381874d39dc9fed581eb1a860aa834c18",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1033",
+      "seed": 1033,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "cf3ea67cbe262784505b3cae4c3321c4fff71c43ac1247d8094556701dd8295d",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1033",
+      "seed": 1033,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "35aa15dd66d5a47d023624081a8931deb94c017cd63d18615c8c6a45baab1922",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1034",
+      "seed": 1034,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "e3953d36cc3b01f502ac7b45049ba51fe1992e644feb2a692802302b142f3eed",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1034",
+      "seed": 1034,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "aeb2e7ccfc0adb70604ad65a5135e9562e998a4615820de79929f10b85f4e424",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1034",
+      "seed": 1034,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "722d9667bc6a17ac85de5d9503df1eac5cae08bc024868455e9d0e6acc72367a",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1034",
+      "seed": 1034,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "fb1bf72bdccc7e271349c963299d65b400672b1e6a1929fb2836d162c91517cc",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1035",
+      "seed": 1035,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "5c57ffbaa812dc478990ea2ed7cde97d8636b61e923cccc5a02d036b52e9cefa",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1035",
+      "seed": 1035,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "499b0a29eaa11e2cf973c8856d3733c401c8c1aa71d09db981a90a3f551c543e",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1035",
+      "seed": 1035,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "085a714f8c24caa19e1226d1989018543b607ec611d4ad31beed217d3d1681a9",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1035",
+      "seed": 1035,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "e24f94d5601e5345f3b0329815cd314ff7806bc0d4b511cc57256551f37585c2",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1036",
+      "seed": 1036,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "f59a457e931040f7cf48945b4c1cbc6ff54b6f16f0b9ce25026efe7ef6484ee2",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1036",
+      "seed": 1036,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "ad9cd1da7c32eaa09f006f38964e481073b569dbac7c55fcb1c39e6533f515b2",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1036",
+      "seed": 1036,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "aba23e50a85817f6d97eb6103604b6ba2edcc8d08300e9aeba48fcdf0f963789",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1036",
+      "seed": 1036,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "d5c3a0b8ec8f7cf0738a9820c522f7df80a5aa3b54c85166b6a13ec61adde470",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1037",
+      "seed": 1037,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "ea3ff4d6a960569d32cabd0f24b861601585b63e033b63cdfc4276a1ef8af8b8",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1037",
+      "seed": 1037,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "9a839aee6b1a2f823429f870711b6ded73bbec6e9607b01d1a81243706d13719",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1037",
+      "seed": 1037,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "750427bfd3f7b3f55bb2e6281f92cb1a9ee5bee813ef65ad2fff2b35449d5778",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1037",
+      "seed": 1037,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "bc82966f87312a31c61f1ad929007839b593ced562c338edd1232331495fe27e",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1038",
+      "seed": 1038,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "1809dc1467a7db3d7af5925ffc82e57679b13d989c3148e995afe76ad41294fa",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1038",
+      "seed": 1038,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "7e20073df49e85422daaafa7512cb7e295d6208b8a65aad27a5c5c6323f6313c",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1038",
+      "seed": 1038,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "6072a632597a890ba32f607c6adb405757ff88c0e3a0462d536175ad04e0a651",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1038",
+      "seed": 1038,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "105fcf3c1c60adf32b429d6bda474aac1a0f2c7661cf8b73db5c3d9d6ee69127",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.001,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr1e-3.s1039",
+      "seed": 1039,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "d09ef3e8bf80c5d90f62b81aecbe9fde8e10dfaa44033288cc7558041e772cff",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr2e-3.s1039",
+      "seed": 1039,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "e58232ca03fd41674ec833af14d210402e1d7374a61476845e26a09526fc3a3c",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae.L16.c1.N.lr4e-3.s1039",
+      "seed": 1039,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "b47d792e542f316654d6b9563311c2139b9d55d26d45ecc20bfb5ef272fa7763",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.004,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.lunar.tis_gae_sc.L16.c1.N.lr4e-3.s1039",
+      "seed": 1039,
+      "task": "lunar"
+    },
+    {
+      "config_hash": "aa31a06fcd43a02e44820ae6284fe2767d37dc1f712b47e9f11663b02a81791a",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1000",
+      "seed": 1000,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "5d0199b7a08180505516a9a9e9370f6e979ce85f66f6b4ccd52761a807c8ffa7",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1000",
+      "seed": 1000,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "dcab65d20898f4ea852d347717804c76a5e2d39060ee49217256103c2115fe07",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1001",
+      "seed": 1001,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "e37010f79036c4aabcfc039570fdef558dbb19ee8b17afd20f3908ff10dea98a",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1001",
+      "seed": 1001,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "a4b3052a051ccfa57f53d6e762985f2108275593b12e56a15763ddc910af8737",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1002",
+      "seed": 1002,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "5a3cdd743dec25ad180c23ccab5939c494c2594a5528d8c7828e62be5588a022",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1002",
+      "seed": 1002,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "3f3e96141ca799e63c24f0cce493539a97c26f0c357145af5e12ff4d85f61920",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1003",
+      "seed": 1003,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "6c7535088572a24d6d0bf3eaa9e21ef45062259734b648a317140f05dbd6d9fc",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1003",
+      "seed": 1003,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "813d610c290d1cfaca9389c7647b5986848991a13e075034968f125f78c07419",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1004",
+      "seed": 1004,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "35c94bc33513528e065f6f026d82d7f76e565c38abec92d5be5c90b6f53732d4",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1004",
+      "seed": 1004,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "4d3a051c614f0495354a532bb37c8075e458af48143487eb6a126f2f91a684d4",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1005",
+      "seed": 1005,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "1c1e8e1ea10376bb749958ad355aebffe2181ac02aa4d70a8ce351532d979922",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1005",
+      "seed": 1005,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "f6ca8c9bcada352ba987ac7cfae56b034ace31b43160ea1caf532ee3bc7e20d6",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1006",
+      "seed": 1006,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "458ccdfb961af82a18bac8629cd0a84bdc052fe8bf76e573734c261019a63bc7",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1006",
+      "seed": 1006,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "99344795d95226945707421beaa7babd8c0880089315e12c4288a32dba0af6aa",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1007",
+      "seed": 1007,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "62c46ebd0116119ae09e69b683aa5a3ce215041c3e848c4535bf8e7093c98ea5",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1007",
+      "seed": 1007,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "555db3fad63a43fa3dd4219a6799232a066a1f80d00516cceed7c0a6330ca001",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1008",
+      "seed": 1008,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "c13a3b62e1729300dec15f38e0724132299b8be11a803398632917002af65c08",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1008",
+      "seed": 1008,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "02fd712b82bdaa2d32a8c946e541bff694e4f6f3fea2e6f8bd19616aa808e017",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1009",
+      "seed": 1009,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "3ca1e97e7fb6375aa57406d7c38e36276cede329a380b28adc32c388f557b0bb",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1009",
+      "seed": 1009,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "65cd127ce2c28b47dee22e76510140a5ab8877fea9f5dabd080396dbb01eb953",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1010",
+      "seed": 1010,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "2c0d6e178836370468dd35975df0c1cb389ac55462d3014f773751d9bfb39578",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1010",
+      "seed": 1010,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "b70ce4b499ae1d3f896fc3c35e82fc1064263df5da457463d16fd50d0ae1c29d",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1011",
+      "seed": 1011,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "c9aab9e87a3938a4a60f9583f519fec8c44a05bd4d72c4ee7f740466121ab093",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1011",
+      "seed": 1011,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "84b1a6cefa83583247ea5040a65c225902460d863bef5f3f5d235f288db2b4ff",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1012",
+      "seed": 1012,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "fd51f03538581d97564e01b8b2ddac6f495eb2d4ac5f2444f8edc89bc7372644",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1012",
+      "seed": 1012,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "4ed015645456ae9d00dd9031ea2d127532464a5404be14868e3f63c9c2be03c5",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1013",
+      "seed": 1013,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "18e71d12d49bf6061d80fa097748301228a804105143b436778c525bed1c95b2",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1013",
+      "seed": 1013,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "3273695454f25c97d49b5f5fa2dc37dd9b2bc7f4bc82ce69900d2ba15a724cbc",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1014",
+      "seed": 1014,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "1b1d0dc3306de0cec18826a8f05a68887894fd39322544d06e87007a420b7e06",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1014",
+      "seed": 1014,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "c564a319058dd8a2d0281c51181f64a251d9b5f7e09c9d0d03fef468aa34d0ce",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1015",
+      "seed": 1015,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "6202d5176691f0f13620b812bb1e87b4c320a5972f34a0e44f7954be43d29611",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1015",
+      "seed": 1015,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "71b05a93478e9d2f7177a581c0c28c9499c413206df31b0226f12112b78a1fe5",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1016",
+      "seed": 1016,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "320bb607208729e04cbd7169f49aea888daddd06f726de01b9fcbee900e0353c",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1016",
+      "seed": 1016,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "7d525e3d09efc05b83cdc8de2c937e0f2567c6d796856cd100b2765242914e5f",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1017",
+      "seed": 1017,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "50a66ee6355e4bdb7a3f4e51b62b2a5bdddefde781715bc2b5d142e66d421377",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1017",
+      "seed": 1017,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "07d64b7bfc384593f1cb07b9556683a956b7d062465b3683949bef66a665562b",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1018",
+      "seed": 1018,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "6a8136b623dcb43a6bb0ffaecba1471996037fda572741932acfb5932c0350ec",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1018",
+      "seed": 1018,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "c8a8b290c5d548658563ee105bac7f23719bc6e9cfe963720c67e16598b6abeb",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1019",
+      "seed": 1019,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "fd3fa18092dd58f76347490649e5c9d53ebf134f10f6e6dd1afecac9d80fb67c",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1019",
+      "seed": 1019,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "3751a7895679228845d4d6704e3043c8957364d5ac1105b3bfc8fc54398f7302",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1020",
+      "seed": 1020,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "ce268d34f7af17027ba5720806f5588d4e43f660cf3ce8f6bec2acdec509e721",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1020",
+      "seed": 1020,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "b5f0958d42378900fc45508f508f25272044ca5875ee849f089cb0ad21b10655",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1021",
+      "seed": 1021,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "66f646afb6065d5e67b17f62f4256423ed034862235fca4fa4e1cdb894e26a64",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1021",
+      "seed": 1021,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "b0138a9091df006e6fd08e6b3e565b456e2e19de664e07fb3b6f405b06a6e36b",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1022",
+      "seed": 1022,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "c7f3587a6a4788e593c0d0febb0dff74467254ab4113a94dd648b0238ec13d8a",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1022",
+      "seed": 1022,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "4d038209f38d64a1ec89609e1bff4b87930852f7e2183aa0dbf5e2ba33d06f4e",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1023",
+      "seed": 1023,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "41d9a3ddc64a92877cc41bec771d3fd7b29d538f5eaea7578a975222e7b26ed3",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1023",
+      "seed": 1023,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "b0aa58df8b3ed128f842eeb1f5d40d826d660c94ba02547c854c11abbbe80717",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1024",
+      "seed": 1024,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "c9d240b872e7c8df65f384faa233c047cceff486b7dfb975cbac04f7485ec52c",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1024",
+      "seed": 1024,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "ca8c11cae06ae5ae58cee43979911f3bf91c17a45d235ee79b9db3fcca1a336d",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1025",
+      "seed": 1025,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "c6ad4bb9c8f42b61d3cbd0432a25e0a538cc78e710574b348fdefccdff4194ee",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1025",
+      "seed": 1025,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "0340911a248817736196e49a05f7c81da39662f81e0b97b17d68f7f0a9bd2d41",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1026",
+      "seed": 1026,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "b0c3c8db50fe624c5c7b008d4df72ce0be0ca19338c6c246599cf3c9f4de85f6",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1026",
+      "seed": 1026,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "0476d888ac531a4600636234c13563d19b58ebaa834d8eaeae8ad30748780458",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1027",
+      "seed": 1027,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "691a654336419cfc1b59a4bd781c044785444df10a35ecee0e80afe9b2e55e92",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1027",
+      "seed": 1027,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "4744049dc4a85fa9297663513ac42549bf82c20ba5a3fa33276ba01af17dc964",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1028",
+      "seed": 1028,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "53f9a60599ce01061db64c518512f7897d0d34cd714a3ed0441e3240755f6b8b",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1028",
+      "seed": 1028,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "ecfd4bdc7b2f30731263bb543a055bf6ea888c4790d52c4f80776afd92f4072b",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1029",
+      "seed": 1029,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "c52ef810426056e1eff44d47161ba413726ae07cf2c46a8cdfc7f8e9d85dd9ac",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1029",
+      "seed": 1029,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "524eef7dbe60fd10e487fb26b74324f4107f35f41f77689d0348eb58ea016bb3",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1030",
+      "seed": 1030,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "be78dfaca6c113d44ef9ad847966e36b02e28acc590f7d44ef108a967eb4eae9",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1030",
+      "seed": 1030,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "03c797d8a14cbe7ae87c51cb364ab6f801ccca4e62c19a92444c16c5bba9b8ee",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1031",
+      "seed": 1031,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "e34b9975dba523b612c429ac42fa96cdb31fb4ece918ec48917500405c04d5c8",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1031",
+      "seed": 1031,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "a4781adfeb4946b859ba49a574c755b0b498290aac2722dc9b9dba078b78c778",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1032",
+      "seed": 1032,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "9219ea1b3f1b66cc41a8e74b2f762c3c443147a50a0a6df7fa1a58c23b74819c",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1032",
+      "seed": 1032,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "8155092d7e8c46916ac50fd00d2272e393f2ccb29c0518c023bfa3a4809b5cef",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1033",
+      "seed": 1033,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "dda3faadb938164fe6b37ce99954d45f8d94c349e3d79716191d69466559d730",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1033",
+      "seed": 1033,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "9d279203af751d721b2784b3661130e9f53c8dc54aa59e4b814b00f49381dbe2",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1034",
+      "seed": 1034,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "9e2f4046e54a3a4788951e3fafe5fcf393968a3695e7983996f1bc55dc0c9439",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1034",
+      "seed": 1034,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "585ad732b99ca421e489c9bdde0941dce0e00872ef21cafefd285f67f3c2e590",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1035",
+      "seed": 1035,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "cb325b2234f5f3b0e887a6294920f293ca2660b133bcd7301b9da4199af49653",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1035",
+      "seed": 1035,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "a7cd840c589a2fab506fd5ae2437c6d582847410995db55ac9d006afe22529f8",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1036",
+      "seed": 1036,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "841b52706a7e8afaae9494b3cd2717019fb07250c884def080a56bb19f309b5e",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1036",
+      "seed": 1036,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "c2fb331ba275b0fe1dc7d283aacbd2cc684977c04b77b64dba3f77b7ecbde9e8",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1037",
+      "seed": 1037,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "094356fc0429b8bc124503efd8294f0cecf410612fb6020b965a935cef6620a0",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1037",
+      "seed": 1037,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "8959385e803cf36dc2f4da3cb9345df40a1edcf3cfe6d93e5f665274c7903f66",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1038",
+      "seed": 1038,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "9597b5f0d537c7bb401d52a3efc6957844b44265b24019b2e0f9b756dc9b511b",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1038",
+      "seed": 1038,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "a32bb5c33e165c20efc21f616644ae360ef2afc921e5e28fa8ede02a4af13006",
+      "method": "tis_gae",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae.L4.c1.N.K16.lr2e-3.s1039",
+      "seed": 1039,
+      "task": "hopper"
+    },
+    {
+      "config_hash": "3f8dfffc7e72b7103740e08cf835029766b27760ef6527eeff69b30bbd004ccc",
+      "method": "tis_gae_sc",
+      "overrides": {
+        "actor_lr": 0.002,
+        "aux_k": 16,
+        "tis_cap": 1.0
+      },
+      "run_id": "fu.np_x4.hopper.tis_gae_sc.L4.c1.N.K16.lr2e-3.s1039",
+      "seed": 1039,
+      "task": "hopper"
+    }
+  ],
+  "written_unix": 1795504604.2349596,
+  "written_utc": "2026-11-24T07:16:44Z"
+}
