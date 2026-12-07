@@ -323,7 +323,7 @@
     <span>*Equal contribution</span>
   </p>
   <p class="links">
-    <span>Paper (soon)</span> ·
+    <a href="static/paper.pdf">Paper</a> ·
     <a href="https://github.com/huskydoge/ft-score-centering">Code</a> ·
     <a href="https://huggingface.co/huskydoge/fbt-sft-ckpts">Models</a> ·
     <a href="#video">Video</a> ·
@@ -355,8 +355,8 @@
     <p>Two corrections target such a mismatch. Truncated importance sampling (TIS) (<a class="cite" href="#ref-yao2025">Yao et al., 2025</a>) reweights each token by a clipped likelihood ratio. Score centering (SC) (<a class="cite" href="#ref-marek2026">Marek &amp; Ryabinin, 2026</a>) subtracts the mean score under the sampler. Both assume that the trainer computes the exact score of its own policy, which an FT trainer does not.</p>
   </div>
   <figure>
-    <img src="static/method.png" alt="Three ways to score a sampled response: the exact recursion with T sequential steps, K parallel passes, and hidden-state replay of the sampler's stored states." width="2187" height="385" loading="lazy">
-    <figcaption><b>A \(K\)-pass trainer scores a response under \(\pi^{(K)}_\theta\), while the sampler used the exact \(\pi_\theta\).</b> Hidden-state replay runs one pass on the sampler's stored states and removes most of the difference. Dark states are exact, and white ones come from a parallel pass.</figcaption>
+    <img src="static/method.png" alt="Three ways to score a sampled response: the exact recursion with T sequential steps, K parallel passes, and hidden-state replay of the sampler's stored states." width="2194" height="558" loading="lazy">
+    <figcaption><b>A \(K\)-pass trainer runs \(K\) parallel passes, and pass \(k\) reads the states of pass \(k{-}1\).</b> Each pass brings the states closer to the sampler's exact recursion. Hidden-state replay runs one pass on the sampler's stored states, and gradients flow through this pass only.</figcaption>
   </figure>
 </section>
 
@@ -367,9 +367,9 @@
     <div class="display-math">\[ g^{\mathrm{none}}-g^\star=\underbrace{\big(g^{\mathrm{none}}-g^{\mathrm{SC}}\big)}_{\text{drift}}+\underbrace{\big(g^{\mathrm{SC}}-g^{\mathrm{IS}}\big)}_{\text{reweighting}}+\underbrace{\big(g^{\mathrm{IS}}-g^\star\big)}_{\text{score}}. \]</div>
     <p><span class="run">Drift</span> moves the trainer toward or away from the sampler, and SC removes it. <span class="run">Reweighting error</span> comes from off-policy sampling, and TIS corrects it. <span class="run">Score error</span> comes from the inexact \(K\)-pass score. Hidden-state replay, which runs the trainer on the sampler's stored states, or a larger \(K\) shrinks it.</p>
   </div>
-  <figure class="narrow">
-    <img src="static/triangle.png" alt="Triangle of three policies: the sampler, the K-pass trainer and the exact policy; each edge is one error term with its own correction." width="1166" height="620" loading="lazy">
-    <figcaption><b>Each error term is an edge between two policies, and each edge has its own correction.</b></figcaption>
+  <figure>
+    <img src="static/triangle.png" alt="Triangle of three policies: the sampler, the K-pass trainer and the exact policy; each edge is one error term with its own correction. A table marks which error terms each experimental setting contains." width="2220" height="596" loading="lazy">
+    <figcaption><b>Each error term is an edge between two policies and has its own correction (left).</b> Dots mark which error terms each setting contains, and Sec. lists the paper sections that test it (right).</figcaption>
   </figure>
 </section>
 
@@ -381,11 +381,11 @@
     <p>With the sampler on the trainer's current weights, the \(K\)-pass approximation is the only mismatch. Under the weak baseline, uncorrected training collapses at \(K{=}1\). SC and TIS both restore the reward, and SC ends above TIS in gradient fidelity. SC removes the drift, and the remaining \(K\)-pass score error caps its cosine. Hidden-state replay at \(K{=}1\) matches exact RL in cosine at the step time of SC. Without hidden-state replay, SC is the best cheap fix.</p>
   </div>
   <figure>
-    <img src="static/ksweep.png" alt="Gradient cosine and final reward against K for uncorrected, SC, TIS, hidden-state replay and exact training, under group and batch baselines." width="2200" height="980" loading="lazy">
+    <img src="static/ksweep.png" alt="Gradient cosine and final reward against K for uncorrected, SC, TIS, hidden-state replay and exact training, under group and batch baselines." width="2220" height="953" loading="lazy">
     <figcaption><b>Uncorrected \(K{=}1\) fails, and SC repairs most of the gradient at the step time of one pass.</b> Each point averages 5 seeds; step time is the median wall-clock time relative to SC at \(K{=}1\).</figcaption>
   </figure>
   <figure>
-    <img src="static/error.png" alt="Stacked bars of drift, reweighting and score shares of the gradient error across K, sampler lag and sampler noise." width="2200" height="848" loading="lazy">
+    <img src="static/error.png" alt="Stacked bars of drift, reweighting and score shares of the gradient error across K, sampler lag and sampler noise." width="2178" height="842" loading="lazy">
     <figcaption><b>SC removes only the drift share of the gradient error, and under sampler lag or noise, reweighting dominates.</b> Each bar splits the uncorrected gradient's squared error. The middle and right panels use hidden-state replay with \(K{=}1\).</figcaption>
   </figure>
 
@@ -396,8 +396,8 @@
     <p><b>Under a weak baseline and a tight clip, TIS alone is also insufficient.</b> The clip breaks the exact importance ratio and so lets drift back in, which SC removes. In final reward, TIS+SC exceeds TIS by more than two paired standard errors wherever the clip \(c\le 2\), and the gap closes at \(c{=}5\).</p>
   </div>
   <figure>
-    <img src="static/clip.png" alt="Final reward against the TIS clip c for TIS and TIS+SC at sampler lag 8 and 32, under group and batch baselines, plus the drift share along each TIS run." width="2200" height="780" loading="lazy">
-    <figcaption><b>With hidden-state replay, SC adds to TIS only under the batch baseline, and more as \(c\) shrinks.</b> Solid lines are lag 8 and dashed lines lag 32; mean over 3 seeds, \(\pm2\) SE.</figcaption>
+    <img src="static/clip.png" alt="Final reward against the TIS clip c for TIS and TIS+SC at sampler lag 8 and 32, under group and batch baselines, plus the drift share along each TIS run." width="2108" height="748" loading="lazy">
+    <figcaption><b>With hidden-state replay, SC adds to TIS only under the batch baseline, and more as \(c\) shrinks.</b> Solid and dashed lines are lags 8 and 32, the dotted line is training without lag, and blue adds SC to TIS. Panel (a) shows the drift share of the uncorrected gradient's error.</figcaption>
   </figure>
 
   <div class="read">
@@ -424,7 +424,7 @@
     <p>Exact RL needs about the FLOPs of \(K{=}1\) but runs one forward call per response token, one after another. Given the trainer time of 600 steps at \(K{=}1\), exact RL completes only 41 steps. SC at \(K{=}1\) ends above exact RL and level with hidden-state replay and \(K{=}3\), without stored states. On longer responses, hidden-state replay pulls ahead of \(K\)-pass trainers, and within one datacenter sending its states takes less time than a second pass.</p>
   </div>
   <figure class="narrow">
-    <img src="static/compute.png" alt="Reward against trainer time for corrected K-pass, hidden-state replay and exact runs." width="1100" height="940" loading="lazy">
+    <img src="static/compute.png" alt="Reward against trainer time for corrected K-pass, hidden-state replay and exact runs." width="1093" height="911" loading="lazy">
     <figcaption><b>Given the trainer time of one \(K{=}1\) run, exact RL ends level with or below the corrected runs in reward.</b> Mean of 5 seeds, \(\pm2\) SE.</figcaption>
   </figure>
 </section>

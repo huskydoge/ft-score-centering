@@ -9,7 +9,7 @@
     <br/>
     *Equal contribution · Carnegie Mellon University · CMU 10-703 Deep RL, Fall 2026
   </p>
-  <h3 align="center"><a href="https://huggingface.co/huskydoge/fbt-sft-ckpts">Models</a> | <a href="docs/reproduce.md">Reproducing the report</a></h3>
+  <h3 align="center"><a href="docs/static/paper.pdf">Paper</a> | <a href="https://huskydoge.github.io/ft-score-centering/">Project page</a> | <a href="https://huggingface.co/huskydoge/fbt-sft-ckpts">Models</a> | <a href="docs/reproduce.md">Reproducing the report</a></h3>
 </p>
 
 Welcome to the codebase for our course project on RL with a Feedback Transformer (FT). Exact FT likelihoods need one
