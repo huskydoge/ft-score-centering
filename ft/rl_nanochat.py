@@ -67,6 +67,23 @@ from .sampler import Perturbation, SamplerSpec, sample_with
 from .sft_nanochat import evaluate, sequence_layout
 
 
+# `method.state_quant` fake-quantizes the sampler's states as a narrow replay channel would carry them, after
+# sampling (the sampler itself ran in full precision): bf16 casts; fp8 (e4m3) and int8/int4 scale each token's
+# state by its absmax (one fp32 scale per token).
+STATE_BYTES = {"bf16": 2, "fp8": 1, "int8": 1, "int4": 0.5}
+
+
+def quantize_states(x, mode):
+    if mode == "bf16":
+        return x.to(torch.bfloat16).to(x.dtype)
+    scale = x.abs().amax(-1, keepdim=True).clamp_min(1e-12)
+    if mode == "fp8":
+        top = torch.finfo(torch.float8_e4m3fn).max
+        return (x / scale * top).to(torch.float8_e4m3fn).to(x.dtype) * scale / top
+    levels = {"int8": 127, "int4": 7}[mode]
+    return torch.round(x / scale * levels).clamp(-levels, levels) * scale / levels
+
+
 def trainer_logp(model, b, states, likelihood, passes):
     if likelihood == "exact":
         logits = exact_logits(model, b["prompt"], b["prompt_valid"], b["response"])[0]
@@ -195,6 +212,11 @@ def main() -> None:
     autocast = (lambda: torch.autocast("cuda", torch.bfloat16)) if bf16 else nullcontext
     rl, method = config["rl"], config["method"]
     likelihood, passes = method["likelihood"], method.get("passes", 1)
+    state_quant = method.get("state_quant")
+    if state_quant:
+        width = model.lm_head.in_features
+        (out / "state_quant.json").write_text(json.dumps(
+            {"state_quant": state_quant, "bytes_per_token": width * STATE_BYTES[state_quant] + (state_quant != "bf16") * 4}))
     correction = Correction(tis=method.get("tis"), center=method.get("center", False),
                             center_gate=method.get("center_gate", "entry"))
     optimizer = torch.optim.AdamW(model.parameters(), lr=float(rl["lr"]), betas=(0.9, 0.95), weight_decay=0.0)
@@ -276,8 +298,19 @@ def main() -> None:
         if weight_noise:
             shift_weights(sampler_model, sampler_model if staleness else model, offset)
         with autocast():
-            rollout = sample_with(spec, sampler_model, prompt, prompt_valid, rl["max_new_tokens"],
-                                  tokenizer.assistant_end, sample_generator, rl["topk"], logit_noise=logit_noise)
+            # `rl.ignore_stop` samples all max_new_tokens past the stop token (no masking, so the sampler's and
+            # trainer's distributions still agree): sampling, scoring and transfer then scale with a fixed T.
+            # `rl.sample_chunk` n samples n rows at a time (equal lengths, so with ignore_stop only) to bound the
+            # KV cache at long T; the rollout is the same batch, concatenated.
+            chunk = rl.get("sample_chunk") or prompt.shape[0]
+            assert chunk == prompt.shape[0] or rl.get("ignore_stop"), "sample_chunk needs rl.ignore_stop"
+            parts = [sample_with(spec, sampler_model, prompt[i:i + chunk], prompt_valid[i:i + chunk],
+                                 rl["max_new_tokens"], -1 if rl.get("ignore_stop") else tokenizer.assistant_end,
+                                 sample_generator, rl["topk"], logit_noise=logit_noise)
+                     for i in range(0, prompt.shape[0], chunk)]
+            rollout = parts[0] if len(parts) == 1 else {k: torch.cat([p[k] for p in parts]) for k in parts[0]}
+        if state_quant:
+            rollout["states"] = quantize_states(rollout["states"], state_quant)
         rewards = torch.tensor([rg_data.reward(tokenizer.decode(r[m]), entries[i // group], data)
                                 for i, (r, m) in enumerate(zip(rollout["response"], rollout["mask"]))], device=device)
         logging = config.get("log_rollouts")
@@ -409,7 +442,11 @@ def main() -> None:
                    "train/zero_signal_groups": (rewards.view(-1, group).std(1) == 0).float().mean().item(),
                    "train/response_tokens": rollout["mask"].sum(1).float().mean().item(),
                    "time/rollout": sampled - started, "time/score_backward": scored - sampled,
-                   "time/step": time.time() - started - bias_time}
+                   "time/step": time.time() - started - bias_time,
+                   # What a sampler would ship to the trainer this step: fp32 states (replay) and top-k head ids
+                   # plus log-probs and the sampled token's log-prob (every method).
+                   "bytes/states": rollout["mask"].sum().item() * model.lm_head.in_features * 4,
+                   "bytes/topk": rollout["mask"].sum().item() * (rl["topk"] * 8 + 4)}
         metrics.log(step, values)
         if step % config["eval"]["every"] == 0 or step == rl["steps"]:
             run_eval()

@@ -39,6 +39,10 @@ The main options of `ft.rl_nanochat` (documented at the top of [`ft/rl_nanochat.
 (`group` or `batch`), `rl.staleness` (lag), `rl.logit_noise`, `rl.weight_noise` (fixed offset),
 `sampler.*` (quantized sampler), `rl.epochs` (batch reuse with PPO's clip), `rl.advantage=critic` (PPO with
 a value head), `bias.decompose` and `bias.accumulate` (gradient diagnostics against the exact gradient).
+Three options serve the long-response and state-precision studies: `rl.ignore_stop` (sample a fixed $T$ tokens past
+the stop token), `rl.sample_chunk` (sample in chunks to bound memory at long $T$) and `method.state_quant`
+(`bf16`, `fp8`, `int8`, `int4`: quantize the stored states after sampling, as a narrow link would carry them;
+`sampler.*` instead quantizes inside the sampler). Each step also logs `bytes/states` and `bytes/topk`.
 
 ## Report item to runs and scripts
 
@@ -54,6 +58,10 @@ Study folders are under `outputs/fbt_rl/nanochat/`; analysis scripts take the `o
 | App. accumulated drift | `ft/runs/final/b5-accumulation.txt` (`ft-final`) | `ft/analysis/accumulate.py` -> `results/block1_accumulation_*` |
 | App. GRPO $K{=}1$ under lag | `ft-b2-*` lines of `ft/runs/final/b1-batch-grid-b2-kpass-lag.txt` (`ft-final`) | `ft/analysis/tables.py` -> `results/block2_kpass_lag_*` |
 | App. fixed sampler-weight offset | `ft/runs/final/b3-weight-offset.txt` (`ft-final`) | `ft/analysis/tables.py` -> `results/block3_weight_offset_*` |
+| App. hidden-state replay vs $K$-pass under lag (Tab. lag) | `ft/runs/final/t1-kpass-replay-lag.txt` (`ft-todo`, 96 runs); replay and $K{=}1$ at lags 8/32 also from `ft-final` and `ft-sc-replay` | `ft/analysis/additions.py` -> `results/block6_kpass_replay_lag_*`; tables: `ft/analysis/additions_tables.py` |
+| App. clip sweep without hidden-state replay (Tab. clip sweep, $K{=}1,2$) | `ft/runs/final/t2-clip-sweep.txt` (`ft-todo`, 72 runs) | `ft/analysis/additions.py` -> `results/block7_clip_sweep_*` |
+| Sec. trainer time and App. long responses (Tab. long $T$, break-even bandwidth) | `ft/runs/final/t3-fixed-length.txt` (`ft-todo3`, 18 runs; $T{=}1024$ runs one per GPU with `ft/slurm/one-run.sbatch`) | `ft/analysis/additions.py` -> `results/block8_fixed_length_*`, `results/fixed_length_curves/`; length check: `ft/analysis/fixed_length_lengths.py` |
+| App. quantized states (Tab. state precision) | `ft/runs/final/sq-state-quant.txt` (`ft-todo-sq`, 24 runs) | `ft/analysis/additions.py` -> `results/block9_state_quant_*` |
 | App. PPO with SC under replay | `ft/runs/replay/ppo-replay.txt` (`ft-sc-replay`), `ft-ppo-replay1-sc-token-*` lines of `ft/runs/final/extra-seeds.txt` | `ft/analysis/export.py` -> `results/block0_ppo_replay_*`; gating toy: `python -m ft.analysis.ppo_center_toy` |
 | Fig. sampler probes | `uv run python -m ft.mismatch_probe --config ft/configs/probes.yaml --stage natural` (and the other stages in `probes.yaml`) | `python -m ft.analysis.summarize_probes <stage dir>`; figure: `paper/figures.ipynb` |
 | Tab. sampler RL, Fig. accuracy differences (8-bit) | `ft/runs/reuse/rl-sampler-mismatch-runs.yaml` with `ft/slurm/sampler_mismatch.sbatch` (`rl-sampler`) | `python -m ft.analysis.summarize_sampler_rl outputs/fbt_rl/nanochat/rl-sampler` |

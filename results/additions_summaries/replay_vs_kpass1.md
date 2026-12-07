@@ -1,0 +1,8 @@
+batch | lag8 | tis | replay n=6 | 0.448 ± 0.012 | 0.856 ± 0.015 | no-replay n=3 | 0.326 ± 0.014 | 0.578 ± 0.023 | paired d(no-replay - replay) eval -0.111 ± 0.021 (seeds [0, 1, 2])
+batch | lag8 | tissc | replay n=6 | 0.513 ± 0.005 | 0.873 ± 0.003 | no-replay n=3 | 0.439 ± 0.021 | 0.670 ± 0.023 | paired d(no-replay - replay) eval -0.081 ± 0.022 (seeds [0, 1, 2])
+batch | lag32 | tis | replay n=3 | 0.399 ± 0.015 | 0.867 ± 0.021 | no-replay n=3 | 0.295 ± 0.043 | 0.611 ± 0.016 | paired d(no-replay - replay) eval -0.104 ± 0.055 (seeds [0, 1, 2])
+batch | lag32 | tissc | replay n=3 | 0.499 ± 0.004 | 0.884 ± 0.001 | no-replay n=3 | 0.484 ± 0.013 | 0.658 ± 0.006 | paired d(no-replay - replay) eval -0.015 ± 0.010 (seeds [0, 1, 2])
+group | lag8 | tis | replay n=3 | 0.502 ± 0.019 | 0.897 ± 0.030 | no-replay n=3 | 0.486 ± 0.014 | 0.692 ± 0.018 | paired d(no-replay - replay) eval -0.016 ± 0.032 (seeds [0, 1, 2])
+group | lag8 | tissc | replay n=3 | 0.499 ± 0.015 | 0.912 ± 0.005 | no-replay n=3 | 0.449 ± 0.010 | 0.704 ± 0.014 | paired d(no-replay - replay) eval -0.049 ± 0.019 (seeds [0, 1, 2])
+group | lag32 | tis | replay n=3 | 0.501 ± 0.020 | 0.881 ± 0.012 | no-replay n=3 | 0.475 ± 0.002 | 0.667 ± 0.009 | paired d(no-replay - replay) eval -0.026 ± 0.019 (seeds [0, 1, 2])
+group | lag32 | tissc | replay n=3 | 0.531 ± 0.020 | 0.879 ± 0.020 | no-replay n=3 | 0.482 ± 0.016 | 0.664 ± 0.003 | paired d(no-replay - replay) eval -0.049 ± 0.035 (seeds [0, 1, 2])

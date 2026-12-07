@@ -1,0 +1,5 @@
+state_quant,bytes_per_token
+bf16,2560
+fp8,1284
+int8,1284
+int4,644

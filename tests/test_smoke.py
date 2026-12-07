@@ -45,6 +45,10 @@ SETTINGS = {
     "reuse-ppo-token": ["method.likelihood=kpass", "method.passes=2", "method.center=true", "method.center_gate=token",
                         "rl.epochs=2"],
     "ppo-critic": ["method.likelihood=replay", "method.center=true", "rl.advantage=critic", "rl.epochs=2"],
+    "fixed-length-chunked": ["method.likelihood=replay", "method.tis=2.0", "method.center=true", "rl.staleness=1",
+                             "rl.ignore_stop=true", "rl.sample_chunk=2", "bias.decompose=true"],
+    "state-quant-fp8": ["method.likelihood=replay", "method.tis=2.0", "method.state_quant=fp8", "bias.decompose=true"],
+    "state-quant-int4": ["method.likelihood=replay", "method.tis=2.0", "method.state_quant=int4", "rl.staleness=1"],
 }
 
 
