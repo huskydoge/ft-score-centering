@@ -301,9 +301,10 @@
         <li><a href="#res-ft">Drift or score error?</a></li>
         <li><a href="#res-lag">Lag and noise</a></li>
         <li><a href="#res-control">Control</a></li>
-        <li><a href="#res-compute">Reward per compute</a></li>
+        <li><a href="#res-compute">Trainer time</a></li>
       </ol>
     </li>
+    <li><a href="#takeaways">Takeaways</a></li>
     <li><a href="#references">References</a></li>
     <li><a href="#bibtex">BibTeX</a></li>
   </ol>
@@ -333,8 +334,8 @@
 <main>
 <section class="read" id="abstract">
   <h2>Abstract</h2>
-  <p>A Feedback Transformer samples one position at a time but trains with \(K\) parallel passes. In reinforcement learning, its gradient therefore uses a policy that differs from the sampling policy. We split the resulting gradient error into three parts and measure each against the exact gradient. Drift pulls the trainer toward the sampler, and score centering removes it. Reweighting error comes from data that another policy drew, and truncated importance sampling corrects it. Score error comes from the inexact \(K\)-pass score, and only a larger \(K\) or replayed sampler states remove it.</p>
-  <p>With one pass, drift is a quarter to over half of the error. Score centering thus prevents collapse but leaves the rest. With a synchronous sampler, replay with one pass matches exact training at a tenth of its cost per step. A stale or noisy sampler mostly adds reweighting error. Score centering therefore helps most under a weak baseline, where drift is largest.</p>
+  <p>A Feedback Transformer feeds each top-layer state back into the next position. Its likelihood is therefore a recursion that cannot run in parallel across positions. Training approximates it with \(K\) parallel passes, which gives an inexact score. In reinforcement learning, a stale or quantized sampler adds a second mismatch. Standard corrections for it clip the importance weights or center the score. Both assume that the trainer's score is exact, which the \(K\)-pass trainer breaks.</p>
+  <p>We split the policy-gradient error into drift, reweighting error and score error. Probes against the exact gradient show that the dominant term varies by setting. Drift grows with a weak baseline or tight clip; reweighting dominates under lag. Score error stays large in a one-pass trainer unless it replays the sampler's states. Score centering removes drift. Truncated importance sampling corrects reweighting error. Neither standard correction suffices alone in every setting.</p>
 </section>
 
 <section class="read" id="video">
@@ -350,21 +351,21 @@
 <section id="problem">
   <div class="read">
     <h2>Problem</h2>
-    <p>A Feedback Transformer (FT) (<a class="cite" href="#ref-wang2026">Wang et al., 2026</a>) feeds its top-layer state back into the next position. Its exact policy \(\pi_\theta\) is therefore a recursion over positions, which cannot run in parallel. Training approximates it with \(K\) parallel passes, giving a policy \(\pi_\theta^{(K)}\) that approaches \(\pi_\theta\) as \(K\) grows. In RL the sampler runs the exact recursion, while the gradient goes through \(\pi_\theta^{(K)}\).</p>
+    <p>A Feedback Transformer (FT) (<a class="cite" href="#ref-fan2020">Fan et al., 2020</a>; <a class="cite" href="#ref-wang2026">Wang et al., 2026</a>) feeds its top-layer state back into the next position. Its exact policy \(\pi_\theta\) is therefore a recursion over positions, which cannot run in parallel. Training approximates it with \(K\) parallel passes, giving a policy \(\pi_\theta^{(K)}\) that approaches \(\pi_\theta\) as \(K\) grows. In RL the sampler runs the exact recursion, while the gradient goes through \(\pi_\theta^{(K)}\).</p>
     <p>Two corrections target such a mismatch. Truncated importance sampling (TIS) (<a class="cite" href="#ref-yao2025">Yao et al., 2025</a>) reweights each token by a clipped likelihood ratio. Score centering (SC) (<a class="cite" href="#ref-marek2026">Marek &amp; Ryabinin, 2026</a>) subtracts the mean score under the sampler. Both assume that the trainer computes the exact score of its own policy, which an FT trainer does not.</p>
   </div>
   <figure>
-    <img src="static/method.png" alt="Three ways to score a sampled response: the exact recursion with T sequential steps, K parallel passes, and replay of the sampler's stored states." width="2187" height="385" loading="lazy">
-    <figcaption><b>A \(K\)-pass trainer scores a response under \(\pi^{(K)}_\theta\), while the sampler used the exact \(\pi_\theta\).</b> Replay removes the difference. Dark states are exact, and white ones come from a parallel pass.</figcaption>
+    <img src="static/method.png" alt="Three ways to score a sampled response: the exact recursion with T sequential steps, K parallel passes, and hidden-state replay of the sampler's stored states." width="2187" height="385" loading="lazy">
+    <figcaption><b>A \(K\)-pass trainer scores a response under \(\pi^{(K)}_\theta\), while the sampler used the exact \(\pi_\theta\).</b> Hidden-state replay runs one pass on the sampler's stored states and removes most of the difference. Dark states are exact, and white ones come from a parallel pass.</figcaption>
   </figure>
 </section>
 
 <section id="split">
   <div class="read">
     <h2>Three errors, three corrections</h2>
-    <p>We measure every gradient against the exact gradient \(g^\star\), which an exact sampler makes available by storing its states. The error of the uncorrected gradient splits into three terms:</p>
+    <p>We measure every gradient against the exact gradient \(g^\star\), which backpropagation through all \(T\) sequential steps provides. The error of the uncorrected gradient splits into three terms:</p>
     <div class="display-math">\[ g^{\mathrm{none}}-g^\star=\underbrace{\big(g^{\mathrm{none}}-g^{\mathrm{SC}}\big)}_{\text{drift}}+\underbrace{\big(g^{\mathrm{SC}}-g^{\mathrm{IS}}\big)}_{\text{reweighting}}+\underbrace{\big(g^{\mathrm{IS}}-g^\star\big)}_{\text{score}}. \]</div>
-    <p><span class="run">Drift</span> pulls the trainer toward the sampler, and SC removes it. <span class="run">Reweighting error</span> comes from data that another policy drew, and TIS corrects it. <span class="run">Score error</span> comes from the inexact \(K\)-pass score; only a larger \(K\) or replay, which runs the trainer on the sampler's stored states, removes it.</p>
+    <p><span class="run">Drift</span> moves the trainer toward or away from the sampler, and SC removes it. <span class="run">Reweighting error</span> comes from off-policy sampling, and TIS corrects it. <span class="run">Score error</span> comes from the inexact \(K\)-pass score. Hidden-state replay, which runs the trainer on the sampler's stored states, or a larger \(K\) shrinks it.</p>
   </div>
   <figure class="narrow">
     <img src="static/triangle.png" alt="Triangle of three policies: the sampler, the K-pass trainer and the exact policy; each edge is one error term with its own correction." width="1166" height="620" loading="lazy">
@@ -375,31 +376,33 @@
 <section id="results">
   <div class="read">
     <h2>Results</h2>
-    <p>We convert the 0.5B-parameter nanochat mid-d20 model (<a class="cite" href="#ref-karpathy2025">Karpathy, 2025</a>) into an FT and train it with GRPO on the Reasoning Gym <i>chain_sum</i> task (<a class="cite" href="#ref-stojanovski2025">Stojanovski et al., 2025</a>). Cosine compares a gradient with \(g^\star\); the paper gives every setting, seed count and appendix study.</p>
+    <p>We convert the 0.5B-parameter nanochat mid-d20 model (<a class="cite" href="#ref-karpathy2025">Karpathy, 2025</a>) into an FT and train it with GRPO on the Reasoning Gym <i>chain_sum</i> task (<a class="cite" href="#ref-stojanovski2025">Stojanovski et al., 2025</a>). The group baseline subtracts the mean reward over the responses to one prompt; the weak baseline uses the mean over the whole batch, which leaves a prompt-level offset in the advantage. Cosine compares a gradient with \(g^\star\); the paper gives every setting, seed count and appendix study.</p>
     <h3 id="res-ft">Drift or score error?</h3>
-    <p>With the sampler on the trainer's current weights, the \(K\)-pass error is the only mismatch. Uncorrected \(K{=}1\) training collapses under the batch baseline; SC and TIS both restore the reward, and SC reaches the higher cosine. Replay with \(K{=}1\) matches exact RL at a tenth of its time per step. Without stored states, SC is the best cheap fix.</p>
+    <p>With the sampler on the trainer's current weights, the \(K\)-pass approximation is the only mismatch. Under the weak baseline, uncorrected training collapses at \(K{=}1\). SC and TIS both restore the reward, and SC ends above TIS in gradient fidelity. SC removes the drift, and the remaining \(K\)-pass score error caps its cosine. Hidden-state replay at \(K{=}1\) matches exact RL in cosine at the step time of SC. Without hidden-state replay, SC is the best cheap fix.</p>
   </div>
   <figure>
-    <img src="static/ksweep.png" alt="Gradient cosine and final reward against K for uncorrected, SC, TIS, replay and exact training, under group and batch baselines." width="2200" height="980" loading="lazy">
-    <figcaption><b>Uncorrected \(K{=}1\) fails, SC repairs most of the gradient, and replay matches exact RL at a tenth of its cost.</b> Each point averages 5 seeds; cost is the median step time relative to SC at \(K{=}1\).</figcaption>
+    <img src="static/ksweep.png" alt="Gradient cosine and final reward against K for uncorrected, SC, TIS, hidden-state replay and exact training, under group and batch baselines." width="2200" height="980" loading="lazy">
+    <figcaption><b>Uncorrected \(K{=}1\) fails, and SC repairs most of the gradient at the step time of one pass.</b> Each point averages 5 seeds; step time is the median wall-clock time relative to SC at \(K{=}1\).</figcaption>
   </figure>
   <figure>
     <img src="static/error.png" alt="Stacked bars of drift, reweighting and score shares of the gradient error across K, sampler lag and sampler noise." width="2200" height="848" loading="lazy">
-    <figcaption><b>SC removes only the drift share of the gradient error, and under sampler lag or noise, reweighting dominates.</b> Each bar splits the squared error of the uncorrected gradient; lag counts the updates by which the sampler trails the trainer.</figcaption>
+    <figcaption><b>SC removes only the drift share of the gradient error, and under sampler lag or noise, reweighting dominates.</b> Each bar splits the uncorrected gradient's squared error. The middle and right panels use hidden-state replay with \(K{=}1\).</figcaption>
   </figure>
 
   <div class="read">
     <h3 id="res-lag">Lag and noise</h3>
-    <p>With replay the score is exact, so SC can only help where the importance weight is not the exact ratio, that is, under clipping. In final reward, TIS+SC exceeds TIS by more than two paired standard errors wherever the clip \(c\le 2\), and the gap closes at \(c{=}5\).</p>
+    <p><b>Under lag, hidden-state replay still removes score error.</b> Its stored states come from older weights, yet for short responses at lags 4 to 32 it keeps a small score share and a high cosine. Without hidden-state replay, \(K{=}1\) has several times this share and ends lower in reward. \(K{=}2\) matches hidden-state replay in cosine and takes about a third longer per step.</p>
+    <p><b>Under sampler lag or noise, reweighting dominates, and SC alone is insufficient.</b> Lag and noise change how often the sampler draws each token, which only TIS corrects. At lag 8, SC alone ends below the uncorrected run in reward. Batch reuse trains on one batch for four updates, a lag of up to three, and gives the same result.</p>
+    <p><b>Under a weak baseline and a tight clip, TIS alone is also insufficient.</b> The clip breaks the exact importance ratio and so lets drift back in, which SC removes. In final reward, TIS+SC exceeds TIS by more than two paired standard errors wherever the clip \(c\le 2\), and the gap closes at \(c{=}5\).</p>
   </div>
   <figure>
     <img src="static/clip.png" alt="Final reward against the TIS clip c for TIS and TIS+SC at sampler lag 8 and 32, under group and batch baselines, plus the drift share along each TIS run." width="2200" height="780" loading="lazy">
-    <figcaption><b>With replay, SC adds to TIS only under the batch baseline, where drift is large, and most for small \(c\).</b> Solid lines are lag 8 and dashed lines lag 32; mean over 3 seeds, \(\pm2\) SE.</figcaption>
+    <figcaption><b>With hidden-state replay, SC adds to TIS only under the batch baseline, and more as \(c\) shrinks.</b> Solid lines are lag 8 and dashed lines lag 32; mean over 3 seeds, \(\pm2\) SE.</figcaption>
   </figure>
 
   <div class="read">
     <h3 id="res-control">Score centering in control</h3>
-    <p>Control has an exact score, so only drift and reweighting remain. A delayed actor collects the data, and paired runs compare the area under the learning curve (AUC) with and without SC. SC helps with a weak critic and under V-trace (<a class="cite" href="#ref-espeholt2018">Espeholt et al., 2018</a>), where clipping leaves drift.</p>
+    <p>Control has an exact score, so only drift and reweighting remain. A sampler that lags the trainer collects the data, and paired runs compare the area under the learning curve (AUC) with and without SC. On LunarLander, SC helps only with a weak critic. On Hopper, it helps under both clipped TIS and V-trace (<a class="cite" href="#ref-espeholt2018">Espeholt et al., 2018</a>), where clipping leaves drift.</p>
     <div class="table-wrap">
       <table>
         <thead>
@@ -417,19 +420,26 @@
     </div>
     <p class="table-cap"><b>\(\Delta\)AUC from SC, with paired-\(t\) 95% confidence intervals.</b> Fitted critic and clip \(c{=}1\) unless marked weak; the paper adds a learning-rate study.</p>
 
-    <h3 id="res-compute">Reward per compute</h3>
-    <p>Exact RL needs about the FLOPs of \(K{=}1\), yet runs one forward pass per response token in sequence, so an exact step takes about 14 steps of \(K{=}1\) trainer time. Given the trainer time of one \(K{=}1\) run, exact RL completes 41 steps and trails the corrected runs.</p>
+    <h3 id="res-compute">Trainer time</h3>
+    <p>Exact RL needs about the FLOPs of \(K{=}1\) but runs one forward call per response token, one after another. Given the trainer time of 600 steps at \(K{=}1\), exact RL completes only 41 steps. SC at \(K{=}1\) ends above exact RL and level with hidden-state replay and \(K{=}3\), without stored states. On longer responses, hidden-state replay pulls ahead of \(K\)-pass trainers, and within one datacenter sending its states takes less time than a second pass.</p>
   </div>
   <figure class="narrow">
-    <img src="static/compute.png" alt="Reward against trainer time for corrected K-pass, replay and exact runs." width="1100" height="940" loading="lazy">
-    <figcaption><b>Given the trainer time of one \(K{=}1\) run, exact RL trails the corrected runs in reward.</b> Mean of 5 seeds, \(\pm2\) SE.</figcaption>
+    <img src="static/compute.png" alt="Reward against trainer time for corrected K-pass, hidden-state replay and exact runs." width="1100" height="940" loading="lazy">
+    <figcaption><b>Given the trainer time of one \(K{=}1\) run, exact RL ends level with or below the corrected runs in reward.</b> Mean of 5 seeds, \(\pm2\) SE.</figcaption>
   </figure>
+</section>
+
+<section class="read" id="takeaways">
+  <h2>Takeaways</h2>
+  <p><b>Each correction fixes one error, so diagnose a run before correcting it.</b> SC removes only drift, and TIS corrects only reweighting error. A correction aimed at the wrong error can even lower the reward, as SC alone does under lag.</p>
+  <p><b>Score error needs a fix to the score itself.</b> Centering and clipping leave the score as it is, so its error remains. For an FT, a larger \(K\) or hidden-state replay shrinks this error, and other approximate trainers need an analogous fix.</p>
 </section>
 
 <section class="read" id="references">
   <h2>References</h2>
   <ol class="refs">
     <li id="ref-espeholt2018">Lasse Espeholt, Hubert Soyer, Remi Munos, et al. 2018. <a class="t" href="https://arxiv.org/abs/1802.01561">IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Learner Architectures</a>. <span class="v">ICML</span>.</li>
+    <li id="ref-fan2020">Angela Fan, Thibaut Lavril, Edouard Grave, Armand Joulin, Sainbayar Sukhbaatar. 2020. <a class="t" href="https://arxiv.org/abs/2002.09402">Addressing Some Limitations of Transformers with Feedback Memory</a>. <span class="v">arXiv:2002.09402</span>.</li>
     <li id="ref-karpathy2025">Andrej Karpathy. 2025. <a class="t" href="https://github.com/karpathy/nanochat">nanochat</a>. <span class="v">GitHub</span>.</li>
     <li id="ref-marek2026">Martin Marek, Max Ryabinin. 2026. <a class="t" href="https://arxiv.org/abs/2609.20807">Score Centering Stabilizes Off-policy Reinforcement Learning</a>. <span class="v">arXiv:2609.20807</span>.</li>
     <li id="ref-stojanovski2025">Zafir Stojanovski, et al. 2025. <a class="t" href="https://arxiv.org/abs/2505.24760">Reasoning Gym: Reasoning Environments for Reinforcement Learning with Verifiable Rewards</a>. <span class="v">arXiv:2505.24760</span>.</li>
